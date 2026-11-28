@@ -1,0 +1,185 @@
+C04-0061 | MINOR | 넌지시 = subtly/discreetly, not "casually" | I glanced discreetly at the title of the book.
+C04-0076 | GLOSS | adverb 널찍이 glossed as adjective "spacious" | broadly; spaciously
+C04-0094 | GLOSS | 뜻 is quickly opening and closing the mouth, not "mouth open" | quickly opening and shutting one's mouth (to answer back or eat)
+C04-0095 | GLOSS | 뜻 is quick open-and-shut of mouth, not "mouth open" | quickly opening and shutting one's mouth (to answer back or eat)
+C04-0097 | GLOSS | 뜻 is repeated quick open-and-shut of mouth, not "mouth open" | quickly and repeatedly opening and shutting one's mouth
+C04-0104 | GLOSS | 넝쿨 is a vine stem, not specifically ivy | vine; creeper
+C04-0106 | MINOR | 녀석 is contemptuous; "fellow" too mild for 네깟 | "What could a punk like you possibly know?" he said, scolding the showy junior.
+C04-0115 | GLOSS | "veil" is the opposite of 노골화하다 (reveal openly) | become blatant; make open
+C04-0120 | GLOSS | 노닐다 = play/roam leisurely, not stroll or take a walk | frolic; roam about leisurely
+C04-0162 | MINOR | 노릿하다 = slightly repulsive meaty smell; "rich, meaty" loses unpleasantness | Passing in front of a meat restaurant, a gamy smell hit my nose.
+C04-0172 | MINOR | 노병 = old soldiers (age), "veterans" shifts sense | Among the soldiers who came to the battlefield were old soldiers who could barely keep steady in the cold.
+C04-0184 | MINOR | 노숙인 gives no sex; "man" invented | When I went to the train station, a homeless person came up to me and begged.
+C04-0191 | MAJOR | 사장 = company president, not "boss" | He incurred the company president's anger and was on the verge of being forced out of the company.
+C04-0192 | MAJOR | 아저씨 here is a neighbourly man, not "uncle" (no kinship) | The man was very upset, saying my joke had gone too far.
+C04-0193 | MINOR | 노역 = hard physical labor; "forced" labor not in Korean | The villagers were all mobilized for the hard labor of building the city wall.
+C04-0199 | MINOR | 노익장 = vigor in old age, not "veteran spirit" | The vigor of an elderly person who reached the summit at seventy has recently become a topic of conversation.
+C04-0208 | GLOSS | 노점 is the stall/place, not the vendor | street stall; street stand
+C04-0215 | MINOR | 축포 = celebratory gun salute/fireworks, not "fanfare" | The celebratory salute announcing the start of the high school baseball tournament rang out at the open-air stadium.
+C04-0221 | MINOR | 노친 = old parents; "mother" only is not in Korean | My elderly parents, who are quite advanced in years, are now living in the countryside.
+C04-0236 | GLOSS | 녹록하다 = easy to deal with; "docile" misfits a job | easy to deal with; easy
+C04-0252 | MINOR | 김 씨 = Kim (ssi), "Mr." invented | Kim's claim was very interesting, but its grounds were weak, so it lacked persuasiveness.
+C04-0253 | MINOR | "closing argument" adds legal sense; 논고 = reasoned assertion | His argument lacked validity, so people did not readily accept it.
+C04-0254 | MAJOR | 사장 = company president, not "boss" | The company president rearranged the executives' positions after weighing their merits for rewards.
+C04-0259 | GLOSS | "adverse criticism" not in 뜻 (people arguing different claims) | controversy; dispute; debate
+C04-0288 | MINOR | 김 씨 = Kim (ssi), "Mr." invented | Kim's lawyer presented an argument to prove Kim's innocence.
+C04-0317 | GLOSS | "cajolement" means coaxing; 농락 = deceiving and toying with someone | manipulation; toying with someone
+C04-0318 | GLOSS | "cajole; inveigle" is coaxing; 농락하다 = toy with/make a fool of | toy with; make a fool of; manipulate
+C04-0337 | GLOSS | 농익다 = become fully ripe; "overripe" is stronger | be fully ripe; ripen fully
+C04-0352 | MINOR | 새참 = mid-work snack; "eating a snack break" garbled | College students on rural volunteer work and farmers are sitting on a paddy ridge eating their mid-work snack.
+C04-0368 | MAJOR | 아저씨 here is a man, no kinship given, not "Uncle" | The man used to mutter and boast that his business had been a great success in his youth.
+C04-0394 | GLOSS | 누렁이 = yellow-coated animal; "yellow pet; yellow livestock" is odd | yellow-coated animal (esp. dog)
+C04-0397 | GLOSS | "malt" is wrong; 누룩 is a rice-wine fermentation starter (nuruk) | nuruk; fermentation starter (for rice wine)
+C04-0411 | MAJOR | 아저씨 here is a man, no kinship given, not "uncle" | The truth of the case was revealed, and the man was cleared of the false accusation of theft.
+C04-0416 | GLOSS | "escape" misses passive: 새어 나가다 = be leaked | leak out; be leaked
+C04-0436 | GLOSS | 눈가루 = powdery snow; "snow flour" is misleading | powdery snow; snow dust
+C04-0436 | MINOR | "snow flour" garbled | Children ran around in the snow, clumping and scattering powdery snow.
+C04-0437 | MINOR | 눈가림 공사 = work that only looks good on the surface, not just "shoddy" | Because of the construction company's cosmetic cover-up work, cracks had already appeared in the walls of the newly built apartment.
+C04-0442 | MINOR | child's sex not given; "him" invented | When the child threw a tantrum, the mother gave them a hard round candy to soothe their crying.
+C04-0447 | GLOSS | typo "quessing" | guessing; estimating by eye
+C04-0452 | GLOSS | "apple of the eye" is an idiom; 눈망울 = eyeball/pupil area | eyeball; eyes
+C04-0456 | MAJOR | "friend" added; Korean only says his sudden death | Because of the sudden death of the young and sincere man, the funeral hall became a sea of tears.
+C04-0460 | MINOR | 사람 has no sex; "man" invented | A person trapped in an avalanche was dramatically rescued by a rescue team.
+C04-0461 | MINOR | 눈서리 = snow and frost; snow dropped | This year the winter cold lasted into spring, and snow and frost fell even in mid-April.
+C04-0463 | MAJOR | 할아버지 is Grandmother's late husband, not "her grandfather" | Thinking of Grandfather, who had passed away before her, Grandmother's eyes reddened.
+C04-0465 | GLOSS | typo "quessing" | guessing; estimating by eye
+C04-0467 | MAJOR | 아주머니 = a middle-aged woman, not "aunt" | She regarded the woman, who found fault with her every word, as a thorn in her side.
+C04-0473 | GLOSS | typo "quessing" | guessing; estimating by eye
+C04-0476 | MAJOR | 사장 = company president, not "boss" | The company president signaled to the employee with a glance, as if to say good work, and left work.
+C04-0493 | GLOSS | 뉘우치다 = repent/feel remorse, not "introspect; examine oneself" | repent; feel remorse
+C04-0516 | MAJOR | 밥 = a meal (eaten late morning), not "dinner" | I ate a late meal and did not leave the house until the afternoon.
+C04-0541 | MINOR | 선생님 has no sex; "Mr." invented | Teacher Park gives interesting, eloquent lectures and is popular with students.
+C04-0554 | UNSURE | -했다면 ... 승리할 수 있다: "had coached ... could have won" vs future "if coached, can win"
+C04-0557 | MINOR | 늦바람 = wind blowing late in the evening, not "late-summer wind" | After the last dog day passed, the late-evening wind became quite chilly.
+C04-0562 | MAJOR | 이 동물은 = "This animal" (singular); "Many animals" wrong | This animal lives in shallow lakes and swampy areas.
+C04-0581 | GLOSS | "perennation" is not the word for the plant type | perennial (plant)
+C04-0648 | MAJOR | 부회장/회장 = vice chairman/chairman, not "vice president"/"president" | The position of vice chairman was the rank second only to that of the chairman.
+C04-0661 | MAJOR | 사장 = company president, 부장 = department head, not "Mr."/"Manager" | President Park called the office and immediately asked for Department Head Kim without any preamble.
+C04-0663 | MINOR | "shops are opened in a variety of ways" garbled | At the flea market, shops of many different kinds are open.
+C04-0676 | MAJOR | 과장 = section chief, not "Manager" | Section Chief Park was scolded by the department head, then nagged Assistant Manager Kim and took out their anger on them.
+C04-0677 | MAJOR | 과장 = section chief, not "Manager" | Department Head Kim regretted scolding Section Chief Choi in front of their subordinates.
+C04-0700 | MAJOR | 과장 = section chief, not "Assistant Manager" (대리) | Section Chief Yu took a rare vacation and is resting at home, spending a happy time with their family.
+C04-0711 | MINOR | 단명한 = short-lived, not "short-reigned" | He was a short-lived king, but despite his brief life he left many achievements and was praised by later generations.
+C04-0712 | GLOSS | 단물 = fresh water (not salty), not "soft water" | fresh water
+C04-0712 | MAJOR | "Sweet water" misleading; 단물 = fresh water | Fresh water can have a fatal effect on fish that live in salt water.
+C04-0717 | MINOR | 단벌 = a single set of clothes, "suit" too narrow | Seunggyu has no interest in clothes and owns few, so he has gotten by with a single outfit for a whole season.
+C04-0725 | GLOSS | gloss is truncated mid-sentence ("an…") | danso; a short bamboo flute (traditional Korean)
+C04-0729 | MINOR | "simplicity of our instinct" misattaches 단순성; it is human simplicity | From our instinct to put our own survival above everything else, we come to realize the simplicity of human beings.
+C04-0749 | GLOSS | 단일화 = unification, "simplification" misleading | unification; consolidation
+C04-0750 | GLOSS | 단일화하다 = unify; "simplify" misleading | unify; consolidate
+C04-0786 | MINOR | 단호히 (resolutely) dropped | Please punish the criminal resolutely and severely.
+C04-0788 | GLOSS | 닫치다 = slam/shut hard, not "shut up" | slam shut; shut hard
+C04-0792 | MINOR | 선생 has no sex; "Mr." invented | Kim cut ties with the world, gave up all desires, and lived a life of philosophical detachment.
+C04-0795 | MINOR | "neighbor grandfather" garbled; 이웃집 할아버지 = elderly man next door | An old man from next door was going to town on a cart loaded with luggage.
+C04-0822 | MINOR | child's sex not given; "his" invented | The child ran to their grandmother in joy at the sight of her.
+C04-0830 | MINOR | 달필 gives no sex; "a man" invented | He was a fine calligrapher who wrote in a bold, sweeping style.
+C04-0831 | GLOSS | 담금질 = quenching (heat then dip in water), not tempering | quenching; hardening
+C04-0832 | GLOSS | 담금질하다 = quench, not temper | quench; harden
+C04-0834 | MINOR | 선생님 has no sex; "Mr." and "his" invented | Teacher Kim accepted death calmly.
+C04-0843 | MINOR | 김 씨 = Kim (ssi), "Mr." invented | Kim pledged land as collateral and borrowed money.
+C04-0857 | GLOSS | 담합 in this sense is collusion, "agreement" misleading | collusion; bid-rigging; secret agreement
+C04-0858 | GLOSS | 담합하다 = collude, "agree" misleading | collude; conspire
+C04-0862 | GLOSS | "worry; anxiety" not in 뜻 (chest tightness) | feeling of tightness or stuffiness in the chest
+C04-0875 | GLOSS | 당고모 = father's female cousin, not simply "aunt" | father's female cousin (a great-aunt-level kin, father's cousin)
+C04-0879 | MAJOR | 김 의원: title 의원 (lawmaker) dropped, "Mr." invented | Lawmaker Kim was elected as our party's representative in the intra-party primary.
+C04-0886 | MINOR | sex of visitor not given; "he" invented | Yeongsu looked the person who had come into the office straight in the eye and boldly asked who they were.
+C04-0890 | MINOR | title 의원 (lawmaker) dropped | Lawmaker Kim did not put forward their own opinion at the party meeting and said they would follow the party line.
+C04-0904 | MINOR | 후보 gives no sex; "Mr." invented | As expected, candidate Kim was elected to the National Assembly in the election results.
+C04-0907 | MINOR | garbled second half; meaning is expectation about what Assembly winners will build | There are high hopes for what kind of National Assembly the winners of this general election will build.
+C04-0909 | MINOR | 후보 gives no sex; "Mr." invented | The news reported that candidate Kim had been elected president.
+C04-0910 | GLOSS | 당숙 = father's male cousin, not simply "uncle" | father's male cousin
+C04-0911 | GLOSS | 당숙모 = wife of father's male cousin, not simply "aunt" | wife of father's male cousin
+C04-0920 | MINOR | 김 씨 = Kim (ssi), "Mr." invented | Kim asked the person on duty to lock up carefully and handed over the key.
+C04-0921 | GLOSS | 당질 = carbohydrate/saccharide, not "sugar" | carbohydrate; saccharide
+C04-0923 | MINOR | only child's sex not given; "his mother" invented | It is absurd for an only child to ignore their mother, who has suffered so much.
+C04-0928 | GLOSS | 당혹감 = bewilderment, "embarrassment" is a different sense | bewilderment; perplexity
+C04-0979 | MINOR | 미역 = sea mustard/wakame, "seaweed" too generic | The ingredients of kelp are nearly the same as those of wakame.
+C04-0998 | MINOR | 성직자 = clergy member, not specifically "priest" | A member of the clergy conveys God's will as God's representative.
+C04-1000 | MINOR | "Today" added; Korean only says the year passed and the new year dawned | The year has gone, and the long-awaited new year has dawned.
+END C04 (checked 1000 rows)
+C04-0003 | UNSURE | 걷히다 rendered "lifted" for cold air current; sense of 걷히다 unverified
+C04-0013 | UNSURE | gloss "cold body syndrome" and "cold disorder" unverified as term for 냉병
+C04-0037 | UNSURE | 너스레 as "cracking jokes" vs witty idle talk; strength unsure
+C04-0038 | UNSURE | 큰 너울이 배를 덮쳤다: "struck the ship" strength and swell sense unverified
+C04-0063 | UNSURE | gloss "riding a standing see-saw" unverified
+C04-0066 | UNSURE | gloss "leap in and out" for flames; sense of 널름거리다 unverified
+C04-0077 | UNSURE | "widening the road spaciously" stiff; 널찍하게 확장 attachment unsure
+C04-0084 | UNSURE | 넘나들다 rendered "reached speeds of around"; fluctuating around 160 vs reached
+C04-0085 | UNSURE | 넘보다 "peeked over the gate" vs 대문 안을 넘보다
+C04-0094 | UNSURE | 넙적 말하다 "blurted out ... without thinking"; sense unclear
+C04-0102 | UNSURE | 넝마 gloss "rag" vs 뜻 clothes too worn to wear
+C04-0121 | UNSURE | 노다지 "rich mine/bonanza" vs 뜻 mineral vein
+C04-0127 | UNSURE | 노도 "angry waves" strength of 노도가 크게 일었다
+C04-0128 | UNSURE | 노동권 rendered "right to work" with 합법적인; unsure
+C04-0131 | UNSURE | 노동부 tense of 하던 (former ministry) not reflected
+C04-0135 | UNSURE | 위원장 rendered "Chairman Kim" ; chair of union committee unsure
+C04-0144 | UNSURE | 노루잠 "dozing off in a light, fitful sleep" with 경계 근무; unsure
+C04-0206 | UNSURE | 노장 "veteran commander" vs 늙은 장군
+C04-0207 | UNSURE | 노장파 / 소장파 "old folks; veterans" sense of faction
+C04-0248 | UNSURE | 녹취 gloss "transcription" vs record-and-write
+C04-0274 | UNSURE | 논설 rendered "editorials"; sense of 논설 unsure
+C04-0279 | UNSURE | 논술했다 "argued that I oppose" vs stated
+C04-0296 | UNSURE | 논하다 gloss "treat; comment" unverified
+C04-0298 | UNSURE | 놀놀하다 gloss "docile" vs 만만하고 보잘것없어
+C04-0299 | UNSURE | 놀이꾼 "reveler" vs participant in play
+C04-0316 | UNSURE | 상사 as "boss" and 농땡이 "goofed off" register
+C04-0320 | UNSURE | 농민군 "peasant soldier" vs army; 전쟁 context
+C04-0327 | UNSURE | 농아 gloss "the deaf" vs 듣지 못하거나 말하지 못하는
+C04-0335 | UNSURE | 농염하다 "seductive figure"; 자태 sense
+C04-0343 | UNSURE | 농짝 rendered "wardrobe compartment" vs separate wardrobe unit
+C04-0353 | UNSURE | 농후하다 "rich aroma" vs thick/dense
+C04-0373 | UNSURE | 뇌쇄 "spellbound" vs 애가 타게 함
+C04-0412 | UNSURE | 누비다 sentence parse: 손수 누빈 천으로 솜옷
+C04-0438 | UNSURE | 눈가림하다 "made my family believe" vs 눈가림
+C04-0451 | UNSURE | 눈뜬장님 sense (blind vs figuratively blind) unsure
+C04-0455 | UNSURE | 눈물겹다 "painstaking" loses tearful sense
+C04-0480 | UNSURE | 눈칫밥 "grudgingly offered" set phrase
+C04-0486 | UNSURE | 눌은밥 sentence parse "boiling water in burnt rice"
+C04-0508 | UNSURE | 느물거리다 "flattered ... sycophantic" vs 능글맞게
+C04-0527 | UNSURE | 늠름하다 "stately build" 당당한 체격
+C04-0529 | UNSURE | 능구렁이 gloss "red-banded snake" vs generic "A snake"
+C04-0542 | UNSURE | 능사 "her one purpose" vs 잘해 낼 수 있는 일
+C04-0547 | UNSURE | 능청을 떨다 "pretending to be innocent"
+C04-0555 | UNSURE | 늦깎이 gloss "late bloomer" and "late wedding"
+C04-0556 | UNSURE | 늦둥이 "late baby" and 마흔다섯 age
+C04-0563 | UNSURE | 늴리리 "tootling merrily" onomatopoeia
+C04-0576 | UNSURE | 다그치다 gloss "rush" vs urge
+C04-0590 | UNSURE | 다독다독하다 "patting the clay" vs pressing
+C04-0593 | UNSURE | 다듬이 sentence passive/grammar "Dadeumi was held"
+C04-0599 | UNSURE | 다래 "Siberian gooseberry" identification
+C04-0602 | UNSURE | 다름없이 "same way as always" vs gloss similarly
+C04-0606 | UNSURE | 다리품을 팔다 idiom rendering
+C04-0612 | UNSURE | 다반사 "working overtime ... everyday affair"
+C04-0619 | UNSURE | 이 씨 "Lee" and 다분하다 "strong tendency"; star selection
+C04-0624 | UNSURE | 다산형 sentence "Pigs and dogs" vs 개나 돼지
+C04-0690 | UNSURE | 단김에 "while she was still warm" idiom
+C04-0696 | UNSURE | 단독범 "may not have been done by a single offender"
+C04-0699 | UNSURE | 단락 gloss "finishing" and 맺고 sense
+C04-0707 | UNSURE | 장사같이 "strong as a giant" vs strongman
+C04-0727 | UNSURE | 단수되다 gloss "be blocked" vs rendering "supply cut off"
+C04-0744 | UNSURE | 단음 "long and short vowels" vs short sound
+C04-0759 | UNSURE | 단정을 내렸다 "came to a conclusion"
+C04-0767 | UNSURE | 단초 "clue" vs beginning/motive
+C04-0771 | UNSURE | 단출하다 "lived alone ... in a simple way"
+C04-0774 | UNSURE | 단칸 gloss "studio" vs single room
+C04-0781 | UNSURE | 단행 gloss "resolute execution"; 실시하였다 rendering
+C04-0789 | UNSURE | 달가워하다 gloss "be satisfied" vs negated use
+C04-0801 | UNSURE | 달그림자 gloss "moon shadow" vs reflection
+C04-0824 | UNSURE | 달이다 gloss "boil" vs boil down
+C04-0829 | UNSURE | 달포 "more than a month" vs 한 달 조금 넘는
+C04-0842 | UNSURE | 담보 "staking his own life"
+C04-0849 | UNSURE | 담쌓다 "relationship broken off" vs 지냈다
+C04-0855 | UNSURE | 담판 "won the negotiation" vs 담판 result
+C04-0863 | UNSURE | 답례 "waved their hand" return greeting
+C04-0871 | UNSURE | 답습 translation "copied an existing work"
+C04-0877 | UNSURE | 당국자 "Officials concerned" vs relevant officer
+C04-0882 | UNSURE | 당당 odd adverb "proudly"; sentence parse
+C04-0896 | UNSURE | 당부 "warned" vs earnestly asked
+C04-0916 | UNSURE | 당위 "duty" vs what should be
+C04-0935 | UNSURE | 대갈장군 "big-head general" nickname
+C04-0942 | UNSURE | 대결산 "settlement" vs final accounts
+C04-0951 | UNSURE | 대관절 gloss "come to the point" vs rendering
+C04-0957 | UNSURE | 대권 "right to govern" vs presidential power
+C04-0984 | UNSURE | 대들보 gloss "girder; pillar" vs rendering main beams
+C04-0987 | UNSURE | 대란 "jeonse crisis" rendering
+END UNSURE C04 (85 rows)

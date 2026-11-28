@@ -1,0 +1,148 @@
+C06-0005 | MINOR | 천재적인 소질 = genius-level talent, not merely natural | Seunggyu showed a genius-level aptitude for dribbling a soccer ball.
+C06-0017 | MINOR | "noble" added; 가문 is just a family/clan | That rising family began to gain power, standing out in politics and the economy.
+C06-0024 | GLOSS | 득실 = gains and losses, not "earnings" | gains and losses; pros and cons
+C06-0024 | MINOR | 사업가 is unsexed; "businessman" invents sex | Both working life as an office worker and life as a business owner have their gains and losses.
+C06-0030 | GLOSS | 뜻 = satisfaction/pride at things going as wanted; "excitement" off | triumph; self-satisfaction; elation
+C06-0038 | MAJOR | 이 학기 spaced = second semester, not "this semester" | Ji-su won the second-semester class president election by an overwhelming number of votes and became class president.
+C06-0047 | MINOR | 들고양이 = fierce wild cat of mountains/fields, not "stray" | The wild cat I met in the mountains did not lower its guard when it saw a person.
+C06-0064 | MINOR | 우리 내외 = my spouse and I, not "my husband" | My spouse and I, excited that it was our own house, kept going back and forth around the new house.
+C06-0069 | MINOR | 등 = back, English says shoulders | Mother stroked my older sister's heaving back.
+C06-0091 | GLOSS | 들쑥날쑥 = uneven/irregular; "jaggedly; ruggedly" misleading | unevenly; irregularly
+C06-0096 | MINOR | 장마라더니 = rainy season starts today; "rain from today" drops 장마 | They said the rainy season starts today, and sure enough the rain is pouring down hard.
+C06-0110 | GLOSS | "but" is wrong for 들이박다 | bang; ram (one's head)
+C06-0113 | MINOR | -ㄴ지 is a guess; English states clearing as fact | Perhaps the weather had cleared; sunlight shone brightly into the room.
+C06-0118 | GLOSS | 뜻 = sweet in an unpleasant way | unpleasantly sweet; cloying
+C06-0119 | GLOSS | 들쭉날쭉 = uneven/irregular, not "jaggedly; ruggedly" | unevenly; irregularly
+C06-0121 | GLOSS | 뜻 = sweet in an unpleasant way | unpleasantly sweet; cloying
+C06-0126 | MINOR | 김 씨 = Kim; "Mr." invents sex | no one thought Kim was the murderer.
+C06-0129 | MINOR | 인적 = signs of people; English says houses are sparse | where people have left for the city and few people remain, not even electricity reaches.
+C06-0149 | GLOSS | 등덜미 = upper back, not nape of neck | upper back
+C06-0149 | MINOR | "back at the nape of his neck" garbled; 등덜미 = upper back | I liked to climb onto my father's upper back.
+C06-0168 | MINOR | "his parents'" for 지수 (she) | Unable to resist her parents' pestering, Ji-su eventually agreed to go on a blind date.
+C06-0184 | GLOSS | 등지 = "and other places", not "et cetera" | and other places; and so on (places)
+C06-0187 | MAJOR | 최 사장 title dropped; 사장 = company president | President Choi swindled a friend out of his property under the pretext of investment and fled.
+C06-0193 | MAJOR | 김 대리 = assistant manager, not Manager | Assistant Manager Kim has recently been so busy with company work that they have neglected household chores.
+C06-0194 | GLOSS | 등허리 = lower part of the back; "small" is wrong | lower back
+C06-0197 | GLOSS | 디딜방아 = foot-operated pounding mortar, not treadmill | treadle mortar; foot-operated pestle
+C06-0197 | MINOR | garbled: villagers cooked rice from brown rice husked with the mortar | The villagers husked rice in a treadle mortar and cooked the brown rice to eat.
+C06-0210 | MINOR | "My skin" added; subject is Yumin | Yumin's skin stung painfully from the strong midsummer sun, and she frowned.
+C06-0213 | MINOR | "our heads" unsupported; Yumin's head | When the midsummer sun beat down stingingly on her head, Yumin opened her parasol to shade herself.
+C06-0225 | MAJOR | 국회 의원 = lawmaker, not congressman | The bodyguards stuck close to the lawmaker and provided tight security.
+C06-0229 | MINOR | 따먹다 in yut = capture pieces, not "win" | Minjun was good at yut and captured all the other players' pieces.
+C06-0248 | MINOR | "his friend" for 유민 (she) | When her friend asked to borrow money, Yumin feigned indifference.
+C06-0264 | MINOR | "his piggy bank" sex/possessive invented for 아이 | When the child shook the piggy bank, the coins jingled.
+C06-0265 | MINOR | 먹으면 = whenever; "only" mistranslates 만 | Seunggyu gets drenched in sweat whenever he eats spicy, hot food.
+C06-0287 | MINOR | 때려잡다 = strike and catch; the hitting is dropped | The ambushing police beat down and caught the criminal in an instant.
+C06-0292 | GLOSS | 때우다 = patch a hole/crack, not solder/tinker | patch up; plug; mend
+C06-0293 | GLOSS | 뜻 = patching a hole with something, not soldering/brazing | patching; mending
+C06-0294 | GLOSS | 뜻 = patch a hole, not solder/braze | patch; mend
+C06-0294 | MAJOR | 아저씨 = a man/mister, not "Uncle" unless kin | The man patched the rusted part of the front gate and then painted over it.
+C06-0298 | GLOSS | 뜻 = patching a hole, not soldering/brazing | patching; mending
+C06-0299 | GLOSS | 뜻 = patch a hole; solder/braze does not fit; dental filling | patch; fill (a tooth)
+C06-0300 | GLOSS | 땟국 = grimy sweat or water, not just "dirt" | grimy water; dirty sweat
+C06-0322 | MINOR | "my parents" for third-person Seunggyu | After his parents passed away, Seunggyu, the eldest son, took on supporting his younger siblings.
+C06-0332 | MINOR | 김 씨 = Kim; "Mr." invents sex | The business that Kim launched on a grand scale failed, and the family was ruined.
+C06-0355 | MINOR | 떳떳이 = with a clear conscience/unashamed, not "honestly" | Ji-su said unashamedly that she had done nothing wrong.
+C06-0369 | MINOR | "he" invented for unsexed 아이 | Ji-su wanted to correct the habit of a child who throws tantrums whenever they see something they want.
+C06-0371 | MAJOR | 아저씨 = a man/mister, not "uncle" unless kin | The man cut logs and made a raft to cross the river.
+C06-0388 | MINOR | "he" invented for unsexed 친구 | Ji-su told her stubborn friend to do as they pleased.
+C06-0392 | MAJOR | 소장 = head of an office, not "young pig" | A short, chubby office head waddled along.
+C06-0424 | MINOR | 뚱뚱이 is a teasing word (fatso); "chubby person" softens it | Yumin suddenly gained weight and turned into a fatso.
+C06-0425 | MAJOR | 아저씨 = a man/mister, not "uncle" | A gruff man opened his mouth with a sullen expression.
+C06-0427 | MINOR | "her mother" and sex invented for 아이 (엄마 given, 아이 unsexed) | The child runs toward Mom, smiling brightly.
+C06-0479 | GLOSS | 뜻 = resistance movement against dictatorship or occupiers, not only French | resistance movement
+C06-0512 | GLOSS | 린치 = violence without legal process; "lynching" implies killing | lynching; mob violence; beating
+C06-0512 | MAJOR | 린치를 가했다 = beat up; speaker survived, "lynched me" wrong | They dragged me to a secluded place and beat me up.
+C06-0531 | MAJOR | 그에 대한 = about him; "them" wrong | The rumors going around about him lately were not very favorable.
+C06-0534 | GLOSS | gloss is only a romanization; meaning is floorboard | floorboard; wooden floor plank
+C06-0540 | MINOR | 떼이지 않는다 = you won't lose it by doing so; English reverses logic | You must curry favor with the tenant-farm supervisor rather than the landlord, so you don't lose your farmland next year.
+C06-0555 | MINOR | 김 씨 = Kim; "Mr." invents sex | Kim sold two fresh hairtail as the first sale of the day.
+C06-0563 | GLOSS | 마음보 = disposition/heart, not "temper" | disposition; heart
+C06-0563 | MINOR | "ill temper" suggests anger; 마음보 = mindset/disposition | Start by fixing that disposition of yours, which cannot understand other people.
+C06-0568 | MINOR | 박 씨와 엄 씨 = Park and Eom; "Mr." invents sex | Park and Eom started a game of mahjong, betting money.
+C06-0582 | GLOSS | 마크하다 = mark/guard an opponent closely, not "keep one's eyes on" | mark (an opponent); guard closely
+C06-0592 | MINOR | garbled: hands "lived" a life; Father is the one who lived as laborer | Father, who had lived his whole life as a laborer, had rough hands covered in scars.
+C06-0605 | MINOR | 막사 = temporary simple hut, not a "tent" | The workers at the construction site built temporary huts beside it and lived together.
+C06-0619 | MAJOR | 박 부장 = Department Head Park, not Section Chief | At the retirement ceremony for leaving the company where they had worked for twenty years, Department Head Park wore an expression full of mixed emotions.
+C06-0629 | MINOR | "he" for 지수 (she) | When the maturity date of the installment savings she had paid into for ten years drew near, Jisu was excited for days.
+C06-0637 | GLOSS | 만료일 = expiration date, not "deadline" | expiration date
+C06-0646 | MAJOR | 흥행 일 위 = first at the box office, not second | The director of the film, which is ranked first at the box office, had a face full of smiles.
+C06-0650 | MINOR | 박 씨 = Park; "Mr." invents sex | Park, the head of a small business, became a walking encyclopedia who knew everything from funds and management to personnel and accounting.
+C06-0659 | MINOR | 내외분 = couple; "his wife" assumes the president's sex | wishing every happiness to the president and his spouse.
+C06-0664 | GLOSS | 만상 = all things/phenomena, not "universe" | all things; every phenomenon
+C06-0677 | MINOR | 형 = older brother (of a male speaker); "older" dropped | My older brother came home with his whole body battered, after being beaten somewhere.
+C06-0704 | MINOR | 만평 per 뜻 is free-form critical writing; "cartoons" mismatched | Chairman Park used to criticize businessmen by publishing critical commentary in the newspaper.
+C06-0705 | GLOSS | "opsimathy" is obscure; 만학 = studying late in life | late-in-life study; late learning
+C06-0718 | GLOSS | 말꼬투리 = a slip in someone's words to pounce on, not "logical fallacy" | a flaw in someone's words to seize on; nitpick
+C06-0726 | MINOR | "Her husband"/"his eyes" invented; 남편 and 아이 unsexed possessives | The husband had a hard time putting to sleep the child, who kept their eyes wide open.
+C06-0735 | MINOR | 말라죽을 is an expletive (damned/useless), not literal wither | The man kept cursing, calling it a damned, useless world.
+C06-0744 | GLOSS | 말바꿈표 is the dash (―), not a hyphen | dash (―)
+C06-0744 | MINOR | 말바꿈표 = dash (―), not hyphen | write it on the line below the title, with a dash on both sides.
+C06-0751 | UNSURE | "teased for having a long face and being called horse-faced" is redundant but maybe fine
+C06-0753 | MINOR | 노인 is unsexed; "old man" invents sex | Looking at young people who do not respect their elders, the elderly person muttered that it was the end of the world.
+C06-0754 | MINOR | 형 = older brother; "older" dropped | My older brother went to the district office to cancel the registration of a motorcycle he no longer rode.
+C06-0771 | MINOR | 말치레 = fancy empty talk, not "flattery" | Innocent Jisu believed his words, which were nothing but fine-sounding talk, as if they were true.
+C06-0781 | MINOR | 오빠 = older brother of a female speaker; "older" dropped | The secret of the stew my older brother made is to add a little seasoned salt.
+C06-0813 | MINOR | 김 선생 title dropped | Teacher Kim, whose bag holding all their property had been stolen, sat staring blankly at the sky.
+C06-0818 | MINOR | 망울망울 = in beads/drops; "in lumps" garbled | Tears that had streamed down hung in beads on her face.
+C06-0828 | MINOR | 박 씨 = Park; "Mr." invents sex | Yumin responded firmly with a countersuit against Park, who had charged her with fraud.
+C06-0835 | MAJOR | 사장 = (company) president, not "boss" | The clerk who talked back to the customer who had insulted them was scolded by the president.
+C06-0843 | GLOSS | 맞바람 = headwind (opposite to direction of travel), not crosswind | headwind; opposing wind
+C06-0851 | MINOR | "his wife" invents a possessive/sex for 아내 | When the wife rubbed cheeks with the youngest daughter, tears welled up in the girl's eyes.
+C06-0862 | MINOR | 동생 = younger sibling; "brother" invents sex | I ended up letting my younger sibling get rained on because I left my umbrella at home.
+C06-0900 | MAJOR | 김 부장 = Department Head Kim, not Section Chief | Department Head Kim was a cold person who never forgave even the small mistakes of staff.
+C06-0907 | MINOR | "he" invented for unsexed 친구 | The children teased their hook-nosed friend, saying they looked like a devil.
+C06-0957 | MINOR | "his mother" invents the child's sex | The child hid the switch from Mom.
+C06-0983 | MINOR | 맹인 is unsexed; "blind man" invents sex | They were a blind person who wore dark glasses and walked with a white cane.
+C06-0999 | MINOR | 입속을 적셨다 = moistened the inside of the mouth, not lips | Jisu held a sip of wine in her mouth, moistening it.
+END C06 (checked 1000 rows)
+C06-0008 | UNSURE | gloss "occasionally" is temporal but sentence is spatial 'here and there'
+C06-0012 | UNSURE | 득달같이 immediacy ("promptly, without delay") not clearly rendered by "rushed"
+C06-0043 | UNSURE | 듣잡다 humble register lost; "listen to" may be too flat
+C06-0054 | UNSURE | 잠을 잘 수가 없었다: "could not sleep well" vs could not sleep at all
+C06-0081 | UNSURE | 들썩 "suddenly" vs easily lifted; nuance unsure
+C06-0083 | UNSURE | 들썩들썩 up-and-down vs "shook back and forth"
+C06-0099 | UNSURE | 먹이기 시작했다: "serving liquor" vs making us drink; sense unsure
+C06-0104 | UNSURE | 속이 들여다뵈는 위선 rendering "showed right through him" unclear
+C06-0108 | UNSURE | 들이덤비다 gloss "attack" vs sentence 'come at me' (verbal); sense unsure
+C06-0111 | UNSURE | 들이받다 "bumped" weaker than butt/ram; strength unsure
+C06-0114 | UNSURE | 들입다 "violently" strength; gloss "extremely; severely" unverified
+C06-0206 | UNSURE | 따갑다 gloss "scorching; sultry" vs stinging sun; unsure
+C06-0220 | UNSURE | 따따부따 "Following their parents' advice" vs in response to; unsure
+C06-0267 | UNSURE | 땅굴 tunnel vs "limestone cave"; sense unsure
+C06-0302 | UNSURE | 땡그랗다 뜻 sunken round eyes vs sentence 'eyes wide'; unsure
+C06-0330 | UNSURE | 허리 supports back and neck: waist vs lower back, odd Korean
+C06-0357 | UNSURE | 떵떵거리는 부잣집: modifies household (living grandly), "boastful about it" attachment unsure
+C06-0387 | UNSURE | 똥개 "its own excrement": 'own' not in Korean; and sense of 똥개 here
+C06-0454 | UNSURE | 뜬눈으로 밤샘 "wide-awake eyes" idiom (without sleeping) rendering unsure
+C06-0450 | UNSURE | 뜨악하다 "coldly and distantly" vs reluctant/uneasy; unsure
+C06-0519 | UNSURE | 마개를 열었다 "opened the stopper" vs uncorked; unsure
+C06-0551 | UNSURE | 마분지 "cardboard" vs poor-quality yellowish paper
+C06-0574 | UNSURE | 존경해 마지않는 "cannot help but respect" vs respect deeply; unsure
+C06-0596 | UNSURE | 막도장 gloss "seal; stamp" and "rough stamp" rendering unsure
+C06-0600 | UNSURE | 막료 "staff agencies" gloss/sense unsure
+C06-0604 | UNSURE | 막바지 gloss "last minute; final hours" vs 20s ending; unsure
+C06-0638 | UNSURE | 만료한 후 "let their contract expire" implies deliberateness; unsure
+C06-0645 | UNSURE | 만만하다 gloss "generous; enough" vs 자신감이 만만한 (full of); unsure
+C06-0647 | UNSURE | 리 만무였다 "no way" ending; unsure
+C06-0662 | UNSURE | 여자를 잘 만나야 "meet a good woman" vs marry; unsure
+C06-0675 | UNSURE | 만시지탄 gloss "repenting a missed opportunity" vs lament of being late; unsure
+C06-0685 | UNSURE | 만장 뜻 mourning writing vs "elegiac banners ... wrote"; unsure
+C06-0710 | UNSURE | 시동생과 시누이 rendered "younger brothers and sisters"; 시누이 may be older
+C06-0735 | UNSURE | 말라죽을 gloss "be useless" vs sentence use; gloss unverified
+C06-0751 | UNSURE | 말상 "teased for having a long face and being called horse-faced" redundant
+C06-0941 | UNSURE | 매캐한 먼지 "stuffy cloud of dust" vs acrid dust; gloss "musty" unverified
+C06-0958 | UNSURE | 아내 "My wife": possessive/subject unsure
+C06-0594 | UNSURE | 한 남자 -> "He": singular reference shift; unsure
+C06-0908 | UNSURE | 매상 sense (government grain purchase) vs "sold"; unsure
+C06-0923 | UNSURE | 옷고름 "ribbon of jacket" rendering unsure
+C06-0336 | UNSURE | 떠오다 "drifting up through the waves" direction (toward speaker); unsure
+C06-0312 | UNSURE | 떠내려오다 "washed up" vs floated down; unsure
+C06-0305 | UNSURE | 땡땡이치다 gloss "loaf; be idle" vs skip class (sentence); gloss unverified
+C06-0009 | UNSURE | 드세다 gloss "tough; wild" vs strong/fierce wind; unverified
+C06-0073 | UNSURE | 들먹이다 뜻 heavy thing up and down vs "roof shook"; unsure
+C06-0036 | UNSURE | 득점포 gloss "goal; hit" unverified
+C06-0802 | UNSURE | 망명하다 gloss "seek asylum; defect" vs fled to China; unverified
+C06-0705 | UNSURE | 만학 "mature students" rendering unsure
+C06-0864 | UNSURE | 매각되다 "we will use that money" subject added; unsure
+END UNSURE C06 (49 rows)

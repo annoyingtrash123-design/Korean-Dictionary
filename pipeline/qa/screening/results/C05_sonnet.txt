@@ -1,0 +1,134 @@
+C05-0030 | GLOSS | 대상지 = place that is the target; "candidate" is not in 뜻 | target site; designated place
+C05-0038 | MINOR | 세계 최고의 예술가로 대성 = greatest in world, great success; "world-class" weaker | She achieved great success as the world's finest artist.
+C05-0040 | MAJOR | 대세가 적에게 기울었다 = tide favors the enemy; English reverses it | Since the tide has already tilted in the enemy's favor, our unit will retreat.
+C05-0043 | MINOR | 대소사 = matters big and small; English drops the small ones | Yumin's family, with many siblings, never lacks big and small family affairs.
+C05-0057 | GLOSS | 뜻 is translating written text; "interpret" is wrong | translate
+C05-0097 | GLOSS | 대죄 = big/serious sin; "capital offense" too narrow/strong | grave sin; serious crime
+C05-0098 | GLOSS | 대주주 = holder of many shares; "controlling" is narrower | major shareholder; large shareholder
+C05-0108 | MAJOR | 원고 = plaintiff, not defendant | When the plaintiff kept denying the facts of the crime, the judge held a confrontation with the witness.
+C05-0114 | GLOSS | 대체되다 is passive: be replaced | be replaced; be substituted
+C05-0159 | GLOSS | 대형화되다 = become large, not transitive "make larger" | become larger; be enlarged
+C05-0187 | MAJOR | 아버지 = father, English says Grandfather | After fleeing south during the war, my father is said to have lived as a dependent in a relative's house.
+C05-0187 | GLOSS | 더부살이 = living in another's home depending on them, not freeloading | living as a dependent in someone else's house
+C05-0191 | MAJOR | 덕망 = virtuous reputation, English says "rule" | A ruler's reputation for virtue comes, above all, from letting the people live in peace.
+C05-0192 | MINOR | 가르치셨다 is past; "Parents" lacks my | My parents taught me to become a virtuous person who helps others, rather than a successful person who cares only about themselves.
+C05-0200 | MINOR | 덜거덕거리다 = rattle; 어색한지 = seemingly awkward; English garbled | Seeming awkward, Jisu rattled the poor chair.
+C05-0205 | MAJOR | 밥을 지으시는지 = guess she was cooking; English says washing dishes | Mother, apparently cooking rice, clattered the dishes in the kitchen.
+C05-0213 | MINOR | 창문을 덜렁대다 = swing/shake the window, not "careless with" | Seunggyu was swinging on the window and almost fell down.
+C05-0230 | GLOSS | 뜻 is heart pounding with sudden fright, not thud sound | with a pounding heart; with a start
+C05-0233 | GLOSS | 뜻 is heart pounding from sudden fright, not thud | with a pounding heart; fluttering
+C05-0246 | MAJOR | 김 사장 = President Kim, not "Sa-jang" | President Kim bought the accessories cheaply as a dumped lot.
+C05-0264 | MINOR | 동생 sex unstated; "brother" invented | Yumin put a sweater on top of her younger sibling's shirt.
+C05-0289 | MINOR | "Riot" added; Korean says only 경찰 (police) | Police were sent out to subdue the demonstrators who were holding violent protests in front of city hall.
+C05-0293 | MINOR | 데뷔한 지 일 년도 안 돼 = within a year of debut; timing garbled | She became a bestselling author less than a year after making her debut as a writer.
+C05-0310 | GLOSS | "zoo" is not in 뜻 (noisy disorderly market) | noisy, disorderly market; chaotic bazaar
+C05-0311 | MINOR | 삿대질 = jabbing a finger at someone, not shaking a fist | When the car in front braked suddenly, the taxi driver glared fiercely and jabbed a finger at them.
+C05-0329 | MINOR | 김 씨 has no stated sex; "A man" invented | Kim was arrested for breaking into an empty house and stealing.
+C05-0335 | MINOR | 들에서 흐르는 도랑 = ditch running through the fields, not stream from them | Jisu caught small fish in a ditch running through the fields.
+C05-0342 | GLOSS | 도록 = illustrated catalogue, not brochure | illustrated catalogue; picture book
+C05-0353 | GLOSS | 도마질 = chopping on a cutting board, not "using a knife" | chopping on a cutting board
+C05-0354 | GLOSS | 도마질하다 = chop on a cutting board | chop on a cutting board
+C05-0361 | GLOSS | 도면 = drawing/plan of structure, "floor plan" too narrow | drawing; blueprint; plan
+C05-0365 | MINOR | 도미하다 = go to America, not emigrate | He suddenly announced that he intended to go to America, surprising those around him.
+C05-0378 | GLOSS | 도사리다 = crouch/coil up; "shrivel" wrong | crouch; coil up
+C05-0393 | MINOR | 도시화한 지역을 중심으로 = mainly in urbanized regions; English garbles | The agricultural population has rapidly decreased, especially in urbanized regions.
+C05-0410 | MINOR | 도용 = unauthorized use, not theft of the cards | Crimes involving the unauthorized use of ID cards are increasing these days, so please be careful.
+C05-0423 | MINOR | 도제 = pupil/disciple; "the Analects" is not in Korean (공자의 말씀) | I taught Confucius's teachings to two disciples.
+C05-0425 | GLOSS | 도중하차 = getting off before the destination, not a stopover | getting off midway; leaving a vehicle before the destination
+C05-0426 | GLOSS | 도중하차하다 = get off midway, not "stop over" | get off midway
+C05-0461 | MINOR | 동생 sex unstated; "brother" invented | My younger sibling is playing alone, drawing pictures with crayons on drawing paper.
+C05-0464 | GLOSS | 독거노인 = elderly person living alone, not a household | elderly person living alone
+C05-0467 | MINOR | 독단 = dogmatism; "arbitrary decision" misleads | Thinking that children must obey their parents' opinions unconditionally is dogmatic of parents.
+C05-0476 | GLOSS | typo "exclamtive"; 독립언 = independent element | independent element (e.g., interjection)
+C05-0498 | GLOSS | 독신주의 = resolve to stay unmarried, not celibacy | determination to remain unmarried
+C05-0498 | MINOR | "celibate lifestyle" is about sex, not staying unmarried | My older sister, who is forty this year, still holds to her decision to remain unmarried.
+C05-0500 | MINOR | 천주 교인 = Catholics, not "Christians" | Two devout Catholics who met three years ago at a gathering of Catholics plan to hold their wedding in the church next month.
+C05-0500 | GLOSS | 독실하다 = deeply and sincerely religious | devout; deeply faithful
+C05-0502 | GLOSS | 독자성 = unique quality distinguishing it, not "identity" | distinctiveness; individuality
+C05-0513 | MINOR | 선생님 = teacher; "Mr." invented | Teacher Park set up a scholarship foundation and showed benevolence to students in need.
+C05-0523 | MAJOR | 과장 = section chief, not manager | Section Chief Lee pressed the subordinates to finish the work quickly and report back.
+C05-0585 | GLOSS | 돌입 = starting in earnest, not "being fired up" | entering; starting in earnest
+C05-0586 | GLOSS | 돌절구 = stone mortar, not mill | stone mortar
+C05-0596 | MINOR | 돌파구를 뚫었다 garbled; he broke through on the left flank | At the start of the game, this player broke through the defense on the left flank, opening a breach for the attack.
+C05-0612 | MINOR | 동결하여 건조한 식품 = freeze-dried food; English garbled | Freeze-dried food is said to lose few nutrients.
+C05-0630 | MINOR | Subject is 여인 (a woman), not "I"; "him" invented | A woman could not simply send away a begging beggar, so despite her difficult circumstances she gave them something to eat.
+C05-0631 | MINOR | 그 후보자 is one candidate, English makes plural | That candidate went around every neighborhood campaigning.
+C05-0633 | MINOR | 동년 = same year; "the following May" misleads | We married in January and had a child in May of that same year.
+C05-0655 | MINOR | 국회의원 = lawmaker, not congressman | The lawmaker deliberately gave irrelevant answers at the hearing, which provoked public resentment.
+C05-0656 | GLOSS | 동문수학 = studying together under one teacher/school, not alumni | studying together under the same teacher or at the same school
+C05-0662 | MINOR | Magi 박사 rendered as "doctors" misleads | Three wise men from the East came to congratulate the baby Jesus when he was born, it is said.
+C05-0687 | MINOR | 김 선생님 title dropped | Teacher Kim's ideas were advanced thinking that went beyond the people of that era.
+C05-0734 | MAJOR | 동지섣달 = 11th and 12th lunar months (deep winter), not a solstice new moon | In Korea, there was a custom of eating red bean porridge in the depths of winter (the eleventh and twelfth lunar months).
+C05-0734 | GLOSS | 동지섣달 = the 11th and 12th lunar months | the eleventh and twelfth lunar months; deep winter
+C05-0737 | MINOR | 동질감 = feeling of familiarity/kinship, not belonging | After talking with Minjun, I felt a kinship with him because we seemed to have much in common.
+C05-0737 | GLOSS | 동질감 = feeling of similarity and familiarity, not belonging | sense of kinship; feeling of affinity
+C05-0748 | MINOR | 화백 = painter, title reduced to "Artist" | The painter Kim created a work with a cold feel using copperplate prints.
+C05-0759 | MINOR | 동생 sex unstated; "brother" invented | My father bought my younger sibling, who goes to kindergarten, a fifty-volume collection of children's stories.
+C05-0767 | MINOR | 김 씨 sex unstated; "Mr." invented | Kim is a middleman wholesaler who resells agricultural products to the market.
+C05-0774 | MAJOR | Roles reversed: he got the item back from her | He finally got back from her the item he had lent her.
+C05-0791 | MINOR | 되짚어 주었다 = pointed out to my friend, not "went over with" | I pointed out to my friend only the questions likely to appear on the test.
+C05-0802 | MINOR | 두고두고 = for a long time; English garbled | I could never forget the memory of the accident I had as a child, not for years afterwards.
+C05-0802 | GLOSS | 두고두고 = over a long time, not "time and time again" | for a long time; for years to come
+C05-0821 | GLOSS | typo "bucke"; gloss also lacks plain meaning | well bucket (a gourd or bucket on a long rope for drawing well water)
+C05-0821 | MINOR | "dure bucket" misleads; 두레박 = well bucket | A woman drew water from the well with a well bucket and handed it to a traveler.
+C05-0823 | MINOR | 두루 섭렵하다 = read widely and thoroughly, not browse | She has read widely across all writings related to film.
+C05-0832 | GLOSS | 두말 = saying something different from before, not change of heart | contradictory words; saying two different things
+C05-0833 | MINOR | 두말없다 = no complaint, not "no excuse" | I lost a large sum of money through my own fault, so however hard I must work, I have no right to complain.
+C05-0843 | MINOR | 학교에 간 아이 = a child, not "our child" | A child who went to school has been out of contact for two days, and the parents are very worried.
+C05-0860 | MINOR | 욕심이 심하다 = overambitious/demanding, not greedy | If parents are excessively ambitious, they can turn even a clever child into a dunce.
+C05-0861 | GLOSS | 둔중하다 = bulky and heavy, not fat | bulky and heavy; ponderous
+C05-0871 | MINOR | 방독면을 둘러쓰다 = wear over the face, not wrapped around | Soldiers ran toward the truck with gas masks on their faces.
+C05-0872 | MINOR | 형제 = siblings by default; "brothers" not given | The five siblings gathered for the first time in a long while and sat around the drinks table together.
+C05-0882 | GLOSS | 둥우리 = hen house/coop, not nest | chicken coop; hen house
+C05-0882 | MINOR | "hen's nest door" garbled; 닭의 집 = coop | As soon as the coop door was opened, the chickens rushed out.
+C05-0923 | MINOR | "Her" husband invented; 남편 has no stated owner | The husband searched every corner of the storeroom and brought out all kinds of things.
+C05-0933 | GLOSS | 뒤처리 = dealing with what remains after the task, not aftercare | cleaning up afterward; dealing with the aftermath
+C05-0943 | GLOSS | 뒤치다꺼리 = looking after things behind the scenes; "getting behind someone's back" wrong | looking after; taking care of things behind the scenes
+C05-0973 | GLOSS | 뒷물 = washing the private parts, not a sitz bath | washing the genital or anal area; water used for this
+C05-0976 | MINOR | 부모님 = Minjun's parents, not "my parents" | Without his parents' support, Minjun would not have passed the exam.
+C05-0010 | UNSURE | subject 어머니 rendered "She"; referent lost
+C05-0018 | UNSURE | 대법정 as "Grand Bench" vs large courtroom unclear
+C05-0028 | UNSURE | 대비책 "preventive" vs preparatory measures
+C05-0044 | UNSURE | 대수로이 gloss "significantly" vs 대수롭게 (as important)
+C05-0054 | UNSURE | 대업 gloss "important undertaking" vs 뜻 national-scale enterprise
+C05-0069 | UNSURE | 대의명분 gloss "principle; duty" vs sentence "just cause"
+C05-0100 | UNSURE | 대중없다 gloss "inconsistent" vs 뜻 unpredictable
+C05-0117 | UNSURE | gloss "drunk as a piper" archaic idiom
+C05-0123 | UNSURE | gloss "social consensus" not in 뜻
+C05-0125 | UNSURE | 대통하다 gloss "be lucky" vs sentence going well
+C05-0170 | UNSURE | "snapped with a snap" garbled rendering of 댕강
+C05-0228 | UNSURE | 덜커덩덜커덩 rattling sound dropped from English
+C05-0254 | UNSURE | 박 노인 rendered "Elder Park"
+C05-0268 | UNSURE | 덩그렇다 gloss "stately; imposing" vs stands alone
+C05-0281 | UNSURE | 덮어놓다 gloss "cover up" vs not clarifying right and wrong
+C05-0282 | UNSURE | 덮어쓰다 gloss "cover up" vs cover head with bedding
+C05-0309 | UNSURE | 뒷산 "mountain behind the house" and gloss Ignis fatuus
+C05-0337 | UNSURE | 도래지 gloss and "first place of Korean Buddhism"
+C05-0350 | UNSURE | 도리질 "shaking its head no" meaning
+C05-0362 | UNSURE | 도모 gloss "plan" vs seeking/pursuing
+C05-0377 | UNSURE | 도사 gloss "ascetic" vs "sage" in English
+C05-0392 | UNSURE | 시골 rendered "farming village"
+C05-0417 | UNSURE | 도인 "sage" vs ascetic; 도 "the Way"
+C05-0422 | UNSURE | 도정하다 "polish" vs milling paddy to rice
+C05-0436 | UNSURE | 도출 gloss "inference" vs drawing out
+C05-0460 | UNSURE | "small" added before anchor pattern
+C05-0482 | UNSURE | 독불장군 gloss "self-righteous" vs ignoring others
+C05-0521 | UNSURE | 독촉 gloss "push"; "their parents" vs my parents
+C05-0541 | UNSURE | 돈벼락 "hit the jackpot" idiom strength
+C05-0545 | UNSURE | 돈푼 gloss "nickels and dimes" vs 돈푼깨나 quite a bit
+C05-0546 | UNSURE | 돋아나다 gloss "rise" for the sun
+C05-0607 | UNSURE | 동거 "cohabiting group" may suggest couple
+C05-0617 | UNSURE | 우리 부부 rendered "my husband and I" (should be my spouse and I)
+C05-0645 | UNSURE | 형 rendered "my brother" (older brother?)
+C05-0712 | UNSURE | gloss "homophone" vs homonym (동음이의어)
+C05-0720 | UNSURE | "he" for 동자승 (child monk, boy?)
+C05-0721 | UNSURE | 동장 "village chief" vs neighborhood (dong) head
+C05-0764 | UNSURE | 되가지다 gloss "take back" vs 뜻 original owner takes again
+C05-0770 | UNSURE | 되돌아보다 gloss "turn back" extra sense
+C05-0773 | UNSURE | 되바라지다 gloss "aggressive" vs 뜻 ungenerous, hostile
+C05-0789 | UNSURE | 되지못하다 gloss "bad; immoral" vs improper manner
+C05-0817 | UNSURE | gloss "affectionate" not in 뜻
+C05-0883 | UNSURE | 둥치까지 "trunk and all" vs down to the base
+C05-0958 | UNSURE | 뒷감당 gloss "wrap up" vs taking responsibility
+C05-0983 | UNSURE | 뒷심 gloss "pulling strings"
+END UNSURE C05 (45 rows)
