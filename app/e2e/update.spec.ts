@@ -1,5 +1,8 @@
 import { downloadAll, expect, test, type Page } from './fixtures';
 
+// The service worker would hide manifest requests from page.route().
+test.use({ serviceWorkers: 'block' });
+
 const firstRow = (page: Page) => page.locator('.row .hw').first();
 async function search(page: Page, q: string) {
   // the search box lives on the Search tab only (this is called from Settings)

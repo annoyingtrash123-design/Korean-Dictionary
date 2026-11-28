@@ -35,7 +35,7 @@ export default defineConfig({
   },
   webServer: {
     // the app normally downloads its data from the GitHub Pages data host; the tests use the local copy in public/data
-    command: `VITE_DATA_BASE=/ npm run build && npx vite preview --port ${PORT} --strictPort`,
+    command: `BASE_PATH=/ VITE_DATA_BASE=/ npm run build && BASE_PATH=/ npx vite preview --port ${PORT} --strictPort`,
     url: `http://localhost:${PORT}/`,
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,
