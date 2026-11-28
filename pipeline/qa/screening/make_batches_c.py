@@ -1,5 +1,6 @@
 """Rebuild the one-paste C batches (1,000 sentences, Korean definitions, GLOSS category).
-python3 -I pipeline/qa/screening/make_batches_c.py OUT_DIR [C01 C02 ...]   (default: all)"""
+python3 -I pipeline/qa/screening/make_batches_c.py OUT_DIR [C01 C02 ...]   (default: all)
+PROMPT=prompt_c_sonnet.txt picks another prompt (the in-house Sonnet screen, with UNSURE lines)."""
 import sys, os
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(D, '..', '..', '..'))
 out = sys.argv[1]; want = set(sys.argv[2:])
@@ -11,7 +12,7 @@ batches = {}
 for l in open(os.path.join(D, 'batches_c1000.idmap.tsv'), encoding='utf-8'):
     if l.startswith('#'): continue
     rid, e, s, x, w, m, kd = l.rstrip('\n').split('\t'); batches.setdefault(rid[:3], []).append((rid, (e, s, x), w, m, kd))
-tmpl = open(os.path.join(D, 'prompt_c.txt'), encoding='utf-8').read()
+tmpl = open(os.path.join(D, os.environ.get('PROMPT', 'prompt_c.txt')), encoding='utf-8').read()
 N = len(batches); os.makedirs(out, exist_ok=True)
 clean = lambda t: t.replace('\t', ' ').replace('\n', ' ').replace(' | ', ' / ').strip()
 for tag, items in sorted(batches.items()):
