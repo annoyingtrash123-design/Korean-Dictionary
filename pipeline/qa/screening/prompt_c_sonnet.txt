@@ -47,7 +47,9 @@ id | GLOSS | short reason | corrected English gloss
 id | UNSURE | what exactly you are unsure about (max 15 words)
 (A row can have both a translation line and a GLOSS line. Use UNSURE only when you cannot decide whether a row is wrong —
 a sense you cannot pin down, an idiom or ending you are not certain of, a gloss item you cannot verify. A row you do not
-list counts as checked and correct, so list every row you are not confident about.)
+list counts as VERIFIED CORRECT and is never looked at again, while an UNSURE row goes to a second, outside reviewer — so
+be liberal: list every row you are not fully confident about. On past batches roughly 5–15% of rows deserved a second
+opinion; if you end a batch with only a handful of UNSURE lines, go back and reconsider the rows you hesitated over.)
 Then a last line exactly: END {TAG} (checked N rows)
 If you run out of space before END, stop at a row boundary; I will ask you to continue from the last id.
 
