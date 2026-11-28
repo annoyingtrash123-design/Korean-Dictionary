@@ -146,3 +146,4 @@ C06-0802 | UNSURE | 망명하다 gloss "seek asylum; defect" vs fled to China; u
 C06-0705 | UNSURE | 만학 "mature students" rendering unsure
 C06-0864 | UNSURE | 매각되다 "we will use that money" subject added; unsure
 END UNSURE C06 (49 rows)
+C06-0038 | UNSURE | 이 학기: second semester or this semester (judge left it open)

@@ -1,0 +1,91 @@
+C08-0004 | GLOSS | 미곡 = rice and other grains, not "cereal" | grain; rice and other grains
+C08-0006 | UNSURE | 미관 rendered "landscape"; 풍경 sense vs city's appearance
+C08-0008 | GLOSS | gloss garbled; 미관상 = from the standpoint of appearance | in terms of appearance; aesthetically
+C08-0011 | GLOSS | verb 미끄덩거리다 glossed as adjective | slide; slip along
+C08-0028 | MAJOR | 김 사장 title dropped | President Kim has friendly, kind-looking eyes and a low voice that makes him seem trustworthy.
+C08-0034 | MINOR | 위 = stomach, rendered "bodies" | Traces of a poison that appears to be the direct cause of death were detected in the stomachs of the flock of birds that died en masse.
+C08-0037 | MINOR | 불러 달라 = "call on me"; English passive garbles who offers help | Seungkyu's words, that we should call on him any time, even if only a little help was needed, were a great comfort to my son and me.
+C08-0070 | UNSURE | gloss items "being poor" for 미숙 unclear sense
+C08-0083 | GLOSS | 미안스럽다 = feel sorry, not "regrettable" | feeling somewhat sorry; apologetic
+C08-0084 | GLOSS | 미안쩍다 = feel sorry, not "regrettable" | feeling somewhat sorry; apologetic
+C08-0086 | GLOSS | 미어지다 = tear/wear through, not "be worn out" | tear; wear through into a hole
+C08-0089 | UNSURE | 몸살에 걸렸다 rendered "caught a cold"
+C08-0097 | MINOR | 박 씨 rendered "Mr. Park" | Park is famous for finishing the plastering work neatly at construction sites.
+C08-0099 | MAJOR | 미적거리며 modifies the employee, not Park | Section Chief Park called in an employee who was dawdling and slow with work, and warned them.
+C08-0110 | UNSURE | 미진 gloss/translation fine? "speck" for 한낱 미진 unsure
+C08-0111 | GLOSS | "satisfactory" is opposite of 미진하다 | unsatisfactory; insufficient
+C08-0137 | UNSURE | 민란 as "riots" vs popular uprising; scale phrase 크게는...작게는
+C08-0142 | MINOR | 이번 = this time, not "this year" | Jisu tried freshwater crucian carp ice fishing for the first time this time.
+C08-0157 | MINOR | 아이 sex not given; "his face" invented | The child rubbed their face against their father's chin, smooth from shaving.
+C08-0168 | MINOR | 국민의 일꾼 = servant of the people, "national servant" garbled | He resolved to become a member of the National Assembly and a servant of the people who speaks for public opinion.
+C08-0170 | GLOSS | gloss garbled/truncated | plain jeogori (made without different-colored fabric on collar, cuffs, ties)
+C08-0223 | MINOR | 손을 헛디뎌 = her hand slipped; "stumbled" wrong | Her hand slipped and she knocked a flowerpot off the railing onto the street.
+C08-0241 | MINOR | 밀쳐놓다 = push aside; "set aside" loses pushing | The child pushed their rice bowl aside, perhaps not wanting to eat more.
+C08-0242 | MINOR | 옆 선수 = player next to him, not "opposing" | The winner of the last tournament deliberately shoved the player next to him during the match and was disqualified.
+C08-0251 | MINOR | 자기보다 늦게 = later than the boss; "after them" ambiguous | The boss took a strong dislike to the employees who arrived later than the boss.
+C08-0261 | UNSURE | 마당 밑구멍 "hole under the yard" sense unclear
+C08-0270 | MINOR | "his family" wrong for Yumin (she) | Thanks to her family's strong support, Yumin endured her long years of study abroad.
+C08-0281 | GLOSS | 딸의 시아버지 = daughter's father-in-law, not son-in-law's father | daughter's father-in-law; daughter-in-law's father
+C08-0293 | GLOSS | "trough" wrong sense for 바닥권 | bottom range; rock bottom
+C08-0314 | MINOR | "dress" invented; 옷 = clothes | My older sister discovered that her clothes that I had borrowed were torn, and she screamed at me furiously.
+C08-0326 | MINOR | 바른길 = straight road, not "right road" | Driving the car down the straight road at full speed is exhilarating.
+C08-0327 | MAJOR | 이 부장 = Department Head Lee, not Section Chief | I spoke straight to Department Head Lee, he took a dislike to me for it, and I was left off the promotion list.
+C08-0327 | GLOSS | 바른말 = right/proper words, not "truth" | right words; words that accord with reason
+C08-0368 | UNSURE | 바지통 as "waist" vs leg width; 뜻 says waist
+C08-0398 | MINOR | 김 씨 rendered "Mr. Kim"; sex not given | Kim, who lacks willpower, always gives up easily on everything.
+C08-0404 | MINOR | 아저씨 = a man/mister, not "uncle"; child's sex not given | The man not only refused to give money to a child begging for it, but even shouted at them to go away, showing a cold-hearted attitude.
+C08-0435 | MINOR | 반나절 = a few hours, not half a day | While chatting happily with a friend, a good few hours had passed before we knew it.
+C08-0435 | GLOSS | 반나절 = quarter of daytime, not half-day | a few hours; half of the daytime
+C08-0436 | MINOR | 조카 sex not given; "nephew" invented | Uncle answered in a half-joking tone, intending to tease his young niece or nephew.
+C08-0440 | GLOSS | 반독점 = anti-monopoly, gloss gives monopoly | anti-monopoly
+C08-0456 | MINOR | 반란죄 = crime of rebellion; "treason" and "nearly misunderstood" garbled | Lawmaker Kim's remarks about a coup were so dangerous that they could be mistaken for the crime of rebellion.
+C08-0462 | UNSURE | 반말지거리 rendered neutral "informal speech"; loses disparaging/rude tone
+C08-0463 | GLOSS | 반면교사 = negative example, not "lesson" | negative example; cautionary lesson
+C08-0473 | MINOR | 의원 should be lawmaker, not "Congressman" | In response to Lawmaker Park's opinion, the minister stood up and argued that it was not a realistic alternative.
+C08-0475 | MINOR | 땅을 반반하게 골랐다 = leveled the ground | We leveled the ground to farm it.
+C08-0498 | MINOR | 설득에 = in the face of persuasion; "After being persuaded" implies he was persuaded | In the face of the other party's persuasion, he remained half in doubt.
+C08-0532 | MINOR | 꼬마 sex not given; "boy" invented | The little shoeshiner polished the man's shoes until they shone brightly.
+C08-0553 | UNSURE | 김 소장 rendered "Director Kim"; 소장 could be head/chief
+C08-0554 | MINOR | 이 선생 title 선생 dropped | Teacher Lee is at the forefront of eco-friendly and anti-nuclear movements to save the earth.
+C08-0560 | MINOR | 아이 sex not given; "his" invented | The child opens their small mouth and takes the soup that their mother spoons up for them.
+C08-0570 | MINOR | 사단 법인 = incorporated association, not foundation | Chairman Park proposed measures for our association's renewed progress, including publishing a newsletter and converting to an incorporated association.
+C08-0588 | MAJOR | 김 부장 title dropped (department head) | Department Head Kim, returning after failing to close the contract, tore to shreds in the car the contract they had prepared.
+C08-0593 | UNSURE | 앞뒤를 분간하지 못한다 rendered "right from wrong"
+C08-0621 | MINOR | 김 씨 rendered "Mr. Kim"; sex not given | Kim, who invented more than ten inventions this year, will receive an award as this year's Inventor of the Year.
+C08-0626 | GLOSS | 발바리 is a small short-legged long-haired dog, not a spaniel | small short-legged, long-haired dog; Pekingese-type lap dog
+C08-0626 | MINOR | "spaniel" wrong breed for 발바리 | When Jisu's little lapdog saw me, it pricked up its ears, wagged its tail, and welcomed me.
+C08-0631 | MINOR | 아기 sex not given; "his mother" invented | The baby who woke up was crying and kicking, searching for their mother.
+C08-0637 | MINOR | passive: warrant was issued against Kim, not "had ... issued" | An arrest warrant was issued for Kim at the end of last month on charges of robbery and assault.
+C08-0644 | GLOSS | "sound of fire" misleading | sound of firing
+C08-0653 | MAJOR | 그에 의해 = by him, rendered "them" | Because a secret was divulged to people by him, I was put in a difficult position.
+C08-0658 | GLOSS | 발신음 = ringing tone heard when calling | ringing tone (ringback)
+C08-0658 | MINOR | tone only rang long = phone ringing; "dial tone rang" garbled | Perhaps nobody was home; the phone just rang on and on and nobody answered.
+C08-0671 | MINOR | 소년기 = childhood/adolescence, "boyhood" adds sex | The developmental stages of human beings are divided into infancy, childhood, youth, and old age.
+C08-0736 | MINOR | 밥상보 is a cover for the set meal table, not a "tablecloth" | When I took off the food cover on the dining table, a well-set meal table was underneath.
+C08-0749 | UNSURE | 직계 혈족 rendered "direct descendants"; may include ancestors
+C08-0761 | MINOR | 아이 sex not given; "his mother" invented | The child held in their mother's arms smiled and acted cute.
+C08-0766 | GLOSS | 방년 = about twenty, not sweet sixteen | bloom of youth (around age twenty)
+C08-0835 | GLOSS | 방위표 = direction chart/compass rose, not "traverse table" | compass rose; chart of compass directions
+C08-0840 | MAJOR | 김 과장 = Section Chief Kim, not "Manager" | Section Chief Kim behaved insolently toward their superior and ended up quitting the company.
+C08-0844 | GLOSS | 방점 = emphasis dot, not "bullet point" | emphasis dot; dot placed beside a character
+C08-0036 | UNSURE | 미력 "even with a small effort": humble sense of small ability, not effort
+C08-0080 | UNSURE | 미심쩍은 얼굴 rendered "looked suspicious" vs doubtful/uneasy
+C08-0262 | UNSURE | 밑그림 뜻 odd; "finished underdrawing" sense unclear
+C08-0264 | UNSURE | 밑동 of umbrella rendered "rounded base"; sense unclear
+C08-0549 | UNSURE | 반포지효 rendered "filial devotion" vs reciprocal care for aged parents
+C08-0562 | UNSURE | 쟁반에 받쳐 들고 = carried on tray; "gathered onto" may be off
+C08-0568 | UNSURE | 발가숭이들 rendered "naked children"; children not stated
+C08-0617 | UNSURE | "drove into" added; 들어갔다 only says entered
+C08-0660 | UNSURE | 싹이 발아 rendered "seeds gain power to sprout"
+C08-0720 | UNSURE | 발호 rendered "domineering"; 신하들 and 왕 his fine? sense of 발호
+C08-0738 | UNSURE | 불면 날아갈 것처럼 꼬들꼬들 rendered loosely
+C08-0768 | UNSURE | 혼이 쏙 빠지도록 야단 rendered "frightened"
+C08-0860 | MINOR | 죄수 = prisoner, rendered "defendant" | Because of the prisoner's brazen words and behavior, the people who had come to watch the trial clicked their tongues.
+C08-0869 | GLOSS | 방충제 = insect repellent, not insecticide | insect repellent
+C08-0883 | MINOR | 방한복 = cold-weather clothing, not "winter coat" | Jisu put on several layers of clothing and even cold-weather gear, so she was not cold.
+C08-0895 | GLOSS | verb glossed with noun "arson" | set fire deliberately; commit arson
+C08-0926 | GLOSS | "half-blooded" misleading; same father, different mother | have the same father but a different mother; be a half-sibling
+C08-0945 | MAJOR | 공장 사장 = factory president, not "owner" | The factory president handed compensation to the residents who suffered from factory noise.
+C08-0964 | GLOSS | 배아 = germ/embryo of a seed, not gemmule | germ; embryo of a seed
+C08-0987 | GLOSS | 배차 = dispatching vehicles, not "operation of cars" | dispatching of vehicles; service scheduling
+END C08 (checked 1000 rows)

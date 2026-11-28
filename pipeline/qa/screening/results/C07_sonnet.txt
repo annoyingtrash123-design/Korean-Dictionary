@@ -1,0 +1,132 @@
+C07-0001 | GLOSS | 뜻 is preface-type text, not a page header | preface; foreword
+C07-0018 | MINOR | 먹먹해졌다 = ears felt muffled/blocked, not "deafened" | When the airplane took off, my ears felt muffled.
+C07-0018 | GLOSS | 먹먹하다 = ears blocked, sounds muffled | muffled (of ears); stopped up
+C07-0019 | GLOSS | 뜻 is likeness/dislike of foods, not appetite | food preferences; eating habits
+C07-0021 | MINOR | 잡아 = slaughtered, not "caught" | Grandmother killed a chicken and cooked it up deliciously for us.
+C07-0027 | MINOR | 망건 is a horsehair headband, not a hat; "manbang" wrong | When making a mangeon (horsehair headband), it is blackened with ink several times to give it a black color.
+C07-0030 | MINOR | 김 씨 = Kim, not "Mr. Kim" | Kim worked hard from the early morning, when dawn breaks, until the dead of night.
+C07-0032 | GLOSS | 먼젓번 = the previous time, "being prior" unclear | the previous time; last time
+C07-0033 | GLOSS | 뜻 is state of being covered in dust | being covered in dust; dustiness
+C07-0034 | MINOR | 툭하면 = often/at the slightest thing, not "suddenly" | I was worried that the child so often stares blankly at the ceiling that I took them to the hospital.
+C07-0039 | GLOSS | gloss is a definition, not a gloss | blankly; vacantly
+C07-0058 | GLOSS | 멍에 is a yoke, not a harness | yoke
+C07-0010 | UNSURE | subject of 머무적거리다 보니 unstated; "they" ok? Also sense of 일이 바빠
+C07-0017 | UNSURE | "awkward" added for 멋없는 and 머쓱하다 sense
+C07-0055 | UNSURE | 멋쩍다 here = out of place; "awkward" and tail clause fit unclear
+C07-0076 | MINOR | 복도로 = into the hallway; "down the hallway" implies direction along it | After an argument he rolled up his sleeves and slammed his colleague down in the hallway.
+C07-0090 | MAJOR | 사장 = company president, not boss | The president had the new employees stand up and began examining each person's face one by one.
+C07-0092 | MAJOR | 김 사장 = President Kim, not Mr. Kim | President Kim has been running a rice-cake shop for four generations without a break.
+C07-0097 | MAJOR | 사장 = president; 박 부장 = Department Head Park | The angry president shouted in front of everyone and humiliated Department Head Park.
+C07-0122 | GLOSS | "be collapsed" is ungrammatical for 멸망되다 | be destroyed; perish
+C07-0123 | GLOSS | "collapse" is intransitive; 멸망시키다 is causative | destroy; wipe out
+C07-0124 | GLOSS | "be collapsed" ungrammatical for 멸망하다 | perish; be destroyed
+C07-0126 | MAJOR | 사장 = company president, not boss | Workers who had been despised and exploited by the president gathered in front of the factory and staged a protest.
+C07-0133 | MINOR | team coach context; "director" then "coach" inconsistent | This manager led the Korean team to an Olympic victory and came to be called a great coach.
+C07-0135 | MINOR | 명관 = excellent official; "wise governor" unsupported | People praised this incorruptible minister in unison as a rare, excellent official.
+C07-0135 | GLOSS | 뜻 is capable, admirable official, not governor | excellent official
+C07-0137 | MAJOR | 뜻 says 명궁 = fine bow; 얻은 = obtained, not became an archer | The player who obtained a fine bow gained more confidence in the match.
+C07-0144 | MINOR | 명랑 소설 = lighthearted novels; "light novels" is a different genre | Seungkyu dislikes serious, difficult things, so he reads only lighthearted novels.
+C07-0148 | MAJOR | 부장 = department head, not section chief | Department Head Kim speaks in the imperative whenever he assigns work to his subordinates.
+C07-0149 | MAJOR | 과장 = section chief, not assistant manager | Section Chief Kim's presentation on the new product stood out for its clarity.
+C07-0159 | GLOSS | gloss is a sentence fragment, not a gloss | very clear; obvious; plain
+C07-0091 | UNSURE | 면면한 솜씨: "consistent" vs unbroken/continuing skill
+C07-0093 | UNSURE | 면모 = aspect/appearance; "outstanding qualities" sense
+C07-0071 | UNSURE | 체했는지 = guess; "as if he had indigestion" may be too weak
+C07-0168 | MINOR | "his" father invented; 아버지의 owner not given | People who visited the father's funeral parlor prayed for the repose of the deceased.
+C07-0170 | MINOR | 명분론 = arguments of justification/pretext; "moral" added | Minsu did not react to such absurd arguments of justification.
+C07-0171 | GLOSS | 명사절 is a noun clause | noun clause
+C07-0220 | MINOR | 명차 = renowned well-made cars; "classic" added; title 회장 | Chairman Kim, who loves cars, owns several renowned cars.
+C07-0228 | MAJOR | 부장 = department head, not section chief | Department Head Kim, who had decided to take early retirement, conveyed his intention to the personnel department.
+C07-0234 | GLOSS | 속된 말 = vulgar word for neck | neck (vulgar); scruff
+C07-0237 | GLOSS | 모골 = hair and bones, not spine | hair and bones; the hair on one's body
+C07-0254 | MINOR | 순조롭게 잘 자라다 = growing well; "slowly" contradicts | Sprouts grew up steadily out of the soil.
+C07-0254 | GLOSS | 뜻 is growing smoothly and well, not rapidly | growing steadily and well
+C07-0258 | MINOR | 모름지기 = as a rule, ought; "by all means" misleads | As a rule, a person ought to know the preciousness of life.
+C07-0258 | GLOSS | 모름지기 = ought to; surely, not "by all means" | as a rule; ought to
+C07-0259 | MINOR | 김 씨 = Kim, not Mr. Kim | Honest citizens were harmed by the profiteering of unscrupulous merchants like Kim.
+C07-0260 | MAJOR | 김 사장 = President Kim; title dropped | President Kim was caught by profiteers, lost all his capital, and even had his house taken.
+C07-0261 | MAJOR | 대리 = assistant manager, not section chief | Assistant Manager Choi tried to evade responsibility by shifting the blame onto other colleagues.
+C07-0263 | MAJOR | 김 사장 = President Kim, not Mr. Kim | The look President Kim gave me was full of contempt, and it hurt my pride.
+C07-0256 | UNSURE | who is framed by whom in 그가 ... 모략한 것 unclear
+C07-0265 | MINOR | 모반 here = plotting betrayal; "treason" overstated | We felt betrayed by the friend who had plotted against us.
+C07-0272 | MINOR | 동생 = younger sibling, not brother | Hanging in our living room are several copies my younger sibling made by painting after famous artists' works.
+C07-0280 | MAJOR | title 대리 dropped; assistant manager Kim | The prosecution is pressing Assistant Manager Kim on the inconsistencies in the statements about the whereabouts of the document.
+C07-0288 | MINOR | 무시하며 = looked down on, not "ignored" | Minjun looked down on me because I am poor and made me feel deeply humiliated.
+C07-0290 | MINOR | 김 씨 = Kim; 모욕죄 = insult, not defamation | Kim swore at a police officer and was arrested on suspicion of insult.
+C07-0290 | GLOSS | 모욕죄 is the crime of insult, not defamation | crime of insult; contempt of a person
+C07-0291 | MINOR | 아이 sex not given; "him" invented | Jisu nursed the crying child, who was hungry, and fed them breast milk.
+C07-0298 | GLOSS | 모조지 is imitation vellum (smooth quality paper), not vellum | imitation vellum paper; high-quality smooth paper
+C07-0298 | MINOR | "vellum paper" is animal skin; 모조지 is imitation vellum | The books being published mostly have their main text printed on imitation vellum paper.
+C07-0324 | GLOSS | typo "capentry" | carpentry; woodwork
+C07-0329 | MINOR | 목덜미 = back of neck; "tilted her nape" garbled | Jisu tilted her neck back and looked up at the sky above her head.
+C07-0337 | MINOR | 목말 = shoulder ride, not piggyback | Father played with his young son by giving him a ride on his shoulders.
+C07-0339 | MINOR | 부모 sex not given; "his/himself" invented | A cruel parent hanged their own daughter with their own hands and then killed themselves.
+C07-0339 | GLOSS | 뜻 covers hanging another person too, not only oneself | hang; hang by the neck (oneself or another)
+C07-0341 | GLOSS | gloss is an untranslated romanisation | pouring water over the back and neck; neck wash
+C07-0343 | MINOR | "lifeless" added; 목석 here is literal wood and stone | Art students made their graduation works from hard wood and stone.
+C07-0344 | MINOR | 목선 = line of the neck, not clothing neckline | The line of the neck of the woman with her hair piled high was fully exposed.
+C07-0344 | GLOSS | 뜻 is line of the neck from ear to shoulders, not neckline | line of the neck; neckline
+C07-0330 | UNSURE | 사찰을 나간: temple or 査察 (inspection tour)? "went out of the temple" doubtful
+C07-0304 | UNSURE | 모쪼록 as sentence adverb "by all means"; gloss "as much as possible" fit
+C07-0377 | MINOR | subject of 목회했던 is 우리 (we served), not "the pastor" | We once visited the church where we had ministered for several years.
+C07-0385 | MINOR | 강 씨 = Kang, not Mr. Kang | The four men rushed in a crowd toward the place Kang pointed to.
+C07-0398 | MINOR | 김 씨 = Kim, not Mr. Kim | According to the law, the state confiscated Kim's property.
+C07-0399 | MINOR | 아저씨 = mister/a man; "old man" adds age | The man drove the cart into a dead end.
+C07-0405 | MAJOR | 사장님 = company president, not boss | The president gave me three months' salary all at once when I was struggling with my mother's hospital bills.
+C07-0408 | MINOR | 그 사람 sex not given; "man" invented | That person was a shameless one who talked loudly on the phone and made noise on buses and subways.
+C07-0414 | MINOR | 동생 = younger sibling, not brother | My older brother regretted that he had been too heartless toward his struggling younger sibling.
+C07-0416 | MINOR | 장인 sex not given; "his" invented | The craftsperson was immersed in their work, as if they could not hear what people were saying.
+C07-0441 | GLOSS | 못내 = unable to forget/constantly; "unforgettably" wrong word | deeply; unable to put out of one's mind
+C07-0442 | GLOSS | 못다 = not fully/unable to finish, not "not yet" | not completely; unable to finish
+C07-0409 | UNSURE | 몰이를 치다 = drive tactic; "herding tactic" naturalness and sense
+C07-0495 | MINOR | 절도 = theft, not robbery | A woman who falsely claimed she had been the victim of theft and filed a complaint against the other party was arrested for false accusation.
+C07-0517 | MAJOR | 이 사장 = President Lee; title dropped | Because his finances worsened, President Lee decided to close the restaurant indefinitely.
+C07-0533 | MINOR | 무던한 = decent/fairly good; "plain but reliable" invents meaning | Jisu has decent cooking skill.
+C07-0556 | MINOR | 의원 = lawmaker; title dropped as "Mr." | The public opinion that had been boiling over was calmed by Representative Kim's official apology.
+C07-0519 | UNSURE | 무난할 것으로 예상 = likely reach 7% without trouble; "manageable" sense
+C07-0524 | UNSURE | 무념무상 = no thoughts; "selflessness" comes from 무아지경, loses sense
+C07-0582 | GLOSS | 무생물 = non-living thing, not "inorganic substance" | inanimate object; non-living thing
+C07-0585 | MINOR | 무성의 = lack of effort/care, not "bad faith" | Tourists suffered inconvenience in using their accommodations because of the travel agency's carelessness.
+C07-0585 | GLOSS | 뜻 is not putting in effort, not bad faith | lack of effort; carelessness
+C07-0586 | MINOR | 무성의하게 = half-heartedly, not "insincere" | Because I was tired, I answered my wife's questions half-heartedly.
+C07-0608 | GLOSS | 뜻 is no thoughts or feelings, not heedlessness | detachment; freedom from thought
+C07-0614 | MINOR | 스님 sex not given; "his" invented | The monk sacrificed their whole life for people in need in a spirit of selflessness.
+C07-0620 | MAJOR | 김 대리 = Assistant Manager Kim; title dropped | After exchanging a silent glance with Assistant Manager Kim, I went out with them to smoke together.
+C07-0624 | MINOR | third-person Jisu turned into "me"; inconsistent with "Jisu got drunk" | A senior offered Jisu a drink, and since it was awkward to refuse, she kept drinking and got very drunk.
+C07-0626 | MINOR | 김 씨 = Kim, not Mr. Kim | Kim is a trader who travels overseas, buys goods, and sells them in the domestic market.
+C07-0634 | MINOR | 무욕 = freedom from desire, not unselfishness | Nature gives us, who are full of desire, the teaching of freedom from desire.
+C07-0634 | GLOSS | 무욕 = absence of desire, not generosity | freedom from desire; lack of greed
+C07-0650 | MAJOR | 사장 = company president, not director | President Park, shocked by the failure of the business, fell into a state of listlessness and did not leave the house.
+C07-0613 | UNSURE | 무쌍하게 변해 = ever-changing; "countless ways" and gloss "incomparable" fit
+C07-0685 | MAJOR | 무주택 = not owning a home, not homeless | Seungkyu's family has gone without a home of its own for more than twenty years.
+C07-0685 | GLOSS | 무주택 = owning no house, not homelessness | not owning a home
+C07-0686 | MAJOR | 무주택자 = people without a home of their own, not "homeless" | The number of people without a home of their own who dream of owning one is growing.
+C07-0699 | MINOR | 김 소설가: surname Kim dropped | Novelist Kim exercised boundless imagination and wrote a very interesting novel.
+C07-0724 | GLOSS | 뜻 is no ground for suspicion, not "innocent" | no suspicion; cleared of charges
+C07-0742 | GLOSS | 묵례 is a silent bow, not a tribute | silent bow; nod of greeting
+C07-0753 | GLOSS | 묵시 = tacit/unspoken expression, not "implication" | tacit expression; unspoken consent
+C07-0756 | MAJOR | 사장 = company president, not boss | With the president's tacit approval, he secretly dumped wastewater into the river.
+C07-0760 | UNSURE | 묵중하다 = taciturn and prudent; "deep and weighty in his mind" unclear; 군 title dropped
+C07-0765 | GLOSS | 문가 = the area beside/around a door, not the frame | doorside; area by the door
+C07-0769 | MAJOR | 김 부장 = Department Head Kim, not Mr. Kim | Department Head Kim delivered the document to the client by fax.
+C07-0777 | MINOR | 순경 sex not given; "policeman" invented | The police officer arranged the conversation between the detective and the criminal in a question-and-answer format.
+C07-0778 | MAJOR | 사장 = company president, not section chief | The president talked with the employees in a question-and-answer manner and looked into the difficulties of company life.
+C07-0780 | GLOSS | 뜻 marks the word as disparaging | leprosy (derogatory)
+C07-0781 | GLOSS | 뜻 marks the word as disparaging; "leper" lacks that | leper (derogatory)
+C07-0797 | GLOSS | 문명인 is a person, not a man | civilized person
+C07-0854 | MINOR | 문필 = writing and penmanship, not "literary style" | The teacher praised the disciple for excellent writing and penmanship.
+C07-0854 | GLOSS | 뜻 is writing and handwriting | writing and penmanship
+C07-0886 | MINOR | 끼고 = go along/around the bend, not "cross" | If you follow this river, go around the bend and over the hill, a small village appears.
+C07-0925 | MAJOR | 대리 = assistant manager, not section chief | In the midst of the serious meeting atmosphere, Assistant Manager Kim tactlessly made a joke.
+C07-0927 | MINOR | 신랑감 = prospective husband, not bridegroom | Mother is looking for a suitable husband for Jisu.
+C07-0930 | MINOR | 형/동생 rendered as untranslated "Hyung" and "brother" | My older brother threw a flat stone across the river to show his younger sibling what skipping stones was.
+C07-0933 | MAJOR | 김 사장 = President Kim, not Chairman Kim | President Kim succeeded greatly as a businessman after making efforts on both material and spiritual fronts.
+C07-0935 | MINOR | 작품 세계 = world of his works; "literary" added | The philosophy of Eastern art that pursues the unity of self and nature is well blended into his body of work.
+C07-0972 | MINOR | "Her" husband invented; owner of 남편 not given | The husband does not think of hurrying and only keeps dawdling.
+C07-0987 | GLOSS | 뭉칫돈 = large sum of money, not "bundle" | large sum of money; lump sum
+C07-0998 | MINOR | 미개인 = people of an uncivilized society; "savages" is offensive | It is said that people in uncivilized societies sleep much longer than civilized people.
+C07-0998 | GLOSS | "savage; barbarian" offensive for neutral 뜻 | uncivilized person (dated, derogatory)
+C07-1000 | MINOR | 미개척지 = land not yet opened up/developed, not "unexplored" | The polar regions of Russia still remain undeveloped land.
+C07-0965 | UNSURE | sentence structure: letters blurred like thin paint on 화선지; English clause order
+C07-0897 | UNSURE | "sitting behind him" may be added; 뒤로 물러앉다 only moved back
+END C07 (checked 1000 rows)
