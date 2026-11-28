@@ -1,0 +1,108 @@
+C11-0010 | MINOR | 뛰어난 (excellent) dropped before 감독 | Everyone who heard the excellent national football team coach's resignation speech felt regret.
+C11-0015 | GLOSS | passive; 'hoard' is wrong sense | be left unused; be buried in oblivion
+C11-0016 | GLOSS | 'be buried' is passive, 'hoard' wrong sense; verb is active | leave unused; let go to waste; bury
+C11-0017 | MAJOR | 사장님 = company president, not boss | The president spent his or her own money to replace all the desks in the office with new ones.
+C11-0024 | MAJOR | 과장 = section chief, not manager | At the meeting, Section Chief Kim ruthlessly criticized Assistant Manager Choi's opinion.
+C11-0029 | GLOSS | gloss garbled; 뜻 is the eight characters of birth date/time | the four pillars (eight characters) of one's birth date and time; fate
+C11-0032 | MAJOR | 부장 = department head, not 'Chief' | Department Head Choi decided to resign from the post of department head because they were implicated in a corruption scandal.
+C11-0043 | MINOR | 사람 unsexed; 'man' invented | A person who made a habit of impersonating a lawyer and committing fraud was arrested.
+C11-0049 | UNSURE | 총재 rendered 'party leader'; 'party' not in Korean; 경선 as primary
+C11-0050 | UNSURE | 악어 rendered 'alligator' vs generic crocodile
+C11-0055 | GLOSS | gloss 'corollary; natural consequence' wrong for 사필귀정 | everything returns to the right path; justice prevails in the end
+C11-0060 | GLOSS | gloss is a sentence, not a noun sense | speculative nature; tendency to hope for windfall luck
+C11-0059 | UNSURE | gloss 'speculation' vs 뜻 hoping for windfall luck
+C11-0084 | GLOSS | 삭신 = muscles and joints, not whole body | muscles and joints; the body's flesh and bones
+C11-0084 | UNSURE | 삭신이 저렸다: 'whole body ached' vs muscles/joints ached or tingled
+C11-0089 | MINOR | 김 씨 = Kim, 'Mr.' invented | Kim went deep into a remote mountain area and lived farming potatoes.
+C11-0101 | UNSURE | gloss 'wild berry; mountain berry' vs 산딸기 = wild raspberry
+C11-0106 | GLOSS | gloss is a full sentence | forest-bathing area; forest recreation area
+C11-0123 | UNSURE | 산세 = shape of a mountain; 'terrain' acceptable?
+C11-0127 | GLOSS | gloss carries explanatory sentence | landscape painting
+C11-0138 | GLOSS | 'be sparse' is not 흩어져 있다 | be scattered; be dotted about
+C11-0139 | GLOSS | 'be sparse' is not 흩어져 있다 | be scattered; be dotted about
+C11-0140 | MINOR | 사업가 'businessman' invents sex of 나 | I went through all kinds of hardships and, after struggling, achieved great success as a business owner.
+C11-0168 | MINOR | 'his' for 유민 contradicts house convention (she) | Yumin quietly hid in the room to play a prank on her younger sibling.
+C11-0185 | MINOR | 형 (older brother) and 동생 lost; 'his' ambiguous | Seeing his older brother's fierce expression, the younger sibling was frightened and burst into tears.
+C11-0189 | MINOR | 살상 = killing and injuring; injuring dropped | A group that deliberately killed and injured civilians was caught.
+C11-0193 | UNSURE | whose lifetime: father's or grandfather's in 살아생전
+C11-0195 | MINOR | 계곡의 살얼음판 = thin ice in valley, not 'thinly frozen valley' | They fell into the water while crossing the thin ice on the stream in the valley.
+C11-0198 | GLOSS | 살인죄 = the crime of murder, not a 'charge' | murder (the crime)
+C11-0203 | GLOSS | transitive 살찌우다 = make fat | fatten; make gain weight
+C11-0205 | MINOR | 'his' business invented; no person in Korean | Thanks to the success of the business, the family's difficult financial situation improved greatly.
+C11-0225 | GLOSS | gloss is a sentence; 삼복 = the three hottest periods | dog days; the sweltering heat of midsummer
+C11-0228 | GLOSS | 'hermitage' is wrong for 삼수갑산 | a remote, hard-to-reach place (like exile in Samsu and Gapsan)
+C11-0236 | GLOSS | gloss is a garbled sentence | funeral held on the third day after death; three-day funeral
+C11-0239 | MAJOR | 삼족 = paternal, maternal and wife's kin, not three generations | The punishment of wiping out the three clans of one's relatives was a very severe penalty imposed on those who rebelled against the state.
+C11-0252 | GLOSS | gloss is a sentence | Sapsaree; shaggy Korean dog breed
+C11-0263 | UNSURE | 새로 부임한 attaches to 최 감독 or players?
+C11-0283 | MINOR | 국회 의원 = lawmaker, not congressman | The lawmaker is suspected of receiving bribes worth 10 million won.
+C11-0293 | MINOR | 'his' for 유민 contradicts house convention (she) | Yumin suppressed her anger and pretended not to hear their vulgar words.
+C11-0297 | GLOSS | gloss is garbled explanatory text | commoner; ordinary person (not yangban)
+C11-0320 | MINOR | 상대방 unsexed; 'him' invented | The man kept pointing his finger at the other person and swearing at them with vulgar language.
+C11-0322 | MINOR | 동생 unsexed; 'younger brother' invented | The older brother gave up his inheritance rights and passed all of his parents' estate on to his younger sibling.
+C11-0334 | GLOSS | 상술 = knack for business, not strategy/gimmick | business skill; knack for trade
+C11-0337 | GLOSS | 'habitual crime' is not the 뜻 (a person) | habitual offender; repeat offender
+C11-0338 | MINOR | 그 사람 unsexed; 'man' invented | That person was a habitual gambler who would pick up hwatu cards at every chance.
+C11-0347 | GLOSS | 'be extinct' wrong for 상실되다 | be lost; vanish
+C11-0360 | GLOSS | gloss is a garbled sentence | funeral bier; bier for carrying a coffin
+C11-0366 | MINOR | 상용 = everyday use, not 'commercial' | In just twenty years, Korea achieved everyday use of computers and the internet.
+C11-0378 | GLOSS | 'permanent seat' wrong; 상임 = standing/permanent post | permanent; standing; full-time (post)
+C11-0384 | GLOSS | gloss truncated and garbled | great transformation of the world (mulberry fields turning into blue sea)
+C11-0388 | MINOR | 간부 = senior staff/executives, not 'department heads' | The executives brought the issue of employee welfare to the senior staff meeting.
+C11-0406 | GLOSS | 상충되다 is 'conflict', not 'be contradicted' | conflict; clash
+C11-0409 | GLOSS | 'be conflicted; be clashed' ungrammatical for 상치되다 | conflict with each other; be at odds
+C11-0414 | UNSURE | 'aspects that correspond' vs having things in common/mutual accord
+C11-0429 | GLOSS | 상행선 = line heading toward Seoul, not 'going up' | up line; Seoul-bound line
+C11-0432 | GLOSS | 상현달 = first quarter (half) moon, not crescent | first quarter moon; waxing half moon
+C11-0432 | MINOR | 'waxing crescent' contradicts half moon in Korean | The first quarter moon gradually waxes from a half moon into a full moon.
+C11-0433 | GLOSS | 상형 = imitating shape (pictograph) | pictographic form; imitation of an object's shape
+C11-0444 | GLOSS | gloss is a full sentence | satba; wrestling belt
+C11-0465 | MINOR | 'married a stepmother' garbled | Father divorced my mother and, ten years later, married my stepmother.
+C11-0466 | GLOSS | 'blessing in disguise' is not the 뜻 | the unpredictability of fortune and misfortune
+C11-0466 | MINOR | 새옹지마 = fortune/misfortune unpredictable, not 'blessing in disguise' | Life is unpredictable, like the old man's horse, so even if things are hard now, a good day will surely come.
+C11-0468 | MINOR | 새초롬하다 = aloof/cool, not 'sulky' | Minjun was worried about his girlfriend's aloof attitude.
+C11-0468 | GLOSS | 'look sour' wrong; 뜻 coolly indifferent | be aloof; be standoffish
+C11-0469 | UNSURE | 'coy' vs 뜻 coldly indifferent
+C11-0472 | GLOSS | 새침데기 is a person, gloss 'being coy' | prim and aloof person
+C11-0473 | UNSURE | 'coy' vs 뜻 coldly indifferent
+C11-0482 | MINOR | 노인 unsexed; 'old man' invented | An elderly person with snow-white hair was sitting under the shade of a tree.
+C11-0485 | MINOR | 언니 = my older sister, rendered 'The woman' | My older sister, beautifully dressed in a saekdong jeogori, was truly beautiful.
+C11-0485 | GLOSS | gloss garbled and truncated | multicolored striped fabric or paper (saekdong)
+C11-0486 | GLOSS | gloss is only romanisation | clothes made with multicolored striped fabric (saekdong)
+C11-0497 | UNSURE | 'smiled and pouted' vs 샐쭉 mouth moving to one side like a smile
+C11-0503 | GLOSS | 샘터 = place where a spring wells up, not 'fountain' | spring; place where a spring wells up
+C11-0508 | GLOSS | gloss is garbled sentence | raw galbi (unfrozen, unseasoned ribs)
+C11-0531 | MINOR | 하루아침에 = suddenly/overnight, not 'in the morning' | A perfectly healthy person suddenly collapsed overnight.
+C11-0539 | MINOR | 시인 = poet, rendered 'The writer' | The poet breathed a sense of life into the writing through rhythm.
+C11-0559 | UNSURE | 'fresh live shrimp': 생새우 is raw/fresh, 'live' not in 뜻
+C11-0571 | MINOR | 김 씨 = Kim, 'Mr.' invented | Kim is being treated at a urology clinic for a reproductive organ disease.
+C11-0577 | MINOR | 'love of raising offspring must come from love' circular/garbled | Whether human or animal, the heart that raises offspring must come from love.
+C11-0587 | MINOR | 미나리 is water dropwort (minari), not watercress | Jisu can finish a whole bowl of rice in no time with just a dish of fragrant minari saengchae.
+C11-0592 | MINOR | 'Angered' added; Korean says only scolded | After being scolded by his mother, he picked a fight with his younger sibling for no reason.
+C11-0595 | MINOR | 생필품 매장 = daily-necessities store, not 'grocery store' | The daily necessities store, which sold goods cheaply and even delivered for free, was popular with the villagers.
+C11-0599 | GLOSS | gloss misses 뜻: range of daily activity | living area; sphere of daily activity
+C11-0601 | UNSURE | 생활사 'life history' vs history of how people live
+C11-0609 | GLOSS | gloss is only romanisation | bright and pretty (looking)
+C11-0609 | MINOR | 귀여운 (cute) dropped | Yumin bought a bright, pretty, cute one-piece dress.
+C11-0610 | GLOSS | gloss is a sentence, not a verb gloss | be bright and pretty
+C11-0612 | GLOSS | 서간문 = epistolary style, not 'letter writing' | epistolary style; letter-form writing
+C11-0631 | GLOSS | 뜻 is writing and painting, gloss omits painting | calligraphy and painting
+C11-0632 | MAJOR | 김 사장 = President Kim, not 'Mr. Kim' | President Kim's speech had a long opening, so it failed to hold the employees' attention.
+C11-0645 | GLOSS | 서민층 = ordinary/common people, not 'working class' | the common people; ordinary people (as a class)
+C11-0645 | MINOR | 'working class' narrows 서민층 | The rise in tuition fees is especially increasing the suffering of ordinary people.
+C11-0704 | GLOSS | 서화가 paints as well as writes | calligrapher and painter
+C11-0710 | GLOSS | 'stoneware' not in 뜻; 석기 = stone tools | stone tool
+C11-0713 | MINOR | 김 씨 = Kim, 'Mr.' invented | Kim paid money and got their son released from the police station cell.
+C11-0719 | GLOSS | 뜻 marks it derogatory | stonemason (derogatory)
+C11-0725 | MINOR | 김 씨 = Kim, 'Mr.' invented | Kim works digging coal at a mine.
+C11-0728 | MINOR | 아주머니 = woman, not romanised 'Ajumas' | Women were picking oysters from the rocks on the tidal flat.
+C11-0738 | MINOR | 김 씨 = Kim, 'Mr.' invented | Kim had foresight about the situation of the times.
+C11-0742 | MINOR | 김 씨 = Kim, 'Mr.' invented | Kim was diagnosed as being in the terminal stage of cancer.
+C11-0751 | MINOR | 선구자 here = person at head of procession, not 'pioneer' | The soldiers marched in line following the person at the front.
+C11-0751 | GLOSS | 뜻 is the person at the front of a procession | person at the head of a procession
+C11-0753 | MINOR | 선남선녀 = good ordinary people; 'handsome' invented | Seung-gyu and Jisu are kind, good-hearted people.
+C11-0754 | GLOSS | gloss 'angel' wrong; garbled explanatory text | fairy; celestial maiden
+C11-0758 | MINOR | 선도자 = leader, not 'pioneer' | When the leader began to sing, the rest of the people sang along with them.
+C11-0761 | MINOR | 그 사람 unsexed; 'man' invented | That person was accused of being an instigator of illegal demonstrations and was arrested by the police.
+C11-0764 | GLOSS | 'chillily' is not a word | with a chill; chillily cool
+C11-0767 | UNSURE | 선량 rendered 'legislator'; 뜻 says simply an excellent person chosen

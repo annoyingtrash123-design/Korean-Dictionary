@@ -1,0 +1,106 @@
+C09-0012 | GLOSS | "white gold" is a different alloy; 백금 is platinum | platinum
+C09-0014 | UNSURE | gloss "for a good while" vs 백날 = very many days; sense strength
+C09-0018 | GLOSS | gloss names the couple, but 백년해로 is the act of growing old together | growing old together in lifelong marital harmony
+C09-0021 | GLOSS | 백모 is specifically the wife of father's eldest brother | eldest paternal uncle's wife; aunt
+C09-0034 | GLOSS | 백선 is a selection of one hundred, not "hundred pieces" | selection of one hundred (best works)
+C09-0037 | MINOR | white pine is a different tree; 백송 is lacebark pine | The children were so busy peeling the deeply cracked bark of the lacebark pine that they lost track of time.
+C09-0044 | GLOSS | 백옥 is white jade, not "white gem" | white jade
+C09-0051 | UNSURE | "in broad daylight" for 백일하에 탄로나다 may be too literal
+C09-0064 | MINOR | "his" for Yumin (she); inconsistent pronoun | Since her swimming did not improve, Yumin wiped out everything she had learned and started over from basic posture.
+C09-0064 | GLOSS | gloss garbled | wiping the slate clean; returning to a blank state
+C09-0065 | MINOR | "Whether his skill had..." is an incomplete garbled guess (-는지) | Perhaps his skill had been wiped clean: the man who had won the world championship failed to advance to the main round this time.
+C09-0066 | GLOSS | 백지화하다 is transitive (to wipe blank), gloss says "become" | to wipe blank; to reset to a blank state
+C09-0069 | MINOR | added "Since" causation and "she is a different person" | After giving birth and raising her child, Jisu's life changed 180 degrees from what it had been.
+C09-0075 | UNSURE | gloss "big-eyed herring" for 밴댕이; cannot verify the species
+C09-0079 | MINOR | 면박을 주다 is rebuke/scold, not tease | I rebuked Jisu a little, and she narrowed her eyes and glared at me.
+C09-0089 | MINOR | 급해진 물살 = quickened current, not "rapidly rising" | The swift current crashed against the side of the boat with a noise and broke apart.
+C09-0094 | MINOR | 버그러지다 = come apart with gaps, not "warped" | Jisu fitted the box that had come apart back together.
+C09-0113 | GLOSS | gloss too vague for 버릇 (vulgar) | manners; (bad) habit (vulgar)
+C09-0117 | MINOR | 동생 sex not given; "brother" invented | My younger sibling behaved rudely in front of relatives and was scolded by Father.
+C09-0130 | UNSURE | gloss "ringworm" vs 뜻 white flaking skin from malnutrition
+C09-0150 | MINOR | "slicked back" added; Korean only says lots of mousse applied | Seung-gyu's hair gleamed because he had put on a lot of mousse.
+C09-0154 | GLOSS | "in a balance" is wrong/unclear for 번듯이 | upright; straight; neatly
+C09-0155 | GLOSS | "well-balanced" does not match 뜻 (upright, not tilted) | upright; straight; neat
+C09-0160 | MAJOR | 과장 = section chief, not "Manager" | Section Chief Kim's eyes flashed when he saw him come into the meeting room thirty minutes late.
+C09-0169 | GLOSS | "reproductivity" is not a standard word | fecundity; reproductive capacity
+C09-0198 | GLOSS | "become sober" is wrong; 정신이 번쩍하다 = snap alert | snap to attention; come to one's senses
+C09-0202 | GLOSS | "main street" misses the bustling commercial district sense | bustling downtown district
+C09-0207 | MAJOR | 과장 = section chief, not "Manager" | Section Chief Kim could not suppress their anger at their subordinate's rude attitude, and their face turned red.
+C09-0235 | UNSURE | "so widely, and so seriously" garbled; 벌쭉 sense
+C09-0243 | GLOSS | 벌컥 = suddenly in anger, "fiercely" is off | suddenly (in anger); abruptly
+C09-0244 | GLOSS | 벌컥벌컥 = repeatedly suddenly angry, "fiercely" is off | in sudden angry outbursts
+C09-0263 | UNSURE | 기세 rendered "momentum"; 함부로 범접하다 = carelessly approach?
+C09-0274 | GLOSS | 법당 is the main Buddha hall of a temple, not a "sermon hall" | Buddha hall; main hall of a Buddhist temple
+C09-0299 | GLOSS | 법치 = rule of law, not "constitutional government" | rule of law
+C09-0300 | GLOSS | "legalism" is a different doctrine; 법치주의 = rule of law | rule of law (principle)
+C09-0312 | MINOR | child's sex not given; "he" invented | The child smiled broadly at the doll given to them as a gift.
+C09-0314 | MINOR | child's sex and "I" not given; "he" invented | When a doll was put in the child's hands, the child beamed.
+C09-0317 | UNSURE | 선물로 사온 책: who bought/gave the book is unclear; "they had bought" may be wrong
+C09-0334 | MINOR | 베짱이 is a katydid/bush cricket, not grasshopper | On summer nights in the grassland, the chirping of insects such as katydids and bush crickets could be heard.
+C09-0334 | GLOSS | 베짱이 is a katydid (long-horned grasshopper), not a grasshopper | katydid; bush cricket
+C09-0342 | GLOSS | 벼랑길 is a path along a cliff, not the cliff | cliff path
+C09-0343 | MINOR | 벼르다 = be set on doing it, not "looking forward to" | Jisu can finally read the book she had been meaning to read for a month.
+C09-0343 | GLOSS | "look forward to" is wrong; 벼르다 = intend firmly and wait for the chance | be determined to; intend to do; bide one's time
+C09-0362 | MAJOR | 사장님 = company president, not "boss" | The president is whimsical: several times a day they say they will fire someone, then ask them to come back.
+C09-0371 | MINOR | garbled: compares "how it began and how it is now" instead of early vs present form | Pansori has undergone many changes, so its present form is very different from its beginnings.
+C09-0376 | MINOR | garbled: the frontier lies at the country's edge, beyond the law's reach | They fled to a remote frontier region at the end of the country, so far away that the power of the law did not reach it.
+C09-0377 | UNSURE | 변변찮은 용모 = poor-looking, "unremarkable" may be too weak
+C09-0379 | MAJOR | 변변히 생기다 is about his looks; "anything decent to his name" is wrong | He was not even decent-looking himself, yet he judged women by their looks.
+C09-0385 | MINOR | 김 씨 should be "Kim", not "Mr. Kim" | Kim was a famous silent-film narrator, more popular than the actors.
+C09-0398 | MINOR | 변심하다 = have a change of heart/turn fickle, not "changed their mind" | After succeeding, my friend forgot their difficult past and had a change of heart.
+C09-0401 | MINOR | thief's sex not given; "himself" invented | The thief disguised themself as a woman to avoid the police.
+C09-0410 | MINOR | 변조된 모형 = altered/modified model; "falsified" adds forgery | He imported a modified model from abroad.
+C09-0425 | UNSURE | 변혁 = sudden drastic change; "reform of its system" may be too weak
+C09-0436 | MAJOR | 의원 = lawmaker, not "Congressman" | Lawmaker Kim said that citizens' everyday lives are not separate from politics.
+C09-0440 | GLOSS | typo "bizzare" | eccentric; peculiar; bizarre
+C09-0474 | MINOR | 일병 = private first class, not "Private" | Private First Class Kim manages weapons such as cannons in their unit.
+C09-0501 | GLOSS | "bacillus" is too narrow for 병원균 | pathogen; disease germ
+C09-0526 | MINOR | 감독 of a team with players = coach/manager, not "Director" | Coach Park brought in new players to bolster the team's strength.
+C09-0531 | UNSURE | "substitute admission" for 보결로 입학; sense of admission to fill a vacancy
+C09-0553 | MINOR | 보물단지 is a jar (항아리), not a "box" | Our family's treasure jar holds expensive accessories.
+C09-0553 | GLOSS | garbled gloss | treasure jar
+C09-0554 | MINOR | "for us couple" is garbled; 우리 부부 = my spouse and I | For my spouse and me, the greatest treasure is our only daughter, Jisu.
+C09-0567 | MINOR | lawmaker's sex not given; "he" invented | That lawmaker is strongly conservative, so they do not readily accept radical reform proposals.
+C09-0597 | UNSURE | gloss "incentive" vs sentence use as living-support payment; sense unclear
+C09-0606 | MINOR | 아저씨 = mister/middle-aged man, not kin "Uncle" | The man begged me to lend him the money we had agreed on, saying he had come up with the deposit.
+C09-0607 | GLOSS | typo "guranteed" | be guaranteed
+C09-0611 | MAJOR | 과장 = section chief, not "manager" | The company appointed Minjun as section chief of the management team.
+C09-0624 | GLOSS | 보푸라기 = lint/fuzz balls (pills), not "nap" | lint; fuzz; pills
+C09-0631 | MINOR | child's sex not given; "him" invented | The woman put the child in a baby walker and had them practice taking their first steps.
+C09-0655 | MAJOR | 부장 = department head, not "Director" | Department Head Kim, who was being investigated in connection with the corruption case, is said to be able to return to work now that their name is cleared.
+C09-0656 | MINOR | 감독 with players = coach/manager, not "Director" | Coach Kim brought back the player who had once retired after causing problems, returning them to the team.
+C09-0663 | GLOSS | literal "abode of demons"; 뜻 is figurative | den of evil; hotbed of corruption
+C09-0666 | UNSURE | 장교 복무자 rendered "Officers"; sense of 복무자 vs regular officers unclear
+C09-0669 | MINOR | 복병 are hidden troops; "hiding an ambush" is garbled | In that battle, the general won a major victory by hiding ambush troops along the route the enemy would pass.
+C09-0670 | MINOR | -ㄴ지 guess garbled as "Whether from" | Perhaps because the ligaments were stretched in a sprained ankle, the outer anklebone was swollen and puffy.
+C09-0675 | UNSURE | 복스럽게 먹다 = eat appetizingly/with blessed look; "heartily" may differ
+C09-0678 | MINOR | 김 씨 should be "Kim", not "Mr. Kim" | Kim, who had been wrongly accused and was serving a three-year sentence, was cleared after the real culprit was caught.
+C09-0696 | MINOR | friend's sex not given; "him" invented | Seung-gyu gave his friend a lucky strainer as a gift, wishing them good luck in the new year.
+C09-0702 | MAJOR | 과장 = section chief, not "manager" | When Seung-gyu returned to work, he was able to return to his former post as section chief.
+C09-0726 | UNSURE | 본때 있는 집안 rendered "prestigious"; 뜻 is model/worth boasting about
+C09-0727 | GLOSS | "benchmark" is wrong for 본뜨다 | imitate; model oneself on; copy
+C09-0747 | MINOR | "I had enjoyed" invents a first person; it is Minjun's hobby | The photography Minjun used to enjoy as a hobby became his main job.
+C09-0778 | GLOSS | "spring greeting" is unclear for 봄맞이 | welcoming spring; spring preparations
+C09-0787 | MINOR | 김 씨 should be "Kim", not "Mr. Kim" | Kim endures the hard work at the office, waiting only for payday.
+C09-0788 | UNSURE | 낮잡아 이르는 말 (derogatory) lost in "salaried worker"
+C09-0795 | MINOR | 김 씨 should be "Kim", not "Mr. Kim" | While walking down the street, Kim suffered the mishap of falling into a sewer.
+C09-0796 | MINOR | doubled "nearly" garbled; 치한으로 몰려 = being accused as a groper | Seung-gyu nearly got roughed up on the subway after being accused of being a groper.
+C09-0812 | UNSURE | 붉은 인장 rendered "red seal ink"; seal vs ink
+C09-0817 | GLOSS | "suture; stitch" is wrong; 봉함하다 = seal an envelope | seal (an envelope or package)
+C09-0823 | UNSURE | 뜻 says surtax; translation uses value-added tax
+C09-0877 | MINOR | -는지 is a guess ("as if a ship was coming in"), stated as fact | A boat horn rang out along the wharf, as if a ship were coming in.
+C09-0884 | GLOSS | "inequation" is non-standard | inequality
+C09-0898 | GLOSS | "with a cough" is wrong; 부르릉 is an engine sound | vroom (engine roar)
+C09-0901 | GLOSS | "with a cough" is wrong; engine sound | vroom-vroom
+C09-0906 | MINOR | 부르트다 = blister; "chapped" is a different condition | When I am tired, I sometimes get a nosebleed or blisters on my lips.
+C09-0909 | GLOSS | "with a cough" is wrong; engine sound | vroom
+C09-0910 | GLOSS | "with a cough" is wrong; engine sound | vroom-vroom
+C09-0921 | GLOSS | 부사어 is an adverbial phrase/modifier, not "adverb" | adverbial (phrase or modifier)
+C09-0944 | MINOR | 김 씨 should be "Kim", not "Mr. Kim" | Kim was arrested by police on suspicion of stealing someone else's car and selling its parts.
+C09-0959 | GLOSS | "flutter" is wrong; 뜻 is rain or snow falling quietly | drizzle; fall softly
+C09-0962 | MINOR | 부식 of wood = rot; "corrodes" fits metal | If wood has a lot of moisture, it rots quickly and becomes unusable.
+C09-0966 | MINOR | 부실화 of a bank = becoming unsound; "weakened" is vague | If a bank becomes unsound, the people who deposited money will be harmed.
+C09-0966 | GLOSS | "becoming weak" misses the sense of becoming unsound/hollow | becoming unsound; becoming hollow in substance
+C09-0970 | MAJOR | 부장님 = department head, not "boss" | Because the department head kept saying things that hurt my pride, anger rose in me without my realizing it.
+C09-1000 | GLOSS | 부임하다 = go to take up a post, not "assign; appoint" | take up a post; proceed to a new post
+END C09 (checked 1000 rows)

@@ -1,0 +1,125 @@
+C10-0004 | GLOSS | 뜻 is bound/unable to act freely; "uncomfortable" not in it | not free; restricted
+C10-0005 | GLOSS | 부자유하다 = restricted/unable to move freely; "uncomfortable" is off | not free; restricted
+C10-0005 | UNSURE | 걷기가 부자유했다: "uncomfortable" vs "difficult/hampered"
+C10-0007 | GLOSS | 뜻 is frivolous and vulgar, not "wild; reckless" | frivolous and coarse
+C10-0013 | MINOR | causal link garbled: measures are for students maladjusted to school | Measures are urgently needed for students struggling with maladjustment to school.
+C10-0017 | MINOR | 어쩌면 here is exclamatory "how"; "perhaps" wrong | They say like father, like son; how can his personality be such a spitting image of his dad!
+C10-0026 | UNSURE | 경조사 rendered "weddings and funerals"; gloss "condolence" one-sided
+C10-0037 | UNSURE | 부지런을 피우다 = bustle about; "started early... showing diligence" unclear
+C10-0044 | UNSURE | 부질없이 sat crying: "in vain" vs pointlessly; 강아지 puppy fine
+C10-0057 | GLOSS | 부추 is Chinese/garlic chives, not leek | Chinese chives; garlic chives
+C10-0057 | MINOR | 부추 rendered "leeks"; it is garlic chives | On rainy days, Mother used to make pancakes with fragrant garlic chives for us.
+C10-0058 | GLOSS | 뜻 is encourage/urge on someone; "instigate; incite" too negative | egg on; urge on; encourage
+C10-0060 | MINOR | 친구에게 is one friend; English says "friends" | Jisu, drunk, was helped home by her friend.
+C10-0061 | GLOSS | 부칙 = supplementary provisions, not "bylaw" | supplementary provisions; addenda
+C10-0069 | UNSURE | 부풀리다 gloss "build up" vs raise (hopes); "never keep" for 못할 ok?
+C10-0081 | UNSURE | 자리에 드러누워 = lay in bed vs "on the floor"; 부황 gloss
+C10-0097 | UNSURE | 고지를 북방 3킬로미터 남기고: attachment of 북방 to summit/distance
+C10-0105 | UNSURE | 북적 떠들어 대는: gloss "in a bustle"; translation drops crowd sense
+C10-0147 | MAJOR | 사장 = company president, not "boss" | When the company president's misconduct came to light, the company was engulfed in turmoil.
+C10-0151 | GLOSS | "schism" not in 뜻 (splitting apart and standing separately) | separation; split; division
+C10-0159 | MAJOR | 사장 = company president, not "boss" | The company president urged the departments with poor performance to make greater efforts.
+C10-0164 | UNSURE | 차등을 두어 "allocated with differences" awkward; sense of unequal shares
+C10-0176 | MINOR | 고마운 물질 = valuable/welcome substances; "grateful substances" garbled | The various secretions that come out of the body are valuable substances that protect our bodies.
+C10-0190 | UNSURE | 분수없이 gloss "not wisely" vs lacking sense of one's place; "recklessly" ok?
+C10-0207 | UNSURE | 정신 분열증 sentence: schizophrenia vs split-personality sense in 뜻
+C10-0217 | MINOR | 추상적인 개념으로 = "as an abstract concept"; English says divided into concepts | Time, as an abstract concept, cannot be divided, but for convenience it is segmented into various units.
+C10-0222 | UNSURE | 애꿎은 = innocent/blameless; "had nothing to do with her" wording
+C10-0225 | GLOSS | 분출되다 is passive; gloss lists active spout | be spouted out; gush out
+C10-0233 | MINOR | 분통이 터지다 = burst with rage; "chagrin" understates | Seung-gyu could only fume with rage, since no one believed in his innocence.
+C10-0233 | GLOSS | 분통 = indignation/fury, "chagrin" too weak | pent-up anger; indignation
+C10-0237 | MINOR | 분패 = narrow, regrettable loss; English drops narrowness | Because of our narrow, bitter defeat in the last battle, our soldiers' morale fell greatly.
+C10-0246 | UNSURE | 제사 rendered "memorial service" for ancestral rite
+C10-0269 | MINOR | 불개미 = red ant, not fire ant (different species) | A baby was bitten by red ants, and their arm swelled up.
+C10-0274 | GLOSS | "lousy" not in 뜻 (dirty, not clean) | filthy; unclean; dirty
+C10-0281 | UNSURE | 고발되다 rendered "reported": legally accused/filed complaint against
+C10-0284 | GLOSS | 불구 = disability/impairment of body part; "deformity" off | disability; physical impairment
+C10-0287 | GLOSS | "cripple" is offensive | disabled person; person with a disability
+C10-0298 | MINOR | 노인 is unsexed; "old man" invents gender | The elderly person's body, frozen by the cold, slowly thawed in the heat of the hearth.
+C10-0319 | MINOR | 불러오다 = summon; "brought ... back" adds "back" | Teacher Park called Minjun to the classroom.
+C10-0320 | MAJOR | 사장 = company president, not "boss" | The company president summoned a capable employee from a regional office to headquarters.
+C10-0321 | MINOR | 불로장생 = not aging and long life; longevity dropped | In the past, kings longed for eternal youth and long life in order to keep their power.
+C10-0321 | GLOSS | 불로장생 includes long life | eternal youth and longevity
+C10-0330 | MAJOR | 김 과장 = Section Chief Kim; -게 됐다 = ended up retiring, not "about to" | Section Chief Kim ended up retiring in disgrace because of their incompetence.
+C10-0335 | GLOSS | "regardlessness" is garbled; 뜻 = not asking/disclosing | not asking; disregard
+C10-0337 | MAJOR | 불문곡직 = flatly, without weighing right or wrong; English garbled | My father was a rigid man and flatly refused even to talk with people who thought differently from him.
+C10-0338 | MINOR | 불문곡직하고 = regardless of; English says "without asking about"; 감독 = coach | Coach Kim encouraged the players who had done their best, regardless of the match result.
+C10-0351 | MINOR | 불벼락이 떨어진 = hit by sudden heavy fire; "fiery wrath" garbled | Every house hit by the sudden barrage of fire was burned to nothing.
+C10-0364 | GLOSS | 불사르다 = burn up/away, not "burn out" | burn up; burn away
+C10-0369 | UNSURE | 불성실 납세자: "insincere" vs unfaithful/dishonest in paying taxes
+C10-0370 | UNSURE | 불성실한 사람 for lateness: "insincere" vs not conscientious
+C10-0385 | MINOR | 성당 = Catholic church; "cathedral" overstates | Minjun, who was a non-believer, began attending the Catholic church through his friend's evangelism.
+C10-0388 | GLOSS | 뜻 = bulging out here and there; "abruptly; suddenly" off | bulging out here and there; popping up
+C10-0398 | MINOR | 불여우 = red fox; "vixen" means female fox | A red fox is eating a mouse.
+C10-0401 | GLOSS | 뜻 = state where change occurs; "discontinuous line" not that | discontinuity; abrupt change
+C10-0414 | MAJOR | 사장 = company president, not "boss" | President Park is a vicious company president who makes a habit of unjust conduct.
+C10-0427 | MAJOR | 김 과장 = Section Chief Kim, not "Manager" | Section Chief Kim did not attend this morning's strategy meeting because they were getting treatment at the hospital.
+C10-0429 | MINOR | 김 씨 = Kim, not "Mr. Kim" (sex not given) | Kim was an uninvited guest who stayed at our house for a long time without reading the room.
+C10-0434 | GLOSS | "malignity" wrong; 불치 = incurable condition | incurability; being hard to cure
+C10-0435 | MINOR | 최 씨 = Choi, not "Mr. Choi" | Choi passed away half a year after being diagnosed with an incurable disease.
+C10-0436 | MINOR | 불침 = glowing matchstick charcoal, not a needle | Seung-gyu jabbed his sleeping younger sibling's finger with a glowing matchstick ember.
+C10-0436 | GLOSS | 불침 = burning matchstick charcoal used in pranks, not needle | burning matchstick ember
+C10-0448 | MINOR | 김 선생님 reduced to "The teacher"; name dropped | Teacher Kim's book became a bestseller a week after publication and sold like hot cakes.
+C10-0453 | MINOR | 불하를 받다 = bought state land; "through disposal" garbled | Kim built a building on land sold to them by the state.
+C10-0453 | GLOSS | 불하 = sale of state property to individuals | selling off of state property
+C10-0462 | UNSURE | 불혹의 정신 rendered "unswayable forty-year-old"; age sense vs 뜻
+C10-0466 | MAJOR | 아주머니 = a (middle-aged) woman, not "aunt" | The woman forgave her son's lack of filial duty in abandoning her.
+C10-0470 | GLOSS | 붉어지다 = turn red (leaves), not "blush" | turn red; redden
+C10-0471 | UNSURE | 붉으락푸르락 translated "red and blue"; likely flushed and pale with anger
+C10-0494 | MINOR | 김 씨/이 씨 = Kim/Lee, not "Mr." (sex not given) | Kim was tall enough to rival Lee.
+C10-0509 | UNSURE | 너무 자주 감아도 rendered "Even if you wash too often"; concessive vs causal
+C10-0516 | UNSURE | 비련 gloss "tragic love" vs 뜻 sorrow from longing; 비련의 아픔 rendering
+C10-0523 | MINOR | 정 씨 = Jeong, not "Mr. Jeong" (sex not given) | Jeong died an untimely death after being hit in a traffic accident.
+C10-0565 | MINOR | 구속됐다 for the murder; "arrested for their heartlessness" misleads | Heartless parents who murdered their adopted son for insurance money were arrested by police.
+C10-0557 | UNSURE | 비위를 돋운다: whets appetite vs gloss "appetite" for 비위
+C10-0604 | MINOR | 도둑 sex not given; "his back" invented | The detective twisted the thief's arms behind their back and held them.
+C10-0606 | MINOR | 범인 sex not given; "his face" invented | The criminal's arm was twisted by the detective, and their face showed pain.
+C10-0620 | MAJOR | 이 과장 = Section Chief Lee, not "Assistant Manager" | Section Chief Lee felt dissatisfied with the irrationality within the organization and decided to quit.
+C10-0624 | GLOSS | typo "lightening" (should be lightning) | fast as a flying tiger; fast as lightning
+C10-0650 | MINOR | 안건 = agenda item/proposal, not "bill" | That agenda item was ultimately excluded from this year's policies because of its scanty budget.
+C10-0653 | MAJOR | 사장 = company president, not "boss" | Employees felt stress whenever the company president mocked their mistakes.
+C10-0658 | GLOSS | 빈칸 = blank space/box, not "empty column" | blank; blank space
+C10-0661 | GLOSS | "not missing" garbled; 빈틈없다 = no gaps, tight | without gaps; tight; flawless
+C10-0662 | GLOSS | "without a missing part" garbled | without a gap; solidly
+C10-0668 | MINOR | 기운 없이 (flu) = listlessly; "lazily" wrong sense | Minjun, who had the flu, kept dragging himself around listlessly even after taking medicine.
+C10-0667 | UNSURE | 빌빌: gloss "slowly" vs listless/weak movement
+C10-0582 | UNSURE | 철없는 지수 rendered "naive": immature/thoughtless
+C10-0676 | MINOR | 그만이 = only he; "only one" drops the person | In the battlefield where bullets rained down thick and fast, nearly everyone lost their lives, but only he came back alive.
+C10-0684 | UNSURE | 빙글거리는 = grinning; "smirking" adds a negative tone
+C10-0695 | GLOSS | 빙자 = using as a pretext; "dependence; reliance" misleads | pretext; using as an excuse
+C10-0696 | GLOSS | 빙자하다 = use as a pretext; "depend; rely" misleads | use as a pretext; hide behind
+C10-0702 | MAJOR | 사장 = company president, not "boss" | The company president borrowed a large sum of money, defaulted, and is now being pursued by the police.
+C10-0702 | GLOSS | 빚지다 = owe/go into debt; "rent; get a loan" off | go into debt; owe
+C10-0704 | GLOSS | 빛바래다 = fade/worn with age; "rusty" not in 뜻 | faded; worn out
+C10-0706 | MINOR | 노인 is unsexed; "old man" invents gender | The elderly person skillfully split the clam open and took out the flesh.
+C10-0715 | MINOR | 빡빡하다 = dry and stiff, not "thick" | The rice cake is too dry and stiff, so it does not go down easily.
+C10-0715 | GLOSS | "thick" wrong; 물기가 적어 = dry, stiff | dry and stiff; tight
+C10-0721 | GLOSS | "be sober" off; 뜻 = pull one's mind together | snap alert; pull oneself together
+C10-0725 | MINOR | 빨빨 = bustling about; "freely" wrong | The child ran about busily across the lawn.
+C10-0725 | GLOSS | 빨빨 = bustling about; "freely" wrong | bustling about; running around busily
+C10-0726 | GLOSS | 빨빨거리다 = bustle around; "go freely" wrong | bustle around; run around busily
+C10-0727 | GLOSS | 빨빨대다 = bustle around; "go freely" wrong | bustle around; run around busily
+C10-0739 | MINOR | 형제 = siblings by default, not "brothers" | We siblings look exactly alike, the spitting image of each other.
+C10-0766 | MINOR | 뻑뻑하다 = dry and stiff, not "thick" | The rice cake is too dry and stiff, and it is hard to eat.
+C10-0766 | GLOSS | "thick" wrong; 물기가 적어 = dry, stiff | dry and stiff; tight
+C10-0738 | UNSURE | 빼꼼히 gloss "distinctly" vs slightly open small gap
+C10-0797 | MINOR | 뽀로통하게 부은 = puffed up/swollen; "sullen-looking" added | Jisu has a swollen, puffy pimple on her forehead.
+C10-0821 | MINOR | "neat rows of holes" not in Korean | Minjun poked holes in the paper with a ballpoint pen, making popping sounds.
+C10-0852 | MINOR | "sweats sweatily" garbled; 삐질삐질 = sweat oozing out | The weather has stayed so hot that sweat oozes out even when standing still.
+C10-0853 | MINOR | 아이 sex not given; "his father" invented | The child who was being scolded by their father pouted their lips and then burst into a loud cry.
+C10-0858 | UNSURE | 사각거리다 gloss "swish; whoosh" for cutting-rice sound; rice straw cutting
+C10-0840 | UNSURE | 삐뚤삐뚤 글씨 rendered "zigzag writing"
+C10-0891 | MINOR | 동생 sex not given; "him" invented | Father struck my younger sibling with a rough hand and drove them out of the house.
+C10-0905 | MINOR | 김 씨 = Kim, not "Mr. Kim"; "his" invented | Kim visited the in-laws' home for the first time after marrying off a daughter.
+C10-0906 | GLOSS | 사돈어른 = elder in-law (parent of one's child's spouse), not "father-in-law" | respected in-law; father of one's child's spouse
+C10-0907 | MAJOR | 최 과장 = Section Chief Choi, not "Manager" | Section Chief Choi has excellent work ability, but their self-centered personality makes them lack character.
+C10-0914 | MINOR | 아저씨 = a man/mister, not "Uncle" unless kin | The man gathered the fallen leaves in the alley in front of his house, swept them up, and burned them.
+C10-0915 | MINOR | 딸아이 is the speaker's own daughter; "his daughter" contradicts "my anger" | Seeing my daughter's coquettishness, my anger melted away.
+C10-0929 | MAJOR | 김 과장님 = Section Chief Kim, not "Manager" | Section Chief Kim became the office manager of our department thanks to their outstanding work ability.
+C10-0959 | GLOSS | "political crime" is the offense, not the person | thought criminal; political offender
+C10-0968 | GLOSS | 사시 = strabismus (condition), not "squinter" | strabismus; squint
+C10-0977 | GLOSS | typo "poision" | poison; poison given as a death sentence
+C10-0921 | UNSURE | 사면초가 rendered "pushed into desperate situation"; drops "surrounded on all sides" nuance
+C10-0950 | UNSURE | 사사로이 베풀다 = treated at own expense/privately; "generously" added
+C10-0986 | UNSURE | 사역 gloss "fatigue duty"; translation "forced labor" for 강제 사역
+END C10 (checked 1000 rows)

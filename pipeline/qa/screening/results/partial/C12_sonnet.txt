@@ -1,0 +1,121 @@
+C12-0003 | MINOR | garbled "has a rumor that it is delicious" | My uncle's bakery is rumored to be delicious, so business is always thriving.
+C12-0024 | MAJOR | 사장 is company president, not "boss" | The company president has worked to eliminate sexual discrimination in the workplace.
+C12-0045 | GLOSS | typo "assualt" | rape; sexually assault
+C12-0052 | MINOR | "easily" added; not in Korean | In art class the children shaped bowls out of clay and made cups and trays.
+C12-0015 | UNSURE | 성적순 assignment by grade order; "academic rank" and "can assign" wording uncertain
+C12-0043 | UNSURE | 일 rendered as "project"; "fate" for 성패 maybe too loose
+C12-0022 | UNSURE | 성질난 김에 sense of "since" vs "while"; sentence structure garbled
+C12-0080 | MINOR | "my father... my daughter... my parents" invented speaker; third-person family | When her father retired, the daughter changed the head of household to ease her parents' tax burden.
+C12-0082 | MINOR | "a powerful man" invents sex; 세도가 may be a family | This political decision was strongly shaped by the influence of a powerful figure.
+C12-0085 | MINOR | "A powerful man" invents sex; 세력가 may be a family | A powerful figure living in the provinces was ruined by a single wrong judgment.
+C12-0091 | GLOSS | 세로 means vertically/lengthwise, not "high" | vertically; lengthwise
+C12-0093 | GLOSS | 세모나다 is an adjective-like verb: "be triangular" | be triangular
+C12-0098 | MAJOR | 차장 is deputy department head, not assistant manager | Deputy Department Head Park is very meticulous in handling work.
+C12-0099 | MINOR | 세밀히 = in detail, rendered only "carefully" | The teacher explained the application procedure in detail.
+C12-0125 | MINOR | stray "Safe!" added; 분개 (indignation) dropped | When the home plate umpire called him out, the player indignantly insisted he was safe.
+C12-0136 | MINOR | 세칭 = so-called, rendered "famous" | As a result of retaking the entrance exam, Seung-gyu got into a so-called top university.
+C12-0145 | MINOR | "her husband" invented; speaker's sex not given | Because of my spouse's sudden business failure, our family ended up renting rooms.
+C12-0160 | MINOR | "This month" added for 이번; 소견서 is written opinion | At this free clinic, medical opinion letters were issued to students urgently needing depression counseling.
+C12-0160 | GLOSS | 소견서 is a written opinion, not a referral | written opinion; medical report
+C12-0169 | MINOR | "starting next month" contradicts retroactive; bill enacted next month | The government decided to apply retroactively the acquisition tax bill that takes effect next month.
+C12-0170 | GLOSS | 소급시키다 means apply retroactively, not "retrospect" | apply retroactively
+C12-0171 | GLOSS | 소급하다 means apply retroactively, not "retrospect" | apply retroactively; make retroactive
+C12-0108 | UNSURE | 세비 gloss "government annual expenditure" and English "amount of money" uncertain
+C12-0161 | UNSURE | 낮잡아 이르는 말 (derogatory) register for 소경 versus neutral English
+C12-0077 | UNSURE | 세뇌하다 rendered "told myself" loses brainwash sense
+C12-0158 | UNSURE | 소거 불량 식품 "bad food" sense
+C12-0094 | UNSURE | 속이 훤히 들여다보이는 "everything could be seen" strength
+C12-0079 | UNSURE | 세대원 gloss "family members" versus household member
+C12-0194 | MINOR | "carefully" added; Korean only says tied loosely | Yu-min tied the envelope loosely so the knot would come undone smoothly.
+C12-0203 | MAJOR | garbled: wholesaler sold the vegetables left after selling to retailers | The vegetable wholesaler sold the vegetables left over after selling to retail stores directly himself.
+C12-0207 | GLOSS | verb 소멸되다 glossed with adjective "extinct" | disappear; be extinguished
+C12-0208 | GLOSS | 소멸시키다 is causative verb, not "extinct" | eliminate; wipe out
+C12-0209 | GLOSS | 소멸하다 is verb, not "extinct" | disappear; die out
+C12-0210 | GLOSS | "vindicate" not in 뜻 (explain circumstances/reasons) | explain; clarify
+C12-0216 | MAJOR | 형부 is her own husband; "her brother-in-law" wrongly points elsewhere | My older sister was mistreated and cast aside by her husband because she could not have children.
+C12-0217 | MINOR | 누이 is a man's sister, not specified "older" | My sister was cast aside by her husband, had nowhere to go, and came back to her parents' home.
+C12-0247 | MAJOR | 사장님 is company president, not "boss" | The company president sued a friend over money, but out of consideration for their old friendship, decided to forgive this time.
+C12-0256 | MINOR | "Father, who had no news" reads as Father receiving none; he was out of contact | Mother stayed by the phone all day because there was no word from Father.
+C12-0259 | MAJOR | 사장님 is company president, not "boss" | One brave employee disagreed with the president's opinion and spoke their mind according to their convictions.
+C12-0270 | GLOSS | active verb glossed as passive "be alienated" | alienate; marginalize; exclude
+C12-0179 | UNSURE | "generous cut" for 소담하게 지은 (attractive, lush) uncertain
+C12-0177 | UNSURE | 소담스러운 옷매무새 rendered "well-arranged clothes"; sense of 소담스럽다 here
+C12-0267 | UNSURE | 소양 gloss "knowledge" versus cultivated learning/grounding
+C12-0204 | UNSURE | 소매 사이로 "between the sleeves" and gloss "wristband"
+C12-0188 | UNSURE | 앞집 "next door" versus house in front
+C12-0281 | MINOR | 유민 is she by house convention; English says "his" | Yu-min is a person with a positive personality who never loses her smile in any situation.
+C12-0284 | GLOSS | "snobbish" wrong; 소인배 = petty, narrow-minded, self-serving people | small-minded person; petty people
+C12-0288 | MINOR | "I am sorry to say" added; 소자 is son humbly addressing parent | Your son will be going out now.
+C12-0291 | MINOR | 아저씨 = a man/mister, not kin "Uncle" | A man who had lost all his land through gambling fell to being a tenant farmer.
+C12-0316 | GLOSS | 소쩍소쩍 is scops owl's cry, not "cuckoo" | hoot of a scops owl (soccheok-soccheok)
+C12-0326 | MINOR | translation adds dictionary definition not in Korean | My father took the burnt-out light bulb out of the socket.
+C12-0332 | MINOR | "bitter gall" invented; "water keep being drunk" garbled | After eating stew as salty as brine, I couldn't stop drinking water.
+C12-0333 | GLOSS | "pass" misleading; 소통되다 = flow freely/be open | flow smoothly; be open
+C12-0334 | GLOSS | "pass" misleading; 소통하다 = flow through/connect | flow through; connect
+C12-0334 | MINOR | "communicate in the lake" garbled | They built a tunnel so that seawater and freshwater could flow into each other in the lake.
+C12-0338 | MINOR | "he" invented for 김 씨 (sex not given) | Kim sold the large car they had been driving to save on fuel and bought a small car.
+C12-0344 | MINOR | causal structure lost: the large fire occurred because early extinguishing failed | This large fire broke out because no water came from the fire hydrant, so it could not be put out early.
+C12-0345 | MINOR | "Mr." invents sex for 김 씨 | Kim, who witnessed the murder, was summoned to the police station as a witness.
+C12-0370 | MINOR | 낭패를 당하다 = come to grief/be in a fix, not "embarrassed" | Seung-gyu jumped to a conclusion about the outcome of that matter and ended up in a fix.
+C12-0311 | UNSURE | 회장단 rendered "council members"; likely group of chairs/presidents
+C12-0299 | UNSURE | 시청과 군청 소재지 "city and county seat" wording
+C12-0319 | UNSURE | 소청하다 "find me a job" versus asked for a position
+C12-0361 | UNSURE | 속기록 shorthand note versus transcript wording
+C12-0307 | UNSURE | 학위를 소지하다 rendered "have degree having majored" structure
+C12-0380 | GLOSS | "truth" wrong; 속말 = heartfelt words | heartfelt words; what one really feels
+C12-0400 | MAJOR | 회장 is chairman, not "President" | Chairman Park intended to drive Min-jun out once he was no longer needed.
+C12-0422 | GLOSS | 손놀림 = hand movements, not "gestures" | hand movements; handiwork
+C12-0456 | GLOSS | "enthusiastic" wrong; 솔깃하다 = be tempted/attracted | be tempted; be enticed
+C12-0464 | GLOSS | "smoothly" wrong; 솔솔 = trickling little by little | in small amounts; gently
+C12-0471 | MINOR | "That man" invents sex for 그 사람 | That person set fire to a cotton wad soaked in kerosene and used it as a torch.
+C12-0378 | UNSURE | "deep underlying meaning of the teacher" garbled; 속뜻 renderings
+C12-0452 | UNSURE | 큰집 rendered "house of their eldest uncle"; may be main family house
+C12-0377 | UNSURE | 꿩 먹고 알 먹다 rendered "having it both ways"
+C12-0390 | UNSURE | 하사 rendered "Sergeant"; 속사포 "rapid-fire gun"
+C12-0403 | UNSURE | 속앓이 rendered "stomach ache" versus internal illness
+C12-0486 | MINOR | garbled "Sending greetings for the new year, ... sends" | Every New Year, Min-jun without fail sends end-of-year and new-year cards to his acquaintances.
+C12-0490 | MINOR | garbled "Entering the year-end issue"; 2010 dropped | For its 2010 year-end issue, the soccer magazine ran a special feature with an interview of a famous soccer player.
+C12-0497 | MAJOR | 과장 is section chief, not assistant manager | Section Chief Kim asked me to send the documents related to this contract.
+C12-0501 | MINOR | 두 형제 defaults to siblings, "brothers" assumes sex | The two siblings filed a lawsuit over the inheritance their father had left them.
+C12-0510 | GLOSS | "song-alsong-al" is just romanisation | in small beads; in clusters
+C12-0531 | MAJOR | -는지 is a guess: steam rising suggests soup boiling, not "to check" | Steam is rising from the gap in the pot lid, so the soup must be boiling well.
+C12-0536 | MAJOR | 사장 is company president, not "boss" | President Kim plans to renew the company atmosphere to create a company where people want to work.
+C12-0541 | MINOR | "policeman" invents sex for 경찰 | The police officer chased the man who ran away after pickpocketing and put handcuffs on him.
+C12-0563 | MINOR | "old man" invents sex for 노인 | Ji-su lifted the body of an elderly person, completely exhausted of strength, and gave them water to drink.
+C12-0570 | MINOR | 쇠파리 is warble fly, "horseflies" is different insect | When the cow bled to death, warble flies caught the scent and swarmed in.
+C12-0511 | UNSURE | 모골이 송연하다 idiom (hair on end) rendered "horrified"
+C12-0525 | UNSURE | "yellow pine pollen blooms" for 송화가 피다
+C12-0476 | UNSURE | gloss "spring up" versus leap; sense of 솟구다
+C12-0489 | UNSURE | 야근 rendered "overnight work"
+C12-0475 | UNSURE | "clouds like white fuzz" for 솜털 같은 구름
+C12-0583 | MINOR | 박 모 씨 = a certain Park, rendered plain "Park" | The police confined a certain Park, who had assaulted a passerby while drunk, in a holding cell.
+C12-0595 | MINOR | ungrammatical "with trouble"; 수고스레 = going to the trouble | My older brother and his wife went to the trouble of coming all the way to our house to help us move.
+C12-0602 | GLOSS | "take on conservatism" wrong; 수구하다 = adhere to old ways | cling to the old ways; be conservative
+C12-0619 | MINOR | 수납 업무 = taking payments; "handling receipts" misleading | Ji-su got a job at a bank this year and works in payment-receiving (teller) duties.
+C12-0667 | MAJOR | 부장 is department head, not "Senior Manager" | Department Head Kim left the job they had held for twenty years and received their severance pay today.
+C12-0668 | MAJOR | 열두 곡 = twelve songs, not eleven | Twelve songs are included on this album.
+C12-0670 | MAJOR | 대통령의 친인척들 = president's relatives, not "politicians" | The president's relatives were arrested on bribery charges.
+C12-0592 | UNSURE | "with much trouble" for 수고로이 direct; wife "herself" 직접 sense
+C12-0633 | UNSURE | 수더분하게 생긴, 순박하게 renderings "plain-looking", "simply"
+C12-0612 | UNSURE | gloss "reception" for 수급 (receiving benefits)
+C12-0586 | UNSURE | 재수 학원 "retake academy"; cause-effect of enrollment drop
+C12-0676 | MINOR | 김 부장 dropped from translation | Department Head Kim's resignation letter, which had been put on hold, was accepted today.
+C12-0677 | MAJOR | 부장 is department head, not "Manager" | The president accepted the resignation letter submitted by Department Head Kim today.
+C12-0679 | MINOR | 잘 수립된 = well-formulated; "well" dropped | A well-formulated plan brings good results.
+C12-0705 | GLOSS | "heapy" is not a word | heaped; piled high
+C12-0726 | MINOR | "him" invents sex for 사람 | Seung-gyu saw a person behaving suspiciously in front of the store and reported them to the police.
+C12-0728 | MINOR | 수색대 is a military reconnaissance unit, not "search party" | The commander sent out a reconnaissance unit to find out where the enemy was.
+C12-0728 | GLOSS | military reconnaissance, not "search party" | reconnaissance unit; scouting party
+C12-0733 | MINOR | "tumultuous" for a person is garbled | I find it hard to talk for long with someone excessively fussy who keeps repeating the same loud story.
+C12-0689 | UNSURE | 수묵 gloss "India ink" and 들이다 rendering "painted"
+C12-0749 | UNSURE | 수습되다 (gathered) rendered "removed" by grave robbers
+C12-0711 | UNSURE | 수비진 gloss "defensive position" versus defensive line
+C12-0694 | UNSURE | 의무 rendered "responsibility"
+C12-0780 | GLOSS | typo "difficut" | hard; difficult
+C12-0787 | MINOR | 중독성 here = toxic/poisonous, not "addictive" | Mercury preparations are drugs that accumulate in the body and are toxic.
+C12-0823 | GLOSS | "perfection" wrong; 수준급 = top-grade level | high-level; first-rate
+C12-0830 | MAJOR | granddaughter is the grandmother's own, not "my" | The grandmother cured her granddaughter, who had indigestion, with hand acupuncture.
+C12-0847 | MINOR | past event rendered as general present conditional | The mail was returned because the addressee's address was wrong.
+C12-0838 | UNSURE | sentence structure: "early stroke symptoms" rendering of 혈액이 굳고 혈관 수축이 일어나는
+C12-0775 | UNSURE | gloss "consumer" for 수요자 versus sentence about borrowers
+C12-0866 | UNSURE | 수하 gloss "being younger" and sentence rendering
