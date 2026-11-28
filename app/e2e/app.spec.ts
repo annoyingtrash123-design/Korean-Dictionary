@@ -97,7 +97,7 @@ async function tour(page: Page, theme: 'light' | 'dark') {
   await shot(page, `${theme}-settings`);
 }
 
-test('first run, search, lists, themes, offline use', async ({ page, context }) => {
+test('first run, search, lists, themes, offline persistence', async ({ page, context }) => {
   test.setTimeout(600_000);
   page.on('console', (m) => { if (m.text().startsWith('KDPERF')) console.log(m.text()); });
   page.on('pageerror', (e) => console.log('PAGEERROR', e.message));
@@ -163,8 +163,8 @@ test('first run, search, lists, themes, offline use', async ({ page, context }) 
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   await expect(page.getByRole('searchbox', { name: 'Search' })).toBeVisible({ timeout: 30_000 });
-  // let the engine finish starting first: in the APK its code ships with the app, but here (no service worker since
-  // the PWA was removed) the preview server serves it, and going offline mid-start failed CI with "Failed to fetch"
+  // let the engine finish starting first: going offline mid-start (before the service worker has the engine cached)
+  // failed CI with "Failed to fetch"
   await search(page, '학교');
   await expect(page.locator('.row .hw', { hasText: '학교' }).first()).toBeVisible();
   await context.setOffline(true);   // the dictionary is on the device: nothing below needs the network
