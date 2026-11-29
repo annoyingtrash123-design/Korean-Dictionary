@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitest/config';
 import preact from '@preact/preset-vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { nativeKey } from './scripts/native-key.mjs';
 
 const base = process.env.BASE_PATH ?? '/Korean-Dictionary/';
 
@@ -9,6 +10,9 @@ export default defineConfig({
   define: {
     __BUILD__: JSON.stringify(new Date().toISOString().slice(0, 16)),   // shown in storage diagnostics
     __APP_VERSION__: JSON.stringify(process.env.ANDROID_VERSION_NAME ?? 'dev'),   // Android app's versionName
+    // Android live updates (src/lib/live-update.ts): which code this is, and which APK it fits
+    __BUNDLE_VERSION__: JSON.stringify(process.env.BUNDLE_VERSION ?? 'dev'),
+    __NATIVE_KEY__: JSON.stringify(nativeKey()),
   },
   plugins: [
     preact(),

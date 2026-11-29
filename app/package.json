@@ -23,6 +23,7 @@
     "@capacitor/core": "8.6.2",
     "@capacitor/filesystem": "8.1.5",
     "@capacitor/share": "8.0.3",
+    "@capgo/capacitor-updater": "8.54.2",
     "idb-keyval": "^6.3.0",
     "preact": "^11.0.0"
   },

@@ -9,6 +9,12 @@ const config: CapacitorConfig = {
   webDir: 'dist',
   android: { backgroundColor: '#294d38' },
   server: { androidScheme: 'https' },
+  plugins: {
+    // Live updates of the app's code without a new APK (src/lib/live-update.ts): self-hosted on our own Pages site.
+    // Manual mode only: no Capgo cloud, no update server, no statistics sent anywhere. A downloaded bundle that does not
+    // confirm it started (notifyAppReady) within appReadyTimeout is rolled back to the last working one.
+    CapacitorUpdater: { autoUpdate: false, statsUrl: '', appReadyTimeout: 10000, resetWhenUpdate: true },
+  },
 };
 
 export default config;

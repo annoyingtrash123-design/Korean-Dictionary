@@ -1,0 +1,28 @@
+import { describe, expect, it } from 'vitest';
+import { decide } from './live-update';
+import { needsNewApk, parseReleaseNative } from './app-update';
+
+const R = (version: string, native = 'n1', url = 'https://x/app/bundle-1.zip') => ({ version, native, url });
+
+describe('live update decision', () => {
+  it('downloads a newer bundle built for this APK', () => expect(decide(R('b2'), 'b1', 'n1')).toBe('bundle'));
+  it('does nothing when this bundle is the published one', () => expect(decide(R('b1'), 'b1', 'n1')).toBe('none'));
+  it('asks for a new APK when the native shell changed', () => expect(decide(R('b2', 'n2'), 'b1', 'n1')).toBe('apk'));
+  it('never updates a dev build or without a published bundle', () => {
+    expect(decide(R('b2'), 'dev', 'n1')).toBe('none');
+    expect(decide(null, 'b1', 'n1')).toBe('none');
+    expect(decide(R('b2', 'n1', ''), 'b1', 'n1')).toBe('none');
+  });
+});
+
+describe('new APK prompt', () => {
+  it('reads the native key from the release notes', () => expect(parseReleaseNative('Hanppuri\n\nversion: 2026.11.29-30\nnative: abc123\n')).toBe('abc123'));
+  it('only when the native shell differs (code changes come as live updates)', () => {
+    expect(needsNewApk('v2', 'n1', 'v1', 'n1')).toBe(false);
+    expect(needsNewApk('v2', 'n2', 'v1', 'n1')).toBe(true);
+  });
+  it('old releases without a native key: any newer version counts; same version never', () => {
+    expect(needsNewApk('v2', null, 'v1', 'n1')).toBe(true);
+    expect(needsNewApk('v1', null, 'v1', 'n1')).toBe(false);
+  });
+});

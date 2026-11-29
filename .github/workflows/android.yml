@@ -70,6 +70,9 @@ jobs:
         env:
           BASE_PATH: /
           VITE_NATIVE: "1"
+          BUNDLE_VERSION: ${{ github.sha }}   # the same code as this commit's live-update bundle: no re-download
+      - name: Native key (before cap sync touches the Android project)
+        run: echo "NATIVE_KEY=$(node scripts/native-key.mjs)" >> "$GITHUB_ENV"
       - name: Check dist has no data
         run: test ! -e dist/data
       - run: npx cap sync android
@@ -105,8 +108,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cp app/android/app/build/outputs/apk/release/app-release.apk hanppuri.apk
-          printf 'Hanppuri Android app (latest build)\n\nversion: %s\n\nCommit: %s\n' \
-            "$ANDROID_VERSION_NAME" "$GITHUB_SHA" > notes.md
+          printf 'Hanppuri Android app (latest build)\n\nversion: %s\nnative: %s\n\nCommit: %s\n' \
+            "$ANDROID_VERSION_NAME" "$NATIVE_KEY" "$GITHUB_SHA" > notes.md
           if gh release view android-latest >/dev/null 2>&1; then
             gh release edit android-latest --notes-file notes.md --target "$GITHUB_SHA"
           else

@@ -1,5 +1,6 @@
 import { IS_NATIVE, nativeSaveFile } from '../lib/native';
 import { checkAppUpdate } from '../lib/app-update';
+import { checkLiveUpdate, type LiveStatus } from '../lib/live-update';
 import { clearErrors, errors$, formatErrors, loadErrors, logError } from '../lib/errlog';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
@@ -34,6 +35,10 @@ export function checkForUpdate(): Promise<Manifest | null> {
   }, () => null);
 }
 
+/** Settings' line about the app's own code (Android live updates). */
+const liveText = (s: LiveStatus) => s === 'ready' ? 'update downloaded, it takes effect the next time you open the app.'
+  : s === 'downloading' ? 'downloading an update…' : s === 'error' ? 'could not download the update; try again later.' : 'up to date.';
+
 export function SettingsView() {
   const s = useStore(settings);
   const st = useStore(packStatus$);
@@ -60,11 +65,11 @@ export function SettingsView() {
   /** One button: the dictionaries, and in the Android app also the app itself (a new APK to install). */
   const doCheck = async () => {
     setMsg('Checking…'); setAppUpd(null);
-    const [m, app] = await Promise.all([checkForUpdate(), IS_NATIVE ? checkAppUpdate() : Promise.resolve(null)]);
+    const [m, app, live] = await Promise.all([checkForUpdate(), IS_NATIVE ? checkAppUpdate() : Promise.resolve(null), checkLiveUpdate(false)]);
     setAppUpd(app);
     if (!m) { setMsg('Could not reach the server (offline?).'); return; }
     const dict = update.get().available ? 'Dictionaries: update available.' : 'Dictionaries: up to date.';
-    setMsg(IS_NATIVE ? `${dict} App: ${app ? `version ${app.latest} available.` : 'up to date.'}` : dict);
+    setMsg(IS_NATIVE ? `${dict} App: ${app ? `version ${app.latest} available (new APK).` : liveText(live)}` : dict);
   };
   const startInstall = async (ids: string[]) => { setMsg(''); const m = (await checkForUpdate()) ?? manifest; /* always the live manifest: chunk files of an older version are gone after a deploy */ if (!m) { setMsg('You need to be online to download.'); return; } update.set((u) => ({ ...u, manifest: m })); setInstalling(ids); };
 
