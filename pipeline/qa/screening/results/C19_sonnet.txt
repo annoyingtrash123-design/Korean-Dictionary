@@ -1,0 +1,147 @@
+C19-0011 | MINOR | 제창하다 = shout/chant together, not sing | At our company's year-end ceremony, everyone chants the company slogan loudly together before the event begins.
+C19-0014 | GLOSS | 제청 = proposing for decision (recommendation); "second" wrong | recommendation; nomination (for a decision)
+C19-0015 | GLOSS | 제청하다 = propose for decision; "second" wrong | recommend; propose (for a decision)
+C19-0024 | GLOSS | 제하 = under the title; "being entitled" wrong | under the heading; titled
+C19-0034 | GLOSS | romanisation variants not a gloss; 젯밥 = rice set out for ancestral rite | rice offered at an ancestral rite
+C19-0042 | GLOSS | 조각돌 = broken stone fragments, not "tiny stone" | stone fragment; stone chip
+C19-0055 | GLOSS | 조강지처 = wife who shared hardship, "faithful" lacks that | wife who shared one's hard times
+C19-0027 | UNSURE | 제헌 = enactment of constitution; "promulgation" may be wrong word and gloss "inauguration"
+C19-0002 | UNSURE | 제정하다 designate vs enact; gloss and translation sense
+C19-0071 | UNSURE | "survivors" added for 조난자; gloss "person being trapped"
+C19-0026 | UNSURE | 제해권 = command of the sea; "control of the Pacific" drops sea nuance
+C19-0012 | UNSURE | gloss "right time" vs sentence sense "in season" (제철)
+C19-0076 | GLOSS | 조달하다 = supply/raise money or goods; "earn" wrong | procure; raise; supply
+C19-0083 | GLOSS | romanisation not a gloss; 조렇게 = contraction of 조러하게 | like that; in that way
+C19-0090 | GLOSS | "suffer from progeria" too medical/narrow; 뜻 = age quickly for one's age | age prematurely; look old for one's age
+C19-0097 | GLOSS | 조르르 = fine stream trickling quickly, not "gently" | trickling; in a thin stream
+C19-0098 | GLOSS | 조르륵 = thin stream flowing briefly then stopping | with a brief trickle
+C19-0110 | GLOSS | 조립식 = assembly-type/prefab method, not "assembly" | assembled-from-parts type; prefabricated
+C19-0144 | GLOSS | "all day" is not in 조석 = morning and evening | morning and evening
+C19-0203 | GLOSS | "be weaved" ungrammatical; should be woven/organized | be woven; be organized
+C19-0163 | MAJOR | 사장님 = company president, not "the boss" | Having to make a difficult request of the president, I brought it up carefully.
+C19-0167 | MAJOR | 사장님 = company president, not "The boss" | The president, starting a major business this time, sought a wise advisor.
+C19-0186 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim staged a fake incident, disguising a traffic accident, in order to collect insurance money.
+C19-0143 | GLOSS | 조서 = written record of an investigation, not "report" | written record (of an investigation)
+C19-0175 | GLOSS | 조우 = a retainer meeting a congenial ruler; "encounter" generic | a retainer's meeting with a congenial ruler
+C19-0090 | UNSURE | 아버지로 오해: "their father" ambiguous whose father
+C19-0098 | UNSURE | "quickly poured" vs 조르륵 thin trickle
+C19-0166 | UNSURE | "cheap" added to 조악한 = coarse/poor quality
+C19-0193 | UNSURE | 조정안 = mediation proposal vs "adjusted plan" in translation
+C19-0118 | UNSURE | 조맘때 = around that time; "this time last year" nuance
+C19-0158 | UNSURE | 조숙 재배 rendered "early cultivation"; seedlings description
+C19-0225 | MINOR | 불성실 = insincere/not diligent; "unfaithful" suggests infidelity | The department head regarded Assistant Manager Kim, who often left work early, as insincere about the job.
+C19-0236 | GLOSS | 조형미 = beauty of form; "stereoscopic beauty" misleading | beauty of form; plastic beauty
+C19-0244 | MINOR | 형제 = siblings, "brothers" assumes sex | In the genealogy, the siblings were listed in birth order.
+C19-0248 | GLOSS | 족장 = tribal/clan chief; "patriarch" misleads | tribal chief; clan head
+C19-0276 | MINOR | 존폐 = survival or closure; "make-or-break" wrong | This bank went into default and faces a crisis over whether it will survive.
+C19-0276 | GLOSS | 존폐 = existing vs being abolished; "make or break" wrong | survival or abolition; continuation or closure
+C19-0284 | MINOR | 졸래졸래 = bobbing lightly, playfully; "faithfully" added | The puppy trotted along playfully behind its mother dog.
+C19-0285 | GLOSS | 졸렬하다 = petty, narrow-minded, clumsy; "cowardly" not in 뜻 | petty; narrow-minded; mean
+C19-0291 | MINOR | 맨손으로 = from scratch, not "with bare hands" | The president succeeded in business starting from nothing, without even a high school diploma.
+C19-0299 | GLOSS | 좀스럽다 = petty/trifling, not "miscellaneous" | petty; trifling
+C19-0301 | GLOSS | 좀체 = hardly (with negative), not "easily" | hardly; scarcely (with a negative)
+C19-0317 | MINOR | 김 씨 = Kim, "Mr." invents sex | When war broke out in the country, Kim joined the civilian forces following the army.
+C19-0329 | MAJOR | 사장 = company president, not "boss" | The president carefully checked each item to see whether any goods were missing from the warehouse.
+C19-0330 | GLOSS | 종무식 = year-end closing ceremony, not "meeting" | year-end closing ceremony
+C19-0264 | UNSURE | 어떤 나라 = a certain country vs "some countries"
+C19-0279 | UNSURE | 졸고 humble/poor manuscripts; "humble writing" sense unclear
+C19-0317 | UNSURE | 민간군 rendered "civilian accompanying the army"; unsure of sense
+C19-0316 | UNSURE | 종군 = accompanied army; "served in the military" may differ
+C19-0324 | UNSURE | 사 열 종대 = four columns/files; "columns of four lines" unclear
+C19-0206 | UNSURE | 조직책 내정 sense "tentatively selected"; "their" for 김 의원
+C19-0207 | UNSURE | gloss "weave" vs sentence sense "organize"
+C19-0343 | MINOR | 종숙 = father's male cousin, not "paternal uncle" | When I went to see my father's cousin after a long time, my younger second cousins ran out joyfully to greet me.
+C19-0343 | GLOSS | 종숙 = father's male cousin, not "uncle" | father's male cousin
+C19-0357 | MINOR | 등장인물을 알리는 자막 = credits, not "subtitles" | As the credits listing the characters rolled, the film came to an end.
+C19-0372 | GLOSS | 종주국 = suzerain state; "colonial master" is narrower | suzerain state
+C19-0381 | GLOSS | 종파 = branch splitting from a family line, not "faction" | branch (of a family line)
+C19-0382 | GLOSS | 종횡 = vertical and horizontal, not "perpendicular and horizontal" | vertical and horizontal; length and breadth
+C19-0383 | GLOSS | 종횡무진 = moving freely without hindrance; gloss wrong | freely; without hindrance; in all directions
+C19-0390 | GLOSS | 좌르르 = water gushing strongly, not "quickly" | with a gush; in a rush
+C19-0398 | GLOSS | 좌완 = left arm, not "being left-handed" | left arm
+C19-0404 | MINOR | 한 뼘 = one span (hand-breadth), not "beat" | A bird with a broken left wing could not fly even a hand's breadth.
+C19-0420 | GLOSS | 좌초 = running aground on a reef, not capsizing | running aground; stranding on a reef
+C19-0421 | GLOSS | 좌초되다 = run aground, not capsize | run aground; be stranded on a reef
+C19-0422 | GLOSS | 좌초하다 = run aground, not capsize | run aground; be stranded on a reef
+C19-0425 | GLOSS | 좍좍 = spreading widely in many directions, not "strongly" | spreading widely; in all directions
+C19-0436 | GLOSS | 죄악시 = regarding as sinful, not "vilification" | regarding as sinful
+C19-0437 | GLOSS | 죄악시되다 = be regarded as sinful, not "vilified" | be regarded as sinful
+C19-0438 | GLOSS | 죄악시하다 = regard as sinful, not "vilify" | regard as sinful
+C19-0436 | MINOR | 죄악시 = regarding as sinful, "vilification" differs | Regarding homosexuality as sinful was more severe in the past.
+C19-0442 | GLOSS | 죄짓다 = commit a sin, not "be guilty" | commit a sin; do wrong
+C19-0456 | MINOR | 주관자 of a debate who mediates = moderator/organizer, not "host" | The moderator of the debate skillfully mediated both sides' positions while guiding the discussion.
+C19-0456 | GLOSS | 주관자 = person in charge, not "host" | person in charge; organizer
+C19-0457 | GLOSS | 주관하다 = take charge of and manage, not "host" | take charge of; oversee
+C19-0458 | GLOSS | 주관화하다 = treat subjectively, not "internalize" | treat subjectively; subjectify
+C19-0459 | GLOSS | 주구 = lackey/running dog, not "puppet" | lackey; running dog
+C19-0461 | UNSURE | 대외적으로 rendered "outwardly"; likely "externally/abroad"
+C19-0460 | UNSURE | 주군 gloss "king" vs "lord" in translation; 장군 their
+C19-0338 | UNSURE | 종속을 하는 경향: "subordinated" voice vs active submit
+C19-0372 | UNSURE | 종주국 rendered "colonial master" vs suzerain
+C19-0451 | UNSURE | 주격 "subject particle" vs nominative case wording
+C19-0444 | UNSURE | 주간지 "weekly magazine" vs gloss "weekly newspaper"
+C19-0348 | UNSURE | 학칙 rendered "bylaws" for school rules
+C19-0482 | GLOSS | 주력 = main force/core power, not "flagship" | main force; core strength
+C19-0517 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim was identified as the main culprit in the jewelry store robbery.
+C19-0531 | MINOR | 주색잡기 = drink, women and gambling; translation drops women and gambling | The king was consumed by drinking, women and gambling, paying no heed to the people's suffering.
+C19-0490 | UNSURE | 주르륵 = brief gush then stops; "steady stream" may contradict
+C19-0535 | UNSURE | 주섬주섬 = picking up one by one; "hastily" added
+C19-0484 | UNSURE | 제자 rendered "former student"; "former" may be added
+C19-0506 | UNSURE | 김 대표 rendered "CEO Kim"; 대표 = representative
+C19-0561 | UNSURE | 주임 검사 = prosecutor in charge; "chief prosecutor" may differ
+C19-0560 | UNSURE | 주인장 gloss "owner" vs 뜻 honorific leader
+C19-0516 | UNSURE | 주번 duty at company; "duty roster" sense
+C19-0598 | GLOSS | 주책맞다 = fickle, silly, lacking firm judgment; "stupid" too strong | fickle; silly; lacking firm judgment
+C19-0600 | GLOSS | 주책스럽다 = fickle, silly, lacking firm judgment; "stupid" too strong | fickle; silly; lacking firm judgment
+C19-0601 | GLOSS | 주책없다 = lacking firm judgment, flighty; "stupid" too strong | flighty; lacking firm judgment
+C19-0649 | GLOSS | 준교사 = associate teacher (lowest licensed grade), not "teacher's aide" | associate teacher (lowest licensed grade)
+C19-0649 | MINOR | 준교사 = associate-grade licensed teacher, not assistant | Our school plans to hire associate teachers this time.
+C19-0663 | GLOSS | 준칙 = standard rule; "policy" misleading | rule; standard; guideline
+C19-0675 | GLOSS | 줄자 = tape measure (band-like ruler), "retractable ruler" off | tape measure
+C19-0723 | GLOSS | 중략 = omission of the middle part, not "ellipsis" | omission of the middle part
+C19-0673 | UNSURE | 줄레줄레 = lightly, carelessly; "aimlessly strolling" may mis-sense
+C19-0625 | UNSURE | 주필 chief editorialist vs 편집장 editor; titles
+C19-0650 | UNSURE | 준령 pass vs ridges
+C19-0708 | UNSURE | 세금을 탈취한 rendered "embezzled taxes"
+C19-0602 | UNSURE | 주책없이 rendered "thoughtlessly" for wandering
+C19-0715 | UNSURE | 중늙은이 "middle-aged man" vs slightly old person
+C19-0726 | MINOR | 중론 = opinions of many people; "majority opinions" misleading | Through excellent negotiation, he gathered diverse opinions and elected a new chairman.
+C19-0726 | GLOSS | 중론 = opinions of many people, not "consensus" | opinion of many people; public opinion
+C19-0792 | GLOSS | "upper low-end" garbled; 뜻 = slightly cheaper than average | mid-to-low price
+C19-0796 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim was sentenced to death for the felony of murder.
+C19-0797 | MINOR | 최 씨 = Choi, "Mr." invents sex | Choi is a felon who siphoned off a large sum of public money.
+C19-0800 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim is a senior writer representing our country's literary world.
+C19-0821 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim is a person who values family above all else.
+C19-0820 | GLOSS | 중풍 = stroke (paralysis), not cerebral palsy | stroke; paralysis after a stroke
+C19-0834 | GLOSS | 중히 = with great importance/care; "preciously" misleading | with great care; as very important
+C19-0846 | GLOSS | romanisation not a gloss; 즈음 = around the time | around the time; about the time
+C19-0850 | MINOR | 즉결 = decide/dispose on the spot; "execute" not in Korean | A general commanding the army has the authority to summarily dispose of soldiers who disobey orders in an emergency.
+C19-0789 | UNSURE | 회장단 rendered "executive board"
+C19-0782 | UNSURE | 4년 동안 중임한 "reappointed for four years" sense
+C19-0733 | UNSURE | 결혼할 나이가 되면서 clause rendering "As I reached marriageable age"
+C19-0747 | UNSURE | 중소 국가 "small nation" vs medium-or-smaller
+C19-0808 | UNSURE | 엷은 구름이 낀 중천 attachment "where thin clouds drifted"
+C19-0878 | MINOR | 증보판 = enlarged edition (content added), not merely revised | This enlarged edition contains more diverse and abundant examples than the previous book.
+C19-0878 | GLOSS | 증보판 = enlarged edition, not "revised edition" | enlarged edition; supplemented edition
+C19-0897 | GLOSS | 증액되다 = amount increased, not "multiplied" | be increased (of an amount)
+C19-0898 | GLOSS | 증액하다 = increase an amount, not "multiply" | increase (an amount)
+C19-0907 | GLOSS | 증원되다 = number of people increased, not "multiplied" | be increased in number
+C19-0908 | GLOSS | 증원하다 = increase headcount, not "multiply" | increase the number of people
+C19-0929 | GLOSS | 증편되다 = service frequency increased, not "multiplied" | be increased in frequency (of services)
+C19-0930 | GLOSS | 증편하다 = increase service frequency, not "multiply" | increase the frequency of services
+C19-0916 | MINOR | 증조 per 뜻 = great-grandfather; "great-grandparent" hedges and "their" invented | My great-grandfather doted on me, his great-grandson.
+C19-0942 | GLOSS | 지그시 = applying steady quiet pressure, not "softly; gently" | with steady pressure; firmly but quietly
+C19-0950 | GLOSS | 지글거리다 = sizzle, not "boil; simmer" | sizzle
+C19-0953 | GLOSS | gloss is a garbled phrase; 지긋이 = sedately, advanced in years | sedately; (of age) advanced
+C19-0961 | GLOSS | 지능화 = methods becoming sophisticated, not "intellectualization" | becoming sophisticated
+C19-0962 | GLOSS | 지능화하다 = become sophisticated (of crime methods), not "become intellectual" | become sophisticated
+C19-0976 | GLOSS | 지랄병 is vulgar slang for epilepsy; gloss lacks register | epilepsy (vulgar)
+C19-0998 | MINOR | 지명되다 = designated/named as recipient, "nominated" implies candidate | Dr. Kim was designated as the recipient of this award for outstanding research achievements.
+C19-0948 | UNSURE | 동생/누나 relation: "my older sister" assumes narrator's sibling
+C19-0968 | UNSURE | 대장 rendered "squad leader"
+C19-0983 | UNSURE | 지론 = firmly held view; "theory" and 김 선생 "Teacher Kim"
+C19-0924 | UNSURE | 유치를 증진 rendered "increase the attraction of tourists"
+C19-0871 | UNSURE | 꽃잎에 있는 향을 내는 원료 attachment of "giving off scent of petals"
+C19-0951 | UNSURE | 지급기 = payment time; "payment deadline" nuance
+C19-0976 | UNSURE | 지랄병 vulgar register dropped in translation
+END C19 (checked 1000 rows)

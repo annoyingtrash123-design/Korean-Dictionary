@@ -1,0 +1,128 @@
+C20-0002 | MINOR | 임 씨 = "Lim"; "Mr." invents gender | Popular singer Lim was named as a new cast member of this program.
+C20-0023 | GLOSS | 지상주의 = -ism putting one thing above all, not "supremacist attitude" | supremacism; the belief that one thing is supreme
+C20-0027 | GLOSS | 지성인 is a person, not "intellect" | intellectual
+C20-0030 | GLOSS | 지속 = continuation, not "maintenance" | continuation; persistence
+C20-0043 | GLOSS | 지양 = refraining from, not "rejection" | refraining from; avoidance
+C20-0044 | GLOSS | 지양시키다 = make refrain, not "reject" | make someone refrain from; make avoid
+C20-0045 | GLOSS | 지양하다 = refrain from, not "reject" | refrain from; avoid
+C20-0050 | MAJOR | 의원 = lawmaker, not "Assemblyman" | Lawmaker Kim is running again in their own constituency, aiming for reelection.
+C20-0066 | GLOSS | 지적되다 is passive; "indicate" is active | be pointed out; be singled out
+C20-0070 | GLOSS | 지점토 = paper clay (sentence says so), not "paste" | paper clay
+C20-0086 | GLOSS | 지진아 = slow learner, "mentally challenged" is wrong/offensive | slow learner; child who develops slowly
+C20-0049 | UNSURE | gloss "regional discrimination" vs 뜻 bad feelings toward region people
+C20-0060 | UNSURE | gloss items "welfare; public assistance" may be narrower than 뜻
+C20-0074 | UNSURE | 지지다 gloss "boil" vs simmer; 쌈 "in a leaf" ok?
+C20-0104 | MAJOR | 의원 = lawmaker, not "Assemblyman" | Lawmaker Kim's corruption scandal drew strong censure from the public.
+C20-0110 | MINOR | 지평 = flat land; "horizon" not in Korean | Here, only bleak, endless flat land stretched out, without a single tree.
+C20-0114 | MINOR | 김 씨 = "Kim"; "Mr." invents gender | Kim gathered dry sticks and lit a fire in the stove's firebox.
+C20-0115 | GLOSS | 붓 = brush, not "pen" | paper, brush, and ink
+C20-0168 | GLOSS | 직속 is direct subordination (noun), not "affiliate" | direct subordination; being directly under
+C20-0171 | GLOSS | 직송 = shipping straight from source, not "immediate" | direct shipping; direct delivery
+C20-0172 | GLOSS | 직송되다 = be shipped directly, not "immediately" | be shipped directly
+C20-0173 | GLOSS | 직송하다 = ship directly, not "immediately" | ship directly; deliver direct
+C20-0179 | MAJOR | 의원 = lawmaker, not "Assemblyman" | Lawmaker Kim frankly told the party leader that the decision was a mistake.
+C20-0180 | MINOR | 김 씨 = "Kim"; "Mr." invents gender | Kim, who worked for over thirty years in a noisy factory, developed noise-induced hearing loss, an occupational disease.
+C20-0183 | GLOSS | 직업인 = person working in a job, "careerist" is pejorative | professional; working person
+C20-0203 | MINOR | 음 직하다 = seems probable; "should have walked" shifts sense | It seems we must have walked a couple of hours, yet they say we haven't even covered half the way.
+C20-0095 | UNSURE | 지청구하다 = blame/grumble; "scolded" vs 원망하다 sense
+C20-0167 | UNSURE | 직설법 gloss "straight talk" vs grammatical/literary expression mode
+C20-0140 | UNSURE | 김 선생님 rendered "Teacher Kim" for independence figure
+C20-0210 | GLOSS | gloss leaves the Korean word untranslated | dark soy sauce; soy sauce thickened by long aging
+C20-0241 | MINOR | "true face of a singer" is a garbled rendering of 진면모 | Ji-su showed her true worth as a singer on stage.
+C20-0242 | MINOR | "true face of art" is a garbled rendering of 진면목 | The painter's work revealed the true essence of art.
+C20-0243 | GLOSS | 진물 = serous ooze from a wound, not "pus" (고름) | oozing fluid; discharge
+C20-0251 | GLOSS | 진부하다 = stale, trite; "typical" is wrong | stale; trite; hackneyed
+C20-0265 | MINOR | 사장 = company president, not "CEO" | The president listened to the person in charge's suggestions on the problems.
+C20-0275 | GLOSS | 진원 = point inside the earth (hypocenter), not epicenter | hypocenter; focus of an earthquake
+C20-0275 | MINOR | 진원 = hypocenter (inside earth), "epicenter" is the surface point | The hypocenter of this earthquake was estimated to be in the waters off Japan.
+C20-0283 | MINOR | 진자리 = place where the baby was just born; "damp spot" added | The baby to be adopted was separated from the place where its mother had given birth.
+C20-0228 | UNSURE | 진두지휘 = leading from the front; "direct command" may lose that
+C20-0291 | UNSURE | 진정서 = petition; "complaint letter" ok?
+C20-0229 | UNSURE | gloss "mite" vs sentence "ticks" (blood-sucking)
+C20-0253 | UNSURE | 백성들 rendered "commoners" and 관가 as "magistrate's office"
+C20-0316 | MINOR | "present" added; Korean says only 진행형 시제 | The progressive tense in English, which was new to Ji-su, felt very unfamiliar.
+C20-0328 | GLOSS | "mumble" is wrong for 질겅대다 (chew roughly) | chew; gnaw
+C20-0354 | MINOR | 노인 has no sex; "old man" invented | The elderly person died of suffocation after being strangled by a robber.
+C20-0355 | MINOR | 노인 has no sex; "old man" invented | The autopsy revealed that the culprit had strangled the elderly person, causing suffocation.
+C20-0351 | UNSURE | 질시 = envy plus hatred; "envied" may be too weak
+C20-0331 | UNSURE | 질곡 gloss "fetters" vs 뜻 wooden stocks and handcuffs
+C20-0316 | UNSURE | 처음 접하는 ... "which was new to Ji-su" attachment
+C20-0386 | UNSURE | 짊다 sentence rendering "luggage in a bag ... on my back" odd
+C20-0429 | GLOSS | 집약 = concentrating/condensing; "integration" is off | concentration; consolidation; summarizing
+C20-0451 | GLOSS | 집집이 = house by house/in every house, not "from door to door" | in every house; house by house
+C20-0457 | GLOSS | 집합체 = mass formed from many; "assembly; congregation" is wrong | aggregate; collective body
+C20-0478 | GLOSS | 징계하다 per 뜻 = scold and admonish, "punish" too strong | admonish; reprimand; discipline
+C20-0480 | GLOSS | 징글징글 = creepy/hideous, not "craftily; insidiously" | creepily; hideously; repulsively
+C20-0481 | GLOSS | 징글징글하다 = creepy/hideous, not "crafty; insidious" | creepy; hideous; repulsive
+C20-0491 | GLOSS | 징수 = collecting (taxes, dues), not "seizure" | collection; levying
+C20-0493 | GLOSS | 징수하다 = collect/levy, not "seize" | collect; levy
+C20-0500 | GLOSS | typo "requisited"; 징집되다 per 뜻 = goods gathered | be collected; be requisitioned
+C20-0405 | UNSURE | 집권자 = person holding power; "ruler" fine?
+C20-0433 | UNSURE | 김 대표 as "Representative Kim"; 집어던지다 sense "cast aside"
+C20-0497 | UNSURE | 징용 = labour draft; translation says "form an army"
+C20-0496 | UNSURE | 가로챈 rendered "embezzled" (more like swindled/seized)
+C20-0507 | MINOR | 푸른 나무 = green trees, not "blue trees" | Summer came, with the foliage deepening in green trees.
+C20-0508 | GLOSS | 짙푸르다 = deep/dark blue-green, "azure" is light | deep blue; dark blue
+C20-0530 | GLOSS | 짠하다 = heartbreaking pity; "bitter" is wrong | feel pity; heart-wrenching
+C20-0531 | MINOR | 짤따랗다 = very short; "on the short side" understates | Ji-su, who was very short, was teased by friends as a little kid.
+C20-0531 | GLOSS | 뜻 says very short, gloss "shortish" is weaker | very short
+C20-0540 | MAJOR | 의원 = lawmaker, not "Assemblyman" | Lawmaker Kim gave short answers to the reporters' questions.
+C20-0542 | GLOSS | 짬짬이 = whenever one has spare time, not "free" | in spare moments; whenever one has a free moment
+C20-0547 | MINOR | 입을 짭짭 = smack lips in displeasure, not click tongue | The teacher looked at the students who had caused trouble and smacked their lips in displeasure.
+C20-0548 | MINOR | 입을 짭짭하다 = smack lips, not click tongue | Department Head Kim smacked their lips, seemingly unhappy with how the staff worked.
+C20-0551 | MINOR | 째려보다 = glare sharply; "glanced" too weak | Ji-su shot Yu-min a sharp sidelong glare, as if disgusted.
+C20-0578 | MINOR | 입을 쩝쩝거리다 = smack lips, not click tongue | Yu-min frowned, smacked their lips in displeasure, and began to speak.
+C20-0579 | MINOR | 입맛을 쩝쩝대다 = smack lips, not click tongue | Ji-su kept smacking their lips, apparently displeased with something.
+C20-0594 | MINOR | 사장 = company president, not "CEO" | Strict President Kim could not tolerate even the employees' tiny mistakes.
+C20-0538 | UNSURE | 짤록 묶다 = tie pinched in the middle; "neatly" and gloss "curved"
+C20-0549 | UNSURE | 짱구 left as "jjanggu"; sense of protruding head
+C20-0506 | UNSURE | 폭우가 쏟아진 징후 = signs that rain had fallen vs signs of rain
+C20-0564 | UNSURE | 쩌렁쩌렁 gloss "clink" vs usual resounding loud sound
+C20-0648 | GLOSS | 찌뿌둥하다 = body feels heavy and achy, not "feel down" | feel heavy and achy; feel stiff and unwell
+C20-0650 | GLOSS | 찌질하다 = pathetic, worthless, not "stingy" | pathetic; lame; worthless
+C20-0671 | GLOSS | 찡긋 = slight scrunch of eye or nose, not "contortedly; lopsidedly" | with a slight scrunch; with a wink
+C20-0674 | GLOSS | 찡긋찡긋 = repeated slight scrunch, not "contortedly; lopsidedly" | with repeated slight scrunching; twitching
+C20-0685 | MINOR | 사장 = company president, not "CEO" | President Kim, without panicking, explained the situation in a calm, orderly voice.
+C20-0695 | MINOR | 사장 = company president, not "CEO" | President Kim gave everyone the same vacation without any distinction.
+C20-0614 | UNSURE | gloss "gently" vs water sloshing sound/shape
+C20-0676 | UNSURE | 눈썹을 찡긋했다 rendered "raised an eyebrow"; 찡긋 = scrunch
+C20-0625 | UNSURE | 쬐다 gloss "shine" vs sentence 햇볕이 쬐어
+C20-0606 | UNSURE | 새댁 rendered "young wife"; 쪽박 gourd ladle
+C20-0710 | GLOSS | 차용 = borrowing, "loan" is the lender side | borrowing
+C20-0711 | GLOSS | 차용되다 = be borrowed, not "be loaned" | be borrowed
+C20-0714 | GLOSS | 차용하다 = borrow, not "loan" | borrow
+C20-0718 | GLOSS | 차입 = borrowing from outside, not "loan" | borrowing
+C20-0739 | MINOR | 사장님 = company president, not "CEO" | The president was distressed, saying things had become complicated and confusing.
+C20-0739 | GLOSS | 착란하다 per 뜻 = dizzy/confused, "deranged; mentally unsound" too strong | confused; muddled
+C20-0741 | MINOR | 김 씨 = "Kim"; "Mr." invents gender | Police revealed that Kim had embezzled donations.
+C20-0755 | GLOSS | 착안 = hitting on a clue/idea, not "conception; design" | hitting upon an idea; taking a cue
+C20-0756 | GLOSS | 착안하다 = hit upon a clue/idea, not "design" | hit upon; take as a cue
+C20-0758 | GLOSS | 착용되다 is passive; "wear" is active | be worn
+C20-0767 | MINOR | 사장 = company president, not "CEO" | President Kim exploited workers' wages and ran away.
+C20-0768 | GLOSS | 찬가 = hymn/ode of praise, "anthem" is a national song | paean; ode of praise; hymn
+C20-0728 | UNSURE | 차출 = selecting people for a duty; "reassignment" vs gloss "appointment"
+C20-0767 | UNSURE | 임금을 착취하다 = skim/exploit wages; "ran away" sense ok?
+C20-0782 | UNSURE | 드러내 보이며 찬송했다 rendered "openly praised"
+C20-0823 | GLOSS | 참고인 = person consulted/witness, not "reference" | person consulted; reference person; witness
+C20-0845 | MINOR | 참숯 = charcoal made from oak per 뜻; "real" loses it | This meat is grilled over oak charcoal, so it's fragrant.
+C20-0848 | MINOR | 김 씨 = "Kim"; "Mr." invents gender | Kim, who killed a robber while protecting family members, was given leniency and released as not guilty.
+C20-0854 | MINOR | 감독 of a match = coach/manager, not "Director" | Coach Choi announced his intention to resign, taking responsibility for the crushing defeat in the match.
+C20-0857 | MINOR | 김 씨 = "Kim"; "Mr." invents gender | Kim was sentenced to beheading for the crime of murder.
+C20-0862 | MINOR | 이 씨 = "Lee"; "Mr." invents gender | Lee, who ended up in prison due to a single wrong choice, shed tears of repentance.
+C20-0881 | MAJOR | 의원 = lawmaker; 창달 = free expression, not "development" | Lawmaker Jeong encouraged the free expression of public opinion and tried to listen to it.
+C20-0882 | MINOR | 창달하다 = express and convey freely, not "develop" | Freely expressing our own opinions, we conceived a new work.
+C20-0899 | MINOR | 박 씨 = "Park"; "Mr." invents gender | Park excels at inventing and has created various inventions.
+C20-0826 | UNSURE | 외과 과장 rendered "surgical department head"; 과장 = section chief
+C20-0810 | UNSURE | 찰벼 (plant) rendered "Glutinous rice"
+C20-0822 | UNSURE | 참고서 gloss "reference" vs reference book
+C20-0875 | UNSURE | 창구멍 rendered "window hole/opening"; 아이 "their"
+C20-0924 | GLOSS | 창칼 = spear and sword (창과 칼), not "blade and dagger" | spear and sword
+C20-0991 | GLOSS | 책정 = setting/fixing (price, budget), not "arrangement" | setting; fixing; allocation
+C20-0992 | GLOSS | 책정되다 = be set/fixed, not "be arranged" | be set; be fixed
+C20-0993 | GLOSS | 책정하다 = set/fix, not "arrange" | set; fix; allocate
+C20-0996 | GLOSS | 처가살이 = living in one's wife's family home; gloss confusing | living in one's wife's family home
+C20-0935 | UNSURE | 채권단 gloss "creditors" vs 뜻 odd (group able to demand action)
+C20-0986 | UNSURE | 책상다리 gloss/뜻 describe one leg over other; translation "cross-legged"
+C20-0914 | UNSURE | 김 선생 rendered "Teacher Kim" with "their own creations"
+C20-0955 | UNSURE | 채신 gloss "conduct; demeanor" vs pejorative; "decorum" ok?
+END C20 (checked 1000 rows)
