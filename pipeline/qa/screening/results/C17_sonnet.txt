@@ -1,0 +1,71 @@
+C17-0005 | MINOR | 이탈자 = one who strayed/left, "defected" too strong | We checked whether anyone had strayed from our group.
+C17-0013 | MAJOR | 사장 = company president, not CEO | The company president calculated the advantages and disadvantages and made a contract with another store.
+C17-0025 | MINOR | 김 씨 = Kim, not "Mr. Kim" (sex not given) | Kim, who had sold savory pancakes at the market for fifty years, was called a Living Human Treasure by the market people.
+C17-0029 | UNSURE | 인감 = seal impression vs "registered seal" (도장); unsure of distinction
+C17-0032 | MINOR | 대리 title dropped from 김 대리 | Assistant Manager Kim taught the new employee the work they had been doing during the handover period before leaving the company.
+C17-0033 | MINOR | 인계된 학생 = students handed over to the teacher, not transferred students | The teacher looked at the list of students assigned to them this year and checked the children in the class.
+C17-0042 | MINOR | 김 작가 = writer Kim, not "Mr."; "popularly" garbled | Writer Kim's novel was serialized in the newspaper for ten years to steady popularity.
+C17-0062 | GLOSS | gloss "be extinct; destruct" wrong for transitive 인멸하다 | destroy without a trace; wipe out; obliterate
+C17-0087 | MINOR | 우리 부부 = my spouse and I | My spouse and I have similar life philosophies, so our married life is going smoothly.
+C17-0093 | MINOR | 부장 선생님 = department-head teacher; "head teacher" means principal | This field trip was carried out under the guidance of the department head teacher.
+C17-0121 | MINOR | 친구 sex not given; "him" invented | Even though his friend was hospitalized, he did not even visit them at the hospital, showing no human warmth.
+C17-0122 | MAJOR | 사장 = company president, not boss | He was a company president with human warmth who paid attention to the welfare of his employees.
+C17-0125 | MAJOR | 사장 = company president, not boss | The company president ruthlessly fired employees with poor performance evaluations.
+C17-0138 | MAJOR | 사장 = company president, not boss | The company president tried to improve the matters that employees recognized as problems.
+C17-0148 | GLOSS | gloss ends with stray "intern", a different word | internship; process of learning a job without being formally employed
+C17-0175 | MAJOR | 사장님 = company president, not boss | I got a glimpse of the new company president and roughly guessed their character.
+C17-0202 | UNSURE | 논문 일람 = survey/scan of papers vs "reviewing a list"
+C17-0229 | MAJOR | 회장 = chairman, not president | The new chairman only went on with plausible generalities that sound good, without considering the actual situation.
+C17-0247 | UNSURE | 일삼아 = deliberately/as a task; "made a habit of" may be off
+C17-0255 | MAJOR | 사장 = company president, not boss | The new company president eliminated the employees' complaints and renewed the company's atmosphere.
+C17-0262 | MINOR | 이 장관 title+surname; surname dropped | At the press conference, Minister Lee did not say a single word about this accident.
+C17-0285 | MINOR | 우리 부부 = my spouse and I | After my spouse and I had our only child with difficulty, we raised the child very preciously.
+C17-0294 | MINOR | 우리 부부 = my spouse and I; "wife" invented | On the day of our first wedding anniversary, my spouse and I decided to go on a trip to celebrate it.
+C17-0298 | MINOR | 일진 = day's sexagenary designation (간지), not luck | To find out today's day designation (ganji), one needs to know the twelve zodiac signs.
+C17-0298 | GLOSS | "binary designation" wrong; 일진 = day's ganji | sexagenary-cycle designation of the day; day's luck
+C17-0317 | MAJOR | 김 부장 = Department Head Kim, not Manager | Every morning, Department Head Kim comes to the factory to check whether the work is going smoothly.
+C17-0339 | MAJOR | 사장 dropped, "Mr." invented for 김 사장 | Earlier this year, President Kim was appointed representative director.
+C17-0345 | MAJOR | 사장 = company president, not CEO | Unable to find a solution to the financial crisis of the company, which faced bankruptcy, the company president disappeared as a stopgap measure.
+C17-0346 | MINOR | 김 씨 = Kim, not "Mr." (sex not given) | Kim, who was hired as a temporary worker, worked in shifts with another person.
+C17-0356 | MINOR | 아저씨 = a man/mister, not kin "uncle" | After the surgery, the man never woke up and passed away just like that.
+C17-0358 | MINOR | 임직원 = executives and employees; executives dropped | The executives and employees together overcame the company's crisis by cooperating with one another.
+C17-0367 | MAJOR | 의원 = lawmaker, not Congressman | Lawmaker Kim was offered a cabinet post by the president.
+C17-0369 | GLOSS | 입건 = booking/opening a criminal case, not indictment | booking; formally opening a criminal case against a suspect
+C17-0371 | MAJOR | 김 사장 = President Kim, not "Mr. Kim" | The police booked President Kim on suspicion of accepting bribes.
+C17-0384 | MINOR | 부장 title dropped | Department Head Kim gave an employee a bribe and asked for their silence.
+C17-0391 | MAJOR | 의원 = lawmaker, not Congressman | Lawmaker Kim is famous for choosing only blunt, outspoken words in debates.
+C17-0411 | UNSURE | 성안 = inside the walled city; "castle" may mislead
+C17-0412 | MINOR | "hurried" added; Korean only says entered Hanyang to offer rice | The farmer entered Hanyang to offer the harvested rice to the king.
+C17-0436 | MINOR | 입장단 = beat made by mouth sounds; "clapping" added | I kept the beat with my mouth by counting, "one, two, three."
+C17-0468 | MINOR | 발표자 sex not given; "he" invented | The presenter fell into self-contradiction during the debate by denying what they had said at first.
+C17-0469 | MAJOR | 김 사장 = President Kim; title dropped | President Kim did not drive themselves; they hired a driver and rode around in a car.
+C17-0520 | MINOR | 김 대리 = Assistant Manager Kim; "Mr." invented, title dropped | Assistant Manager Kim collapsed from continuous overtime work and became bedridden.
+C17-0528 | UNSURE | 자맥질 = bobbing up and down in water; "dive" may be wrong sense
+C17-0540 | GLOSS | "voluntarism" is a philosophy term; 자발성 = acting of one's own accord | spontaneity; self-motivation; initiative
+C17-0540 | MINOR | "voluntarism" misleading for 자발성 | If one's self-motivation is low, it is hard to accomplish a task even if one is capable.
+C17-0560 | MINOR | 김 씨 = Kim, not "Mr." (sex not given) | Kim is a philanthropist who has been running free meals for the homeless for ten years.
+C17-0566 | MINOR | 김 사장 = President Kim; "a man" invented for 사람 | President Kim is a person who succeeded through self-made effort.
+C17-0574 | UNSURE | 남부럽지 않은 = need envy no one; "second to none" may overstate
+C17-0576 | MAJOR | 대리 = assistant manager, not manager | Assistant Manager Park brought a snare of their own making upon themselves and fell into even greater trouble.
+C17-0577 | MAJOR | 과장 = section chief, not manager | Even Section Chief Kim, who is always so confident, could not say a single word properly in front of the company president.
+C17-0650 | MINOR | "my own goal" reads as an own goal; 득점 = scoring | I celebrated my score and shouted with joy along with my teammates.
+C17-0657 | MINOR | "by a slim margin" added; 자칫 = if things go slightly wrong | If we let our guard down and slip up and lose the game, it will be serious.
+C17-0660 | MINOR | 자타가 인정하는 = acknowledged by everyone, not by himself and others | He is a goalkeeper whose skill is acknowledged by everyone.
+C17-0688 | MINOR | 작금 = yesterday and today; "these days" is wrong | Yesterday and today, two days in a row, I ate seolleongtang for lunch.
+C17-0689 | MINOR | 작달막하다 = short in height; "stocky build" adds thickness | Jisu was a child with a short body and very short legs.
+C17-0691 | MINOR | 작당하다 = band together; "conspired" adds a plot | The thugs banded together and made trouble for market vendors.
+C17-0692 | MINOR | 노인 is unsexed; "old man" invented | An elderly person was walking along the road, leaning on a stick.
+C17-0694 | GLOSS | stray ";;" and "microscopic" too strong for 작디작다 | tiny; very small; minuscule
+C17-0718 | GLOSS | 작은누이 = a sister who is not the eldest, not "older sister" | younger sister (not the eldest); second sister
+C17-0722 | MINOR | 김 씨 sex not given; "Mr." invented | Kim's younger son got married, and Kim now had a younger daughter-in-law.
+C17-0729 | MINOR | 사람 unsexed; "a man" invented | He seemed like a person who had resolved to die.
+C17-0776 | UNSURE | 잘록 묶다 = tie with a pinched/narrowed look; "neat bunch" uncertain
+C17-0840 | GLOSS | "fusion" wrong for 잡종 (mixed-up thing/hybrid) | hybrid; mongrel; mixture
+C17-0879 | GLOSS | 장려상 = encouragement prize, not participation prize | encouragement prize; consolation award
+C17-0879 | MINOR | 장려상 = encouragement prize for promising entrants, not participation | Our team was sure we would win, but unfortunately we received an encouragement prize.
+C17-0883 | GLOSS | "patriarch" wrong for 장로 (respected elder) | elder; senior respected person
+C17-0895 | GLOSS | 장병 = officers and soldiers; "troop" wrong | officers and soldiers; military personnel
+C17-0895 | MINOR | 장병 = officers and enlisted soldiers; officers dropped | In the last war, many officers and soldiers lost their lives.
+C17-0948 | MINOR | 그 놈 = rude "that bastard", not "that fellow" | That bastard who obstructs every one of my tasks is a lifelong obstacle to me.
+C17-0949 | MAJOR | 사장님 = company president, not boss | As I listened to the company president's long-winded speech, my eyes gradually drooped shut.
+END C17 (checked 1000 rows)

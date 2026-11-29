@@ -1,0 +1,129 @@
+C16-0001 | GLOSS | typo "espeditionary" | expedition; expeditionary force
+C16-0002 | GLOSS | too narrow for 뜻 (research, exploration too) | expedition party; touring team
+C16-0010 | MAJOR | 사장님 = company president, not boss | Our president is extraordinarily smart, so he solved every problem with ease.
+C16-0015 | UNSURE | 원통한 = aggrieved/bitterly resentful; "heartbroken" may be off
+C16-0019 | MINOR | 원혼 = spirits who died with a grievance, not vengeful | ...to console the wronged spirits of those who died in unfortunate accidents.
+C16-0019 | GLOSS | not necessarily revengeful | aggrieved spirit; spirit of one who died wronged
+C16-0024 | UNSURE | "their employees" possessive and "ringleader of deficit management" sense of 원흉
+C16-0031 | GLOSS | "arrogation" obscure | overstepping one's authority
+C16-0032 | GLOSS | gendered "man"; derogatory register | salaried worker (derogatory); wage earner
+C16-0033 | MINOR | "flee" added; 월남 = cross south | The villagers took a boat to cross the river southward.
+C16-0040 | GLOSS | "monthly practice" wrong | monthly (regular) event; something done every month
+C16-0041 | MINOR | -ㄹ 정도로 = enough to; not currently skipping | Minjun studies well enough to skip two years ahead.
+C16-0042 | MINOR | 잘해서 = studies well, not "hard" | Jisu studies so well that she skipped two grades.
+C16-0045 | MAJOR | 월북 here = crossing mountains northward, not defecting | The expedition team decided to cross the mountains northward from the south.
+C16-0052 | GLOSS | "being monthly" wrong for 한 달 동안 | during the month; within the month
+C16-0058 | UNSURE | 웬만큼 힘을 줘서는: ordinary force won't do; "considerable" nuance
+C16-0060 | MAJOR | 사장님 = company president, not CEO | The president collapsed from a stomach cramp brought on by stress.
+C16-0074 | MINOR | 이 씨 = Lee, not Mr. Lee | The company promised to pay Lee his overdue wages and a retirement consolation payment.
+C16-0074 | GLOSS | "stop-tear money" wrong | consolation money; condolence payment
+C16-0077 | GLOSS | "comfort; gift" vague | consolation gift; care package
+C16-0086 | UNSURE | past tense 역류되고/되지 않았다 rendered as present habitual
+C16-0090 | GLOSS | "begin" wrong | take as the head; headed by
+C16-0098 | GLOSS | "high-handedness" wrong; 뜻 is mental overpowering | intimidation; overawing
+C16-0105 | UNSURE | 대장 rendered "captain"; could be chief/general
+C16-0110 | MINOR | 위원 dropped; 대표 위원들 = representative members | The party's representative members gathered to discuss this election.
+C16-0117 | GLOSS | "alimony" wrong | consolation money; compensation for emotional distress
+C16-0119 | GLOSS | 위장되다 = be disguised | be disguised; be camouflaged
+C16-0129 | GLOSS | "frame-up" wrong | false testimony; perjury
+C16-0131 | MINOR | 위채 = upper building, not "main house" | I came out of my room and went up to the upper building.
+C16-0161 | GLOSS | gloss is truncated/garbled | colder part of an ondol room floor, far from the fire hole
+C16-0173 | GLOSS | "search-and-kill mission" wrong | guerrilla warfare; surprise attack
+C16-0174 | GLOSS | "flying army" odd | guerrilla unit; commando unit
+C16-0184 | MAJOR | 유관할 = be related to, not "contribute to" | New styles of architecture seem likely to be related to the development of Korean architecture.
+C16-0186 | GLOSS | 유괴범 is the person, not abduction | kidnapper; abductor
+C16-0195 | GLOSS | "fastidiousness" off for 뜻 | fuss; unusual behavior
+C16-0196 | GLOSS | "fastidious" off for 뜻 | unusual; extraordinary
+C16-0197 | GLOSS | "fastidiously" off for 뜻 | unusually; extraordinarily
+C16-0205 | GLOSS | "Hebraism" is not the religion | Judaism
+C16-0211 | UNSURE | 유들유들 = brazenly; "smiled slyly" may mis-render
+C16-0224 | GLOSS | 뜻 힘이나 재산이 있음 | being influential; having power or wealth
+C16-0237 | MINOR | 김 씨 = Kim, not Mr. Kim | Kim has led a social movement to protect women whose human rights were being violated through prostitution.
+C16-0240 | MINOR | 김 씨 = Kim, not Mr. Kim | Kim, who won an award in this competition, emerged as a promising talent in our art world.
+C16-0242 | MAJOR | system was set up beforehand, was useless in the sudden earthquake | The expensive disaster prevention system proved nominal only when the sudden earthquake hit.
+C16-0251 | MINOR | 김 씨 = Kim, not Mr. Kim | Kim is a world-famous painter with an unusual sense for depicting landscapes.
+C16-0253 | GLOSS | "reservation" wrong sense | deferral; postponement
+C16-0254 | GLOSS | "be reserved" wrong sense | be deferred; be put on hold
+C16-0255 | GLOSS | "reserve" wrong sense | defer; put off; withhold
+C16-0259 | MINOR | 유분 = oil content, not sebum (sebum is skin's) | When teenagers use cosmetics with a lot of oil, acne tends to appear.
+C16-0259 | GLOSS | sebum is wrong | oiliness; oil content
+C16-0267 | GLOSS | garbled "the bacteria" | lactic acid bacteria
+C16-0276 | GLOSS | 뜻 is a young child | young child; childhood
+C16-0286 | GLOSS | "mindful" wrong for 뜻 | having an underlying intent; meaningful
+C16-0286 | UNSURE | 유심하게 들렸다: hidden-meaning sense vs "significant"
+C16-0291 | GLOSS | "weak-kneed" wrong | weak and gentle; delicate
+C16-0338 | UNSURE | 우유는 물론 ... "even dairy, let alone milk" logic may be reversed
+C16-0390 | GLOSS | "drinking" too narrow | drinking and merrymaking; revelry
+C16-0395 | UNSURE | 널뛰기 rendered "seesaw jumping"; check traditional see-saw jumping naming
+C16-0416 | MAJOR | 성인 here = saints/sages, not adults | Sages always taught the futility of carnal desire and told people not to chase after pleasure.
+C16-0417 | MAJOR | 부장님 = department head, not boss | The department head has a massive build of over one hundred kilograms, yet is very nimble.
+C16-0418 | GLOSS | 육즙 = meat juice, not beef sauce | meat juice; juices from meat
+C16-0428 | GLOSS | "gangbang" slangy/inaccurate | gang rape
+C16-0429 | GLOSS | "gangbang" slangy/inaccurate | gang-rape
+C16-0439 | MINOR | 김 작가 = Writer Kim, not Mr. Kim | The writer Kim's autobiographical novel was adapted for children and published anew.
+C16-0447 | GLOSS | "rule; statute" wrong for poetry | meter; rhythmic pattern of verse
+C16-0456 | GLOSS | "platinum age" wrong | golden age; period of prosperity
+C16-0459 | MAJOR | 김 사장 = President Kim; title dropped, Mr. added | Because the flow of funds was blocked, President Kim could not fully repay the loan.
+C16-0462 | MAJOR | 김 사장 = President Kim; title dropped | President Kim took out a loan, and the urgently needed funds were made available, so he put out the immediate fire.
+C16-0463 | MAJOR | 김 사장 = President Kim; title dropped | President Kim has good financial flexibility, so he supplied investment funds to several places.
+C16-0494 | MINOR | 으쓱대다 = shoulders bob/shrug; "swagger" wrong | When I heard the cheerful music, my shoulders began to bob on their own.
+C16-0495 | MINOR | "proudly" added; shoulders going up and down | The child sang while moving their shoulders up and down.
+C16-0501 | MINOR | 아저씨 = mister/man, not uncle | The man laughed "heuh heuh" as if he were in a good mood.
+C16-0503 | MAJOR | 사장 = president, not boss; 윽박지르다 = browbeat | The president shouted at the employees and browbeat them.
+C16-0506 | GLOSS | "sacrifice" wrong for 공 | favor and merit; kindness and service
+C16-0509 | GLOSS | "constant and slow" imprecise | quiet and steady; unobtrusive and persistent
+C16-0547 | GLOSS | "threat" is a noun for a verb | threaten; intimidate
+C16-0548 | GLOSS | "threat" is a noun for a verb | threaten; intimidate
+C16-0548 | MAJOR | 사장 = president, not boss | The president threatened the employees, saying that any employee who did not heed his words would be fired.
+C16-0557 | MAJOR | 과장 = section chief, not manager | Section Chief Kim would readily tell blunt dirty jokes once he had been drinking.
+C16-0593 | MINOR | 성악가 = vocalist, "opera" added | The vocalist sang in a soft, comfortable tone.
+C16-0597 | GLOSS | "sly; wicked; tricky" wrong for 뜻 | gloomy and sinister; dark-natured
+C16-0601 | GLOSS | 뜻 날씨가 흐리다 | overcast; cloudy
+C16-0602 | UNSURE | 음해 = covert harm; "slanderous allegations" may be narrower
+C16-0659 | MINOR | 작가 title dropped (O the writer) | The writer O's new work condenses all of their abilities as a painter.
+C16-0666 | MAJOR | 사장 = president, not CEO | The president accepted our proposal and signed the contract.
+C16-0684 | MINOR | 의례히 = as usual, not "as courtesy required" | ...since they had come as a guest, I showed them to the living room as usual.
+C16-0686 | MINOR | garbled "lawsuit be commissioned" | Workers who had been unjustly fired came to ask us to take on a lawsuit.
+C16-0701 | MINOR | 최 형사: sex not given, "he" invented | Detective Choi still had some questionable points, so they continued the investigation.
+C16-0706 | MINOR | 의뭉을 떨다 = play dumb/feign ignorance, not "sly act" | Even as the typhoon approached, the captain feigned ignorance and told the sailors to stay calm.
+C16-0708 | MAJOR | 사장 = president, not boss | The president, with a cunning look in their eyes, made the employees work even on holidays.
+C16-0710 | MAJOR | 사장 아들 = president's son, not boss's | It is significant that the president's son joined the company as a new employee.
+C16-0711 | MINOR | 의병 = volunteer militia, not "loyal soldiers" | The commander gathered hundreds of volunteer militiamen from across the country and went to the battlefield.
+C16-0711 | GLOSS | "loyal army" wrong | righteous army; volunteer militia
+C16-0712 | MINOR | garbled "her observations suggested" | Jisu was startled when a doctor said she was suspected of having delusional jealousy.
+C16-0722 | MAJOR | 세 자리 = three seats, not a three-digit figure | The National Assembly decided to reduce the number of seats by three.
+C16-0731 | GLOSS | 의아 = puzzlement, not suspicion | puzzlement; wonder
+C16-0733 | GLOSS | 의아심 = puzzled doubt, not suspicion | feeling of puzzlement; wonder
+C16-0734 | GLOSS | 의아하다 = puzzling/strange | puzzled; wondering
+C16-0735 | MINOR | "school" meals added | I voted in favor of the free meals bill.
+C16-0747 | MINOR | 의장단 = chair and vice-chairs, not steering committee | The members proposed a new project to the presiding officers.
+C16-0752 | MINOR | 형 is the older brother of the younger one; "than I" unsupported | The younger brother was less dignified in his behavior than his older brother.
+C16-0753 | MINOR | sex of 사람 not given | A person with one leg wore a prosthetic leg and took part in a marathon for people with disabilities.
+C16-0773 | MINOR | garbled "friend's alienation" | Because a friend sowed discord, the two who had been close drifted apart.
+C16-0777 | MINOR | garbled subject; he visited a friend in prison | He went to visit his imprisoned friend and heard the news that the friend had been transferred.
+C16-0785 | MAJOR | 과장 = section chief, not manager | Computer system work was transferred to Section Chief Kim, who is skilled with computers.
+C16-0788 | GLOSS | gloss is a truncated definition | iguana
+C16-0798 | MAJOR | 김 사장 = President Kim; title dropped | President Kim advised the employees to abandon egoism, which puts rights before responsibilities.
+C16-0803 | GLOSS | "nevertheless" wrong | even this much; at least this
+C16-0811 | GLOSS | gloss is a truncated definition | inning
+C16-0816 | GLOSS | gloss is a truncated definition | Idea; Platonic form
+C16-0817 | GLOSS | gloss is a truncated definition | ideology
+C16-0819 | MAJOR | 딸을 낳았다 suggests Kim is the mother; "Mr." and "he" invented | Teacher Kim had a pretty daughter the year after getting married.
+C16-0822 | GLOSS | gloss is a truncated definition | this way and that; changing back and forth
+C16-0823 | GLOSS | gloss is a truncated definition | whichever way; either way
+C16-0831 | GLOSS | gloss is a truncated definition | therefore; thus
+C16-0833 | MAJOR | 김 대리 = Assistant Manager Kim; title dropped | Assistant Manager Kim held on with no particular countermeasure, just getting by somehow.
+C16-0863 | GLOSS | 이물감 = sensation of a foreign body | sensation of a foreign body
+C16-0869 | GLOSS | gloss is a truncated definition | food sent by the bride's family to the groom's family after the wedding
+C16-0891 | MINOR | 비위에 거슬리다 = turn one's stomach, not taste | A strange smell I had never smelled in my life turned my stomach.
+C16-0897 | MINOR | 김 씨 = Kim, not Mr. Kim | Kim idealized nature and the countryside and detested city life.
+C16-0919 | MINOR | 그 놈 is derogatory, "that guy" too mild | That bastard did not confess the truth and kept lying.
+C16-0921 | MINOR | 우리 부부 = my spouse and I | My spouse and I understand each other well, even without words.
+C16-0925 | MINOR | 김 작가 = Writer Kim, not Mr. Kim | The writer Kim, who can turn even the most ordinary matter into an exciting story, is a natural-born storyteller.
+C16-0932 | UNSURE | 이역만리를 떠나서: leave to go far away vs leave a far land
+C16-0945 | MAJOR | 김 과장 = Section Chief Kim; title dropped | The project that Section Chief Kim could not finish was carried over to the successor.
+C16-0979 | GLOSS | "grate on nerves" wrong | sneer; jeer; mock
+C16-0980 | GLOSS | "grate on nerve" wrong | sneer; jeer; mock
+C16-0982 | MAJOR | 김 부장 = Department Head Kim, not Mr. Kim | Department Head Kim sneered and mocked as he looked at my report, which put me in a bad mood.
+C16-0982 | GLOSS | "grate on nerves" wrong | sneer; jeer; mock
+END C16 (checked 1000 rows)

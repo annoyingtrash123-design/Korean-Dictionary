@@ -1,0 +1,93 @@
+C15-0005 | MAJOR | 예삿일로 여기기에 = too serious to be treated as ordinary; English reverses | The recent heavy rains caused so many casualties that they could not be treated as an ordinary matter.
+C15-0017 | UNSURE | 예스럽다 = old-fashioned; "vintage" gloss/translation sense uncertain
+C15-0033 | GLOSS | 예능 = arts, not entertainment | the arts and physical education
+C15-0034 | MINOR | 유민 house convention is she/her, English says he | Yumin had deposited the money she had saved while working at the company in a bank.
+C15-0043 | MAJOR | 내각의 크기 is the total of interior angles, not each angle | The sum of the interior angles of a pentagon equals the sum of the interior angles of a triangle and a quadrilateral.
+C15-0050 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The man bent the stick like a shrimp, as if showing off his strength.
+C15-0051 | UNSURE | 오금이 저리다 = legs tingling/numb; "gone weak" may be off
+C15-0070 | MINOR | 오두방정 떨다 = act frivolously, flippantly; "fidgeted" loses sense | When Minjun saw the food, he carried on frivolously like a five-year-old child.
+C15-0076 | UNSURE | 오라비 lowered word for older brother; speaker/register unclear
+C15-0092 | MINOR | 가족들조차 연락이 닿지 않는 modifies him; English garbled "whereabouts which family could reach" | His whereabouts were a complete mystery; even his family could not reach him.
+C15-0093 | GLOSS | 오리발 = swim fins, not webbed feet | flippers; swim fins
+C15-0106 | MINOR | 유민 house convention is she/her, English says he | Yumin mumbled as she spoke, so her friends could not understand her.
+C15-0131 | GLOSS | 오싹거리다 is intransitive shiver, not "give somebody the creeps" | shiver; get goosebumps
+C15-0148 | MAJOR | 김 사장 title 사장 dropped | President Kim loves drinking so much that he always drinks until his insides are twisted.
+C15-0153 | MAJOR | 오죽이나 예쁘겠니 = how pretty the baby must be; English rhetorical reversal | How pretty the baby must be!
+C15-0162 | UNSURE | 당숙/오촌 kinship terms and 형님 reference uncertain in English
+C15-0172 | GLOSS | 옥니 = tooth growing inward, not underbite | inward-curving tooth
+C15-0172 | MINOR | 옥니 is a tooth curving inward, not an underbite | Jisu went to the dentist to correct her inward-curving teeth.
+C15-0181 | MINOR | 사장 = owner/president of the shop, English renders "boss" | Jisu kept squabbling with the owner because the money she earned from her part-time job was too little.
+C15-0221 | MINOR | 아이 sex not given; "his" invented | The child sat on their grandmother's lap and showed no intention of getting down.
+C15-0228 | GLOSS | "tricks" is not in 뜻; 올무 = snare/noose | snare; noose
+C15-0233 | UNSURE | 올차다 sense; "sharp and firm" rendering uncertain
+C15-0235 | MINOR | 올케 = my brother's wife; "his sister-in-law" misstates the relation | My older brother said he fell for my sister-in-law at first sight when he met her.
+C15-0249 | MINOR | 옷고름 is the coat tie; "otkkit" is the collar 옷깃 | I always get confused about how to tie the otgoreum (coat ribbon) of a hanbok, so I asked someone else.
+C15-0252 | MINOR | 유민 house convention is she/her, English says his | Yumin is tall, and maybe that is why her clothes look so stylish.
+C15-0268 | MINOR | 유민 house convention is she/her, English says his | Yumin muttered English words under her breath and memorized them diligently.
+C15-0272 | GLOSS | 옹알이하다 = babble, not gurgle | babble (of a baby)
+C15-0298 | MINOR | 월북하거나 = defected to the North voluntarily, not "taken north" | During the war, several artists defected to the North or were abducted in the chaos.
+C15-0319 | MINOR | "their parents" added; Korean only says they begged for the toys | The children begged for the toys displayed in the toy store to be bought for them.
+C15-0331 | MINOR | 작가 here is the photographer/artist, not "Writer"; "levels of completion" garbled | The artist Kim's photographs are all highly polished.
+C15-0366 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The drunken man vomited up everything he had eaten all at once.
+C15-0385 | UNSURE | 왕방울 = large bell; "pompom" substitution uncertain
+C15-0388 | MINOR | 아줌마 = a woman/ma'am, not "auntie" unless kin | The woman salted the napa cabbage for kimchi with coarse salt.
+C15-0410 | GLOSS | 외간 = non-relative/outsider, not "another man" | outsider; non-relative
+C15-0427 | MINOR | 외기러기로 남았다 = left alone like a solitary goose; "widow-to-be" invented | Jisu's fiance suddenly died in an accident, and she was left alone like a solitary wild goose.
+C15-0428 | MINOR | 외길 = a single path with no branches; "single lane" changes sense | From the tunnel to the foot of the mountain, there was only a single road.
+C15-0431 | MAJOR | 배우는 = the actor (subject), not "I" | The actor was busy memorizing his lines.
+C15-0432 | MINOR | 외도 here = improper conduct, not "affair" | In twenty years in politics, he never committed any illegal act or wrongdoing.
+C15-0432 | GLOSS | 올바르지 않은 일 = wrongdoing, not "injustice" | wrongdoing; improper conduct
+C15-0433 | MINOR | "Her husband": possessive not in Korean | The husband had affairs as casually as eating meals, and did not even feel ashamed.
+C15-0479 | UNSURE | 남편 rendered "My husband"; possessive not stated in Korean
+C15-0486 | MINOR | 외조 = husband's support; "from the outside" is literal 外 | She focused only on her research, supported by her husband.
+C15-0497 | MINOR | "in battle" added; Korean only says shot | The soldier who was shot lost too much blood from external bleeding and was rushed to the hospital.
+C15-0517 | MINOR | "getting even this seventy points" garbled | I was impressed by the child for getting even a seventy.
+C15-0550 | UNSURE | 남편 rendered "my husband"; possessive not stated in Korean
+C15-0575 | MINOR | 요지경 = peep box, not kaleidoscope | Every time Seung-gyu turned the peep show box, new pictures appeared.
+C15-0585 | MINOR | 요행 here = wishing happiness; "applause of happiness" garbled | The guests gave applause wishing the newlyweds happiness.
+C15-0596 | MINOR | 술에 취한 사람 unsexed; "man" invented | A drunk person cursed at anyone at random and caused a disturbance.
+C15-0629 | MAJOR | 어떤 액체들 = which liquids; English turns it into yes/no question | I could not answer the teacher who asked which liquids had been mixed to make that solution.
+C15-0635 | MINOR | 김 씨 = Kim, "Mr." not supported (no sex given) | Kim criticized a social trend in which corruption is tolerated as long as the economy grows.
+C15-0639 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu got some tools, cut and bent iron plates, hammered nails, and did welding too.
+C15-0641 | MINOR | 김 씨 = Kim, "Mr." not supported | Kim welded pipes together to make pillars and put up a roof.
+C15-0646 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu is so skilled with his hands that he can make anything well.
+C15-0649 | MINOR | house romanisation is Seung-gyu, not Seungkyu | The hangover soup Seung-gyu ordered was full of outer cabbage leaves.
+C15-0651 | MINOR | 유민 house convention is she/her, English says his | Yumin, who ruined the exam, walked away dejectedly with a scowl on her face.
+C15-0631 | UNSURE | 용용 죽겠지 taunt rendering "you're mad" and "Nyong-nyong" uncertain
+C15-0723 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu's hitting him was a purely accidental act.
+C15-0746 | MINOR | house romanisation is Seung-gyu, not Seungkyu | When Seung-gyu kicked the oak tree, acorns fell in a rush.
+C15-0749 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu, who had been angry, slowly began to smile at my joke too.
+C15-0759 | MAJOR | 우연찮은 = not purely by chance; English says "by accident" | Through her teacher's introduction, Jisu got an opportunity, not quite by chance, to audition.
+C15-0759 | GLOSS | 꼭 우연한 것은 아니지만 = not purely by chance | not purely accidental; not quite by chance
+C15-0701 | UNSURE | 우려먹다 sense of steeping and re-drinking herbal medicine vs "decocted"
+C15-0783 | MINOR | 우쭐대다 here = swaying rhythmically; "self-importance" is a wrong sense | When Jisu heard lively music, she swayed and danced.
+C15-0788 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Our school and Seung-gyu's school held a joint festival and strengthened our friendship.
+C15-0797 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu said his head was throbbing and went out to buy painkillers.
+C15-0799 | GLOSS | 운구 = carrying a coffin, not a carriage/procession | carrying a coffin
+C15-0806 | MINOR | 선생님 sex not given; "Mr." invented | Kim, the novelist, passed away at the age of eighty.
+C15-0812 | UNSURE | 무당 = shaman; "fortune teller" rendering uncertain
+C15-0826 | MINOR | 김 씨 = Kim, "Mr." not supported | Kim's small business fell into operating difficulties due to a lack of funds and faced the risk of default.
+C15-0828 | MINOR | 김 모 씨 = a certain Kim, not "Mr. Kim" | A certain Kim, the operator of the club who embezzled membership fees, was arrested by the police.
+C15-0833 | MINOR | 의원 = lawmaker; "Congressman" and sex not given | Lawmaker Park, with no intention of quitting politics, only talked about retirement.
+C15-0862 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu, who was being scolded by his father, had a face that was about to cry.
+C15-0864 | MAJOR | 김 대리 title 대리 (assistant manager) dropped | Assistant Manager Kim met friends to soothe the stress and pent-up anger from work.
+C15-0870 | MINOR | 정 씨 = Jeong, "Mr." not supported | Jeong often flies into a rage at the slightest thing.
+C15-0877 | MINOR | 김 씨 = Kim, "Mr." not supported | Kim, who had been unjustly dismissed, even developed an anger disorder from the injustice.
+C15-0878 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu went into the mountains, built a hut, and wanted to live cut off from the world.
+C15-0880 | MINOR | 당장 = right away/immediate, not "tomorrow's" meal | When we lived in a mud hut without a house, even our next meal was a worry.
+C15-0883 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu was moving his lips, saying something in secret.
+C15-0886 | GLOSS | 움집 = pit house, not straw-thatched hut | pit house; semi-underground hut
+C15-0905 | MINOR | 조카 sex not given; "nephew" invented | Because my nephew or niece was imitating adults, the whole house burst into laughter.
+C15-0919 | MINOR | 그의 garbled as "his family"; patients plural | The emergency room was chaotic, with patients and their family members murmuring noisily.
+C15-0922 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu practiced his presentation, mumbling under his breath.
+C15-0930 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The soul of the man who died far from home seemed to wander around his hometown as a vengeful ghost.
+C15-0935 | UNSURE | 유림 not a house-convention name; "her" gender assumed
+C15-0938 | MINOR | 원내 = inside the National Assembly, not "parliamentary group" | Representative Kim, who had been expelled from the National Assembly over bribery charges, returned to the Assembly.
+C15-0951 | MINOR | 원만히 생긴 얼굴 = gentle-looking face, not "round face" | Yurim's personality was so gentle, like her mild-looking face, that she never lost her temper.
+C15-0954 | UNSURE | 동생 and 누나 relation to narrator unclear; "my older sister" may be wrong
+C15-0959 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu, a believer in Won Buddhism, lived with its doctrines engraved in his heart.
+C15-0969 | GLOSS | 원석 = raw/unprocessed stone, not gemstone | raw stone; unprocessed ore
+C15-0973 | MINOR | 김 씨 = Kim, "Mr." not supported | Kim was the most skilled craftsman in this village.
+C15-0978 | MINOR | house romanisation is Seung-gyu, not Seungkyu | Seung-gyu spun the ball and generated centrifugal force.
+C15-0979 | MAJOR | 부장 = department head, not "Manager" | Department Head Kim revealed the original proposal to be discussed at the meeting.
+END C15 (checked 1000 rows)
