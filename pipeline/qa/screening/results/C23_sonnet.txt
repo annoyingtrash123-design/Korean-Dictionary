@@ -1,0 +1,101 @@
+C23-0007 | GLOSS | 특이점 = distinguishing point, not mathematical singularity | distinguishing feature; peculiarity
+C23-0018 | MINOR | 사장 = company president, not "company head" | The president hired a relative of his own... (use: The company president specially hired a relative and placed them in an important post.)
+C23-0022 | GLOSS | 특파원 = special correspondent; "mission; delegate" wrong | special correspondent; dispatched envoy
+C23-0031 | GLOSS | 튼튼히 = sturdily/firmly, "strongly" is off | sturdily; firmly
+C23-0042 | MINOR | "garden" added; 담장 = fence/wall | The ball rolled along and got stuck in a gap in the wall.
+C23-0050 | MINOR | 티눈 = corn, not calluses (굳은살) | Because I wore high heels every day, corns formed on the soles of my feet.
+C23-0006 | UNSURE | 특이 사항 = notable/unusual points; "special points" may mislead
+C23-0020 | UNSURE | 장관의 특파 translation "minister dispatched as special envoy" adds envoy
+C23-0036 | UNSURE | gloss "stay indoors" vs 뜻 stay in one place (shut oneself in)
+C23-0054 | UNSURE | 파격 = unconventional; "shocking" may be wrong strength
+C23-0073 | MAJOR | 김 과장 = Section Chief Kim, not Manager | Within the company, rumors were widespread that Section Chief Kim might be kicked out of the company.
+C23-0103 | MAJOR | 김 과장 = Section Chief Kim, not Manager | Section Chief Kim, who was in charge of the construction work, was dismissed, taking responsibility for the construction site accident.
+C23-0099 | MINOR | 파리는 singular fly; English has plural flies | The fly that did not die even after spraying insecticide finally died after being hit by the fly swatter.
+C23-0101 | MINOR | 땅 파먹다 = make a living off the land; "dig the earth" loses sense | People like us, whose only skill is scraping a living from the soil, have nothing to do even if we go to the city.
+C23-0117 | MINOR | 형제 = siblings, "the brothers" invents sex | After going bankrupt, Lee was left penniless and barely got by with help from his siblings.
+C23-0121 | MINOR | 풋- is romanised put-, not "pud-" | 'Putgwail' (unripe fruit) is a derivative word made by adding the prefix 'put-' to 'fruit'.
+C23-0132 | MINOR | 파쇼 = Italian Fascist Party; English says Fascism | The Fascist Party emphasized the absolute unity of the nation and anti-communism.
+C23-0164 | GLOSS | 팍팍 = sound of thrusting forcefully, "out loud" wrong | forcefully, one after another (thrusting sound)
+C23-0089 | UNSURE | 우리 subject invented? "We made" not in Korean (no subject)
+C23-0072 | UNSURE | gloss is a long definition rather than a gloss
+C23-0128 | UNSURE | 현지 파송 sense: "to the local area" vs sent to field posting
+C23-0140 | UNSURE | gloss go on strike for 파업하다 whose 뜻 says stop work midway
+C23-0172 | GLOSS | 판공비 = official expenses/allowance; "expediency fund" wrong | official expenses; expense allowance
+C23-0186 | GLOSS | 판매액 = amount of sales, not "sales price" | sales amount; total sales; proceeds
+C23-0225 | MINOR | 팔뚝 = forearm per 뜻, English says upper arm | A nurse came in and pushed a needle into my forearm.
+C23-0238 | MINOR | 팔방미인 per 뜻 = beautiful in every way; "versatile" misses it | The daughters of Teacher Kim's family were all beautiful in every way and also exceptionally wise.
+C23-0238 | GLOSS | 팔방미인 gloss "beauty" too thin | person beautiful in every way; all-rounder
+C23-0245 | GLOSS | 팔자걸음 = slow toes-out walk, not swaggering | toed-out walk; duck-footed gait
+C23-0206 | UNSURE | 삼 대 영 판정승: "my 3-to-0 win" score plausible but check
+C23-0212 | UNSURE | 판치다 gloss "excel" vs "dominating"; sense of game round
+C23-0242 | UNSURE | 큰어머니 = wife of father's eldest brother, "eldest aunt" okay?
+C23-0185 | UNSURE | gloss "ticket office" narrower than 판매소 (place selling)
+C23-0282 | GLOSS | 패잔병 = surviving soldiers of a defeated army, not "remnant of the enemy" | straggler; surviving soldier of a defeated army
+C23-0294 | GLOSS | 팻말 = sign/signboard on a post, not notice board | signboard; placard; sign
+C23-0323 | GLOSS | 퍽퍽 = forceful thudding sound, "out loud" wrong | thud; with forceful thuds
+C23-0329 | MINOR | 펄떡펄떡하며 = bounding; "flopping along" misleads for athletes | The track athletes bounded over the hurdles.
+C23-0363 | UNSURE | 김 실장 = office head/chief; "Director" rendering unverified
+C23-0275 | UNSURE | 수석으로 패스 = passed ranked first; "top marks" slightly off
+C23-0297 | UNSURE | 팽배 = become rampant; "overflowing sense of crisis" may mislead
+C23-0320 | UNSURE | 퍼석거리며 걷다 on sand: "rustling" sense uncertain
+C23-0365 | MINOR | "lost a father" odd/wrong: 아버지를 잃은 = lost her father | Jisu lost her father in an accident and grew up with a single mother.
+C23-0367 | MAJOR | 김 의원 = lawmaker, not Congressman | Lawmaker Kim was criticized for making a biased argument without considering various positions.
+C23-0402 | MINOR | 독서 편향 = bias in reading, not "tendency toward reading" | My husband is strongly biased in his reading and reads only mystery novels.
+C23-0404 | MAJOR | 김 의원 = lawmaker, not Congressman | Lawmaker Kim showed a bias of defending only people from a particular region.
+C23-0411 | MINOR | 김 씨 = Kim, not Mr.; 글 = post | Kim was sued for insult after intentionally posting writing that disparaged an entertainer.
+C23-0419 | MINOR | 김 선생 = Teacher Kim, "Mr." invents sex | Teacher Kim was promoted from regular teacher to vice principal.
+C23-0425 | MINOR | 김 작가 = writer Kim; "Mr." invents sex | Writer Kim's new novel received favorable reviews from literary critics.
+C23-0426 | MAJOR | 김 의원 = lawmaker, not Congressman | Lawmaker Kim worked to realize social participation and equal rights for people with disabilities.
+C23-0432 | UNSURE | 큰엄마 = wife of father's eldest brother; "Eldest aunt" without "my"
+C23-0406 | UNSURE | 김 총장 rendered "President Kim"; university president vs other
+C23-0462 | UNSURE | 군주 rendered "the king" - could be ruler/lord
+C23-0388 | UNSURE | 편저 gloss "redact" odd; 편저를 맡다 = serve as compiler
+C23-0517 | GLOSS | 폐허 = ruins; "demolition" is a different sense | ruins; wasteland
+C23-0523 | MINOR | 포개다 = stack/lay one on another, not "fold" | One cushion was not enough, so I stacked two and sat on top of them.
+C23-0527 | MAJOR | 박 의원 = lawmaker, not Congressman | Lawmaker Park announced a decision to resign the seat and leave the party.
+C23-0544 | MINOR | 포목 = hemp and cotton cloth; "linen and silk" drops cotton | This fabric shop mainly sells hemp/cotton cloth and silk used for making hanbok.
+C23-0558 | MAJOR | 김 의원 = lawmaker, not Congressman/congressmen | Lawmaker Kim won over lawmakers who had recently left their party and founded a new party.
+C23-0504 | UNSURE | 반정 음모 = conspiracy to depose king; "conspiracy of treacherous officials" ok?
+C23-0556 | UNSURE | 포석 = opening placement in Go; "strategic moves" vague
+C23-0552 | UNSURE | 공을 한 번 치지도 않고: "did not swing" fine? 사 번 타자 = fourth batter
+C23-0526 | UNSURE | gloss "phimosis" vs sentence circumcision
+C23-0602 | GLOSS | 폭력단 = violent gang, not terrorist organization | gang; violent gang
+C23-0604 | MINOR | 한 씨 = Han; "Mr." invents sex | Han was imprisoned as a violent offender.
+C23-0632 | MINOR | 폭폭 = boiled long and thoroughly, not "vigorously" | When I boiled the towel thoroughly, it turned white.
+C23-0659 | UNSURE | 표밭을 다지다 sense; "procession of speeches" rendering may be off
+C23-0586 | UNSURE | 포학을 부리다 rendering "engaging in tyranny" for a bandit
+C23-0635 | UNSURE | 폴짝 gloss "suddenly" vs 뜻 opening small door; translation fine
+C23-0657 | UNSURE | 표방 gloss/translation: civic group "professed" humanitarianism; corruption phrasing
+C23-0671 | MINOR | garbled "title word named after the heroine's name" | This movie was given a title taken from the female lead's name.
+C23-0673 | GLOSS | 표준시 = standard time of a country/region, not GMT | standard time (of a country or region)
+C23-0691 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim took out a warm coat and put it on.
+C23-0726 | MINOR | 푹신푹신 말랑거렸다 = soft and squishy, not chewy | Freshly baked bread was soft and springy.
+C23-0730 | GLOSS | 푹하다 = (winter weather) rather warm, not "unreasonably" | mild; warm (of winter weather)
+C23-0750 | MAJOR | 김 대리 = Assistant Manager Kim; title dropped, "Mr." invented | Assistant Manager Kim put the documents in an envelope and glued it.
+C23-0756 | UNSURE | 품격 gloss "character" vs translation "dignity"
+C23-0695 | UNSURE | 푸닥거리 gloss is long definition; "shaman, a woman" fine?
+C23-0732 | UNSURE | 푼수 sense "means/station" vs gloss "situation"
+C23-0718 | UNSURE | gloss "swollen" vs 푸석푸석하다 dry/puffy; "cream was applied to them" passive
+C23-0785 | MINOR | 계곡 = mountain stream/valley creek; "into the valley" misleads | The children, excited, jumped into the mountain stream with a splash.
+C23-0792 | MINOR | "a full rain" unnatural; 풍만한 비 = plentiful rain | After a long time, a plentiful rain fell, and the farmers were delighted.
+C23-0800 | MINOR | 풍상 = wind and frost (weathering), not "hardship" | The letters on the stone monuments had been worn away by the elements, so they were hard to see.
+C23-0821 | MAJOR | 풍조 = winds and sea currents, not "trend" | They sailed using the winds and currents.
+C23-0855 | MINOR | 아저씨 = a man/mister, not kin "Uncle" | A man burst a boil and squeezed out the bloody pus.
+C23-0853 | UNSURE | "shot by a bomb fired" odd wording for 피격됐다
+C23-0814 | UNSURE | 풍운아 sense: lucky adventurer who rides the times; "spirited adventurer" loses it
+C23-0833 | UNSURE | gloss "aeration" not in 뜻
+C23-0777 | UNSURE | 풋사랑 gloss "puppy love" vs "first love" translation
+C23-0875 | UNSURE | 피력 gloss "frank speech" vs "displaying" self-confidence translation
+C23-0899 | MAJOR | 김 의원 = lawmaker, not Congressman | Lawmaker Kim was slightly injured in a sudden attack by an assailant during a campaign speech.
+C23-0905 | GLOSS | 피신처 = hiding place; "refugee" is a person | shelter; hiding place; refuge
+C23-0908 | GLOSS | 피어오르다 sense per 뜻 = bud about to open; gloss "rise; come out" off | be about to bloom (of a bud)
+C23-0912 | MINOR | 그녀는 = She; "A woman" replaces pronoun | She, who does not want to get pregnant, is taking contraceptive pills.
+C23-0927 | MINOR | 조회 = school assembly, not roll call | Jisu, who was physically weak, kept collapsing one after another at every morning assembly.
+C23-0947 | MAJOR | 필명 = literary reputation here; "under a pen name" is wrong sense | She is making her name known through a world-class scoop article.
+C23-0965 | MINOR | 김 화백 = the painter Kim; "Mr." invents sex | The painter Kim boldly depicted the reality of commoners' lives with thick brushwork.
+C23-0945 | UNSURE | 이 선생님 may be Teacher Lee, not "this teacher"; 필력 rendering
+C23-0910 | UNSURE | 피의자 (not yet indicted) but sentence says judge found guilty; faithful?
+C23-1000 | UNSURE | 하다못해 = even/if nothing else; "at least in a factory" nuance
+C23-0955 | UNSURE | 필연성 of murder case; odd sentence, check "proved the inevitability"
+C23-0992 | UNSURE | 주인 rendered "The master"; sex/role of 주인 for 하녀 context
+END C23 (checked 1000 rows)

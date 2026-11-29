@@ -1,0 +1,81 @@
+C22-0003 | MAJOR | 민준이 형 = Minjun, whom speaker calls older brother; he has no siblings | Minjun, who is like an older brother to me, perhaps because he had no siblings, treated me like a real younger brother and cherished me.
+C22-0006 | GLOSS | not a fund of "friendship"; a social mutual-aid club | social mutual-aid club (gye)
+C22-0017 | GLOSS | 뜻 is son's daughter; gloss too wide | granddaughter (son's daughter)
+C22-0018 | GLOSS | 뜻 is son's son; gloss too wide | grandson (son's son)
+C22-0019 | UNSURE | 몸을 맞대며 rendered "physically working together"; unsure of sense
+C22-0024 | UNSURE | "one's own children" awkward for teacher; unsure of fix
+C22-0026 | UNSURE | "her parents' home" - 친정집 of whom, "her" not in Korean
+C22-0038 | MINOR | "lustrous" added; 칠칠한 = thick and long | The girl braided her thick, long hair down to her waist.
+C22-0041 | GLOSS | 칡 is kudzu, not arrowroot | kudzu vines
+C22-0042 | GLOSS | 칡 is kudzu, not arrowroot | kudzu vines
+C22-0055 | MINOR | 침선 = needle and thread, not "sewing kit" | Mother took out a needle and thread and sewed up the torn sleeve.
+C22-0062 | UNSURE | 병원에 다녀왔다는 아내의 목소리: "after she went" may misattach the clause
+C22-0076 | GLOSS | "disseizin" is an obscure legal term; 뜻 is encroaching and seizing | encroachment and seizure; plunder
+C22-0087 | GLOSS | "compliment" too weak for 칭송 (lauding greatness) | praise; acclaim
+C22-0088 | GLOSS | "complimented" too weak for 칭송되다 | be praised; be acclaimed
+C22-0119 | GLOSS | 칼부림 is knife fighting/stabbing; "wielding a sword" too narrow | knife fight; stabbing spree
+C22-0121 | GLOSS | "shiv artist" odd; 뜻 is derogatory for skilled knife user | knife fighter; knifeman (derogatory)
+C22-0125 | UNSURE | 뜻 says thirsty but English says throat scratchy
+C22-0120 | UNSURE | 칼집에서 칼자루를 뽑아: "drew the hilt" odd; sword vs knife
+C22-0223 | MAJOR | 사장님 = company president, not CEO | The company president suddenly rapped on the desk, thump-thump.
+C22-0231 | MINOR | 쥐어박다 = rap with knuckles, not punch; "their" for 유민 (she) | Yumin got angry at her older brother, who kept knocking her on the head with his fist.
+C22-0272 | GLOSS | "heavy isotope of a word" is nonsense; 큰말 = augmentative word | augmentative word (larger, darker-sounding variant)
+C22-0273 | UNSURE | 큰맘 먹고 = steeled oneself/splurged; "be generous" may be off; gloss also off
+C22-0284 | GLOSS | gloss is only a romanisation | make a deep bow (kneeling bow)
+C22-0293 | GLOSS | "be closed up" is wrong; 뜻 is shown large on screen | be shown in close-up
+C22-0279 | UNSURE | 큰손 = honored guest; "VIP handling the wedding" - role unclear
+C22-0321 | MAJOR | 김 의원 = Lawmaker Kim, not Congressman | Lawmaker Kim agonized over how to break through the chaotic political situation.
+C22-0322 | MAJOR | 사장 = company president, not boss | The company president said he would work to overcome the poor working conditions.
+C22-0324 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim lost consciousness and collapsed from a blow to the back.
+C22-0334 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim's argument was very valid and reasonable.
+C22-0339 | MINOR | 김 씨 = Kim, "Mr." invents sex | After failing in business, Kim sank into alcohol and drugs and lived a degenerate life.
+C22-0340 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim, an electrician, always carries a coil of electrical wire.
+C22-0349 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim took a friend's failure from starting a business recklessly as a warning and prepared carefully for their own venture.
+C22-0352 | MINOR | 김 씨 = Kim, "Mr." invents sex | Kim was caught while trying to kill someone against whom they had long held a deep grudge.
+C22-0393 | UNSURE | 탁탁 per 뜻 = calmly/composedly; English says quickly and expertly
+C22-0398 | GLOSS | "tension" wrong for 탄력 | elasticity; springiness; resilience
+C22-0331 | UNSURE | "faraway place" for 타관 (just away from home); minor drift
+C22-0419 | UNSURE | 탄핵 "impeached" vs 뜻 (denounce citing crimes); historical sense unclear
+C22-0431 | MAJOR | 김 의원 = Lawmaker Kim, not Congressman | Lawmaker Kim left the party over differing positions on policy.
+C22-0437 | GLOSS | "omission; missing" wrong for 탈루 (leaking out, evading) | leakage; evasion (of tax or income)
+C22-0438 | GLOSS | "omit; miss" wrong for 탈루하다 (siphon out, conceal income) | siphon off; conceal (income)
+C22-0440 | GLOSS | "depilatory disease" wrong; means hair-loss condition | alopecia; hair loss
+C22-0440 | MINOR | passive drops subject; Yumin wore the hat | Yumin's hair loss had worsened, so she went around wearing a hat.
+C22-0461 | MINOR | 일병 = private first class | News broke that Private First Class Kim had deserted his unit.
+C22-0467 | GLOSS | "sanitary cotton" misleading for 탈지면 | absorbent cotton; cotton wool
+C22-0519 | GLOSS | headword is a verb; gloss is nouns | explore; go on an expedition
+C22-0523 | GLOSS | 탕감 = remission/cancellation of owed amounts; "cut; slashing" misleading | remission; write-off (of a debt or fee)
+C22-0525 | MINOR | 노인 is unsexed; "Old Man" invents sex | The farmland cooperative forgave half of the elderly Choi's debt.
+C22-0528 | MAJOR | 김 의원 = Lawmaker Kim, not Congressman | Lawmaker Kim was investigated by police on suspicion of squandering subsidies.
+C22-0552 | MINOR | 태업 = slacking off; "slowdown" suggests labor action | Senior Minjun was expelled from the club after slacking off in club activities.
+C22-0558 | MAJOR | 김 의원 = Lawmaker Kim, not Congressman | Lawmaker Kim remained perfectly composed despite people's insults.
+C22-0600 | GLOSS | "with a swagger" wrong; 뜻 is casual loose-dressed saunter | in a casual saunter; slouching along
+C22-0631 | MINOR | "someone was teased" - Korean implies speaker (I) was teased | After I went without shaving for a while, the neighborhood children teased me, calling me a shaggy-beard.
+C22-0678 | UNSURE | 아들 whose son: "their son" may be wrong (parents-in-law's grandson)
+C22-0692 | MINOR | 올리기만 하면 = all that is left is to put it on | Now all we have to do is put the topping on the cake and it will be finished.
+C22-0704 | MINOR | 형님 = older brother; "eldest" not in Korean | My older brother was sharpening a dull saw blade, saying the metal plate was not cutting well.
+C22-0713 | MAJOR | 사장님 = company president, not boss | The company president looked at this month's sales statistics table and encouraged the employees.
+C22-0722 | GLOSS | 통권 = total/consecutive number of volumes, not "volume number" | total number of volumes (or consecutive issue number)
+C22-0752 | UNSURE | 통속성 rendered "mass-appeal, popularity-driven"; sense may be vulgarity/commonness
+C22-0773 | MINOR | 박 씨 = Park, "Mr." invents sex | Park's song moves us with a heart-rending expression of emotion.
+C22-0775 | GLOSS | 통정 = exchanging hearts/confiding; "being intimate with" misleads | sharing one's heart; confiding in each other
+C22-0776 | GLOSS | 통정하다 = confide in each other; "be intimate with" misleads | share one's heart; confide in each other
+C22-0776 | MINOR | "intimate with each other" misleading, may suggest sexual relations | That friend and I had been close confidants since childhood.
+C22-0834 | UNSURE | 총장 as "Chancellor"; may be university president
+C22-0841 | GLOSS | "ebb tide; low water" wrong; 뜻 is decline of energy/power | decline; ebbing; waning
+C22-0845 | GLOSS | "decampment" wrong; 뜻 is head or whole group stepping down | stepping down; resignation (of a leader or whole group)
+C22-0846 | GLOSS | "decamp" wrong; means step down | step down; resign
+C22-0857 | MINOR | 노인 = elderly person; "Elder Kim" misleads | The elderly Kim wished to regress to their happy youth.
+C22-0874 | MINOR | 아저씨 = middle-aged man, not kin "uncle" | The man grumbled that life was hard and drank liquor.
+C22-0901 | GLOSS | "pharmacist office" wrong; place where medicine is handed out | medicine dispensing window
+C22-0908 | MINOR | 소 fighting each other = bulls/oxen; "cows" misleads | People are thrilled watching bullfights in which two bulls fight each other.
+C22-0921 | MINOR | 투척 = throw/hurl; "dropped" implies aerial | Our forces hurled a bomb into the enemy camp, destroying their base.
+C22-0942 | MINOR | "my older brother ... my younger sibling" invents speaker; 배를 퉁기다 = stubbornly refuse | The older brother stonewalled, silent, despite his younger sibling's earnest request.
+C22-0942 | UNSURE | 배를 퉁기다 idiom sense (play hard to get / refuse) not certain
+C22-0959 | GLOSS | "traps" is wrong; 트랩 = boarding stairs | boarding stairs; gangway
+C22-0960 | GLOSS | 트럼프 = playing cards, not trump | playing cards
+C22-0960 | MINOR | 트럼프 = playing cards; "trump cards" wrong | Seunggyu agonized over which card to play from among his several playing cards.
+C22-0961 | GLOSS | "trade-off" wrong; means player trade | trade (of players between teams)
+C22-0969 | GLOSS | "fault; hole" misleading; 트집 = nitpicking | nitpicking; faultfinding; pretext
+C22-0988 | GLOSS | gloss is only a romanisation | special city (highest-level administrative unit)
+END C22 (checked 1000 rows)
