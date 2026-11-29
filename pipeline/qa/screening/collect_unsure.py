@@ -1,13 +1,13 @@
-"""Gather the rows the in-house Sonnet screen marked UNSURE into one-paste batches of 1,000 for outside models.
+"""Gather the rows the in-house Sonnet screen marked UNSURE into one-paste batches of 500 for outside models.
 python3 -I pipeline/qa/screening/collect_unsure.py REPLIES_DIR OUT_DIR [--final]
 
 REPLIES_DIR holds the screen replies (Cxx_sonnet.txt, lines `id | UNSURE | reason`). Rows already sent out are
 listed in outside_queue.tsv (id, batch O01…, reason) next to this script, so a row is never sent twice. Full batches
-of 1,000 are written as OUT_DIR/Outside_Oxx.txt (prompt_c.txt on top, the same row format as the C batches);
+of 500 are written as OUT_DIR/Outside_Oxx.txt (prompt_c.txt on top, the same row format as the C batches);
 --final also writes the last, partial batch."""
 import sys, os, re
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(D, '..', '..', '..'))
-SIZE = 1000
+SIZE = 500
 
 
 def main(argv):
