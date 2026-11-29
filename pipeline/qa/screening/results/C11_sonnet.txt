@@ -106,3 +106,48 @@ C11-0758 | MINOR | 선도자 = leader, not 'pioneer' | When the leader began to 
 C11-0761 | MINOR | 그 사람 unsexed; 'man' invented | That person was accused of being an instigator of illegal demonstrations and was arrested by the police.
 C11-0764 | GLOSS | 'chillily' is not a word | with a chill; chillily cool
 C11-0767 | UNSURE | 선량 rendered 'legislator'; 뜻 says simply an excellent person chosen
+C11-0773 | MINOR | 아나운서는 generic profession; "The announcer" implies one person | Announcer is one of the professions that female college students envy most.
+C11-0774 | GLOSS | 선머슴 = restless, scatterbrained boy per 뜻, not mischievous rogue | restless, scatterbrained boy; tomboyish boy
+C11-0777 | UNSURE | 선민사상 gloss "elitism" versus chosen-people sense; 뜻 given is superiority feeling
+C11-0779 | UNSURE | 다섯 명의 선발대 rendered "team of five advance party members" awkward
+C11-0792 | UNSURE | 선봉장 gloss and "commander who led the army" sense and "their" added
+C11-0797 | GLOSS | 선서문 is the written text of an oath, not an affidavit | written oath; text of an oath
+C11-0799 | UNSURE | gloss "coolly" for 선선히 versus 뜻 mildly cool
+C11-0800 | GLOSS | 선수권 = title/right of championship; "title-holder" is a person | championship; title
+C11-0801 | UNSURE | 선수단 as plural "teams" versus one delegation
+C11-0814 | MINOR | 지선이 sex not given; "her" invented | Jiseon announced to the family that they would live single from now on.
+C11-0815 | MINOR | 짐작할 수 있다 = one can guess; English states scar "shows" | From the vivid scar left on his arm, one can guess how dangerous that accident was.
+C11-0828 | GLOSS | 선전문 = propaganda text, not advertisement | propaganda text; promotional writing
+C11-0834 | GLOSS | 선정성 = sensationalism/sexual provocativeness, not "sexuality" | sexual provocativeness; sensationalism
+C11-0838 | GLOSS | gloss is capitalized sentence; should be noun phrase | blood of a slaughtered animal; blood curd
+C11-0842 | MINOR | 묶어 내다 = compile and publish; "bound together" misleads | The disciples of the retired Professor Lee published a two-volume anthology of his novels.
+C11-0848 | GLOSS | 선처 = lenient handling, leniency; gloss lacks the key sense | leniency; favorable handling
+C11-0849 | GLOSS | 선처하다 = deal with leniently; gloss lacks the key sense | treat leniently; deal favorably
+C11-0861 | UNSURE | 선풍 "whirlwind of catchphrases" figurative sense versus gloss "sensation"
+C11-0868 | UNSURE | 선홍색 bright red vs gloss/translation "scarlet"
+C11-0869 | UNSURE | gloss "wheel; spin" versus 둘레를 빙빙 돌다 (circle)
+C11-0871 | GLOSS | 선후배 = seniors and juniors, not alumni | seniors and juniors
+C11-0875 | UNSURE | 설계사 gloss "planner" and 건축 설계사 rendered "architectural designer"
+C11-0885 | UNSURE | 법문을 풀어서 설법하셨다 rendered "preached the Dharma talk"
+C11-0895 | UNSURE | 혼수 rendered "wedding goods"; 설왕설래 as "arguments"
+C11-0898 | UNSURE | who took first place after the loss; 내주었던 subject reading
+C11-0904 | MINOR | 들릴 뿐이었다 is past; English present "sounds" | Even my wife's insistence that smoking is harmful to health sounded to me like mere nagging.
+C11-0906 | UNSURE | 설핏 gloss "dimly" versus sun slanting low
+C11-0908 | MINOR | 알 수도 없겠지만 = probably cannot know; English "Even if one cannot" wrong | One probably cannot know every disease that arises in one's body, and even if one did, treating each would be impossible.
+C11-0911 | GLOSS | 섬뜩 = with a sudden chill of fear, not astonishment | with a chill; with a shudder
+C11-0912 | GLOSS | 섬뜩하다 = chilling, eerie, not terrified | chilling; eerie
+C11-0920 | GLOSS | 섬유소 per 뜻 is plant fiber; fibrin is wrong sense | cellulose; dietary fiber
+C11-0922 | GLOSS | gloss is a sentence copied from definition | seomjigi (unit of area for paddy or field)
+C11-0923 | MINOR | 가슴이 섬찟하다 = chilled with shock; "heart sank" means disappointment | Seeing her so changed, his heart chilled with a shudder and he stepped back.
+C11-0925 | MINOR | 섭렵하다 = to read or study widely; "mastered" overstates | Seung-gyu had studied a wide range of foreign languages since he was young.
+C11-0927 | GLOSS | gloss garbled; 섭생하다 = look after health by diet and lifestyle | look after one's health through diet and lifestyle
+C11-0933 | UNSURE | 성당 is a Catholic church; "church" and 성가 gloss
+C11-0949 | UNSURE | 괴팍하다 rendered "eccentric" for temper; may be cranky
+C11-0952 | UNSURE | 길길이 성내다 rendered "shouting in a rage"; may be raging wildly
+C11-0956 | UNSURE | 성녀 per 뜻 is wise virtuous woman; "saint" may overstate
+C11-0957 | MINOR | tense: 접어들었지만 일삼았다 is past; English present | Although my older brother had entered adulthood, he still kept behaving childishly.
+C11-0984 | MAJOR | 김 부장 = Department Head Kim, not Manager | Department Head Kim concluded the contract with the client without any problems.
+C11-0989 | UNSURE | 성성하다 means patchy white; "turned gray" may be fully gray
+C11-0995 | MAJOR | 사장 = company president, not boss | The president was moved by the sincerity of the employees who did their best in their positions.
+C11-0999 | GLOSS | gloss is a copied definition, not an English gloss | seems; probably (auxiliary adjective)
+END C11 (checked rows 0768-1000)

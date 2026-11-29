@@ -24,9 +24,7 @@ lines MAJOR / MINOR / GLOSS / UNSURE; unlisted rows count as verified) → `judg
 `results/Cxx_Cyy_decided.json` → `apply_decided.py`. Judge "unsure" decisions become UNSURE lines in the reply file.
 UNSURE rows go to the owner in lists of 1,000 for outside models: `collect_unsure.py results/ OUT` (ledger
 `outside_queue.tsv`; `--final` writes the last partial list).
-State at the pause:
-- C04–C06 screened, judged and applied (193 translations, 98 glosses) — on branch save/screening, not released yet.
-- C07–C10 screened (replies in results/); judge stopped at 100 of 333 rows (results/partial/C07_C10_decided.partial.json,
-  last C07-0987): re-run the judge for the rows after that, or the whole input, then apply.
-- C11 screened to C11-0767, C12 to C12-0866 (results/partial/): resume each from the next row.
-- C13–C42 not started. About 250 UNSURE rows collected so far (first outside list at 1,000).
+Progress: C04–C10 judged and applied (C04–C06: 193 + 98 glosses; C07–C10: 226 + 138 glosses); C11–C14 screened.
+Data problems found by the judge, not yet fixed: C10-0004 (부자유스럽다: the example uses 부자연스러운, a different word);
+glosses 비합리성 ("illogcality"), 백지화되다 and 밥상보 (garbled definitions). Name spellings vary across example_en.tsv
+(Seung-gyu / Seunggyu / Seungkyu, Minjun / Min-jun …): a possible clean-up.

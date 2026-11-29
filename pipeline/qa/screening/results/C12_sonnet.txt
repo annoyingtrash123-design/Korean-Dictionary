@@ -119,3 +119,40 @@ C12-0847 | MINOR | past event rendered as general present conditional | The mail
 C12-0838 | UNSURE | sentence structure: "early stroke symptoms" rendering of 혈액이 굳고 혈관 수축이 일어나는
 C12-0775 | UNSURE | gloss "consumer" for 수요자 versus sentence about borrowers
 C12-0866 | UNSURE | 수하 gloss "being younger" and sentence rendering
+C12-0871 | GLOSS | 수행자 = one who practices/trains (martial arts, discipline), not trainee/student | practitioner; one in training
+C12-0881 | UNSURE | "while she was washing dishes" ambiguous: 설거지 중인 어머니 modifies mother
+C12-0888 | GLOSS | 수회 = several times, not "some occasions" | several times
+C12-0888 | MINOR | 피해자 sex not given; "him" invented | The victim claimed that the man had hit them on the head several times.
+C12-0891 | MINOR | 민희 sex not given; "herself" invented | Minhui found it hard to pursue self-development and master the job at the same time.
+C12-0892 | UNSURE | "proficient driving skill that he had mastered" duplicates; 숙달된 meaning
+C12-0897 | MINOR | 종업원 sex not given; "waiter" invented | The townspeople whispered that the restaurant's female owner was having an affair with an employee.
+C12-0906 | UNSURE | 숙맥 rendered "fool"; more naive person unversed in the world
+C12-0912 | GLOSS | "maturement" is not a word | maturing; ripening
+C12-0926 | MINOR | 도둑이 들었다 = a thief broke in; "was robbed" misassigns who | A thief broke in while the employee on night duty at the company was dozing for a moment.
+C12-0928 | UNSURE | 숙청되다 gloss/sense for a workplace ouster
+C12-0933 | MINOR | 천주교 탄압 = persecution of Catholicism, not "Catholic persecution" | The number of believers martyred in the persecution of Catholicism reached about one hundred.
+C12-0934 | MINOR | sentence is "those who died for the country are admirable"; English garbled | I admire those who gave their lives for their country.
+C12-0942 | UNSURE | 순리 gloss "reason" versus natural order/proper course
+C12-0944 | GLOSS | 순발력 = explosive power, quick reflexes, not muscle power | explosive power; quick reflexes
+C12-0944 | MINOR | "good muscle power" mistranslates 순발력 | Min-jun, who has good explosive power, is very good at sprinting.
+C12-0951 | MINOR | "company's head" and "regular" added; 종종 = often, by 순시 of work site | At our workplace we often check through patrols of the work area that the work is being done properly.
+C12-0953 | UNSURE | 이틀씩 순연되다 "postponed by two days" versus successive delay
+C12-0956 | MINOR | "a pair of" candlesticks added | I gave my older sister a candlestick made of pure silver as a housewarming gift.
+C12-0957 | MINOR | "submitting to adjustment" garbled; 순응 = comply | The union members did not give in to the company's threats and continued their strike.
+C12-0962 | GLOSS | 순조로이 = smoothly, not favorably | smoothly; without a hitch
+C12-0965 | MINOR | 김 씨 sex not given; "Mr." invented | Kim, a firefighter, died in the line of duty while rescuing people from a fire.
+C12-0970 | GLOSS | 뜻 is not fussy/easygoing; "fair" does not fit | easygoing; not fussy
+C12-0971 | GLOSS | gloss is a copied sentence, not an English gloss | easygoing; smoothly
+C12-0972 | UNSURE | 순풍 rendered "fair breeze"; 순하게 부는 = gentle breeze
+C12-0975 | UNSURE | 순행을 하기로 했다 "proceed in order of their names" versus gloss
+C12-0977 | GLOSS | 순환되다 = circulate, not "be rotated" | be circulated; circulate
+C12-0978 | GLOSS | 순환하다 = circulate, not "rotate" | circulate; cycle
+C12-0979 | MINOR | 해외 순회공연 = overseas tour; "world tour" overstates | The singer left yesterday for an overseas tour.
+C12-0982 | MINOR | 아저씨 is a man (mister), kinship not given; "Uncle" invented | The man still had the effects of last night's drinking, so his eyes were slightly bloodshot.
+C12-0987 | GLOSS | gloss contains copied explanatory sentence | tag; hide-and-seek
+C12-0987 | UNSURE | 뜻 says catching others (tag) but English says hide-and-seek
+C12-0988 | GLOSS | gloss contains copied explanatory sentence | play tag; play hide-and-seek
+C12-0991 | GLOSS | 술렁술렁 = in a stir/commotion, not "flutteringly" | in a stir; noisily and restlessly
+C12-0993 | UNSURE | 술렁이다 rendered "stir" for a port at night turning lively
+C12-0999 | MINOR | 아저씨 is a man (mister), kinship not given; "Uncle" invented | The man drank every day, and his drunken behavior grew worse and worse.
+END C12 (checked rows 0867-1000)

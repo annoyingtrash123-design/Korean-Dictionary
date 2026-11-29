@@ -1,0 +1,116 @@
+C13-0001 | MINOR | 아주머니 rendered "aunt"; not kin | The woman strained the lees out with a cloth when making makgeolli.
+C13-0004 | GLOSS | "give me just a drink" is wrong | drink only; do nothing but drink
+C13-0010 | MINOR | 숨어들다 = hide/sneak into, not "crawled" | Min-jun hid in a cave and did not come out.
+C13-0014 | UNSURE | 숨통이 터지다 nuance: suffocating vs bursting; "could not breathe" fidelity
+C13-0022 | GLOSS | 숭배 = worship/reverence, not mere admiration | worship; reverence
+C13-0023 | GLOSS | 숭배되다 = be worshipped/revered | be worshipped; be revered
+C13-0024 | GLOSS | 숭배자 = worshipper | worshipper; devotee
+C13-0025 | GLOSS | 숭배하다 = worship/revere, not admire | worship; revere
+C13-0028 | GLOSS | 숭숭 = cutting thick and fast, not "small pieces" | in rough, thick cuts
+C13-0028 | UNSURE | English drops the rough/quick thick-cut sense of 숭숭
+C13-0029 | GLOSS | 숭숭하다 = full of holes, not pock-marked | full of holes; riddled with holes
+C13-0035 | UNSURE | 쉬엄쉬엄 = running with rests; English drops the resting
+C13-0045 | GLOSS | 스르르 = limply loosening, "of itself" wrong | limply; loosening gently
+C13-0058 | MAJOR | 과장 = section chief, not manager | Section Chief Kim, who had many sales results, was scouted by a competing company.
+C13-0070 | GLOSS | 스포이트 = dropper, not syringe | dropper
+C13-0087 | MINOR | 눈금 = scale marks/reading; "needle" added | The hygrometer reading approached ninety when I hung out the laundry during the rainy season.
+C13-0091 | MAJOR | 김 사장 title dropped (company president) | Making a regular life of early to bed and early to rise a habit is the secret of President Kim's success.
+C13-0095 | MINOR | 습작시 = practice poem, not "rough draft" | Anyone can write a practice poem, but it is hard to become a poet.
+C13-0095 | GLOSS | 습작 = practice piece, not rough draft | practice writing/drawing; practice piece; study
+C13-0096 | GLOSS | 습작하다 = write/draw as practice | write or draw as practice
+C13-0102 | UNSURE | 승격 of coach to manager role; "successor" sense unclear
+C13-0113 | UNSURE | 승무 경력 rendered "flight experience"; crew experience vs flight attendants
+C13-0117 | MINOR | 승부처 = decisive moment, not "battlefield" | Min-jun thought this exam was the decisive turning point of his life and studied hard.
+C13-0117 | GLOSS | 승부처 = decisive place/moment, not battlefield | decisive moment; crunch point
+C13-0125 | MINOR | 승압기 = step-up transformer, "booster" misleading | A 110-volt appliance can be used at 220 volts only if a step-up transformer is attached.
+C13-0125 | GLOSS | 승압기 = voltage step-up device | step-up transformer; voltage booster
+C13-0133 | MAJOR | 조 일 위 = first in its group, not "second group"; points | In the World Cup qualifiers, Korea leads its group in first place with three points.
+C13-0181 | GLOSS | 시답다 = be satisfactory/worthy; "be sufficed" wrong | be satisfactory; be worthy
+C13-0200 | MINOR | 사장 = company president, not CEO | The president warned new employees that they would be fired if they submitted a written apology three or more times.
+C13-0222 | UNSURE | "sulked" may be added; 시샘을 부리다 = acted jealous
+C13-0225 | MAJOR | 김 사장 title dropped | President Kim blamed the difficult times and pleaded with the employees to accept a salary cut.
+C13-0232 | UNSURE | 녀석들 rendered "boys"; sex may be invented
+C13-0245 | UNSURE | 시어른 singular elder of husband's family vs "parents-in-law" plural
+C13-0247 | UNSURE | 시연하다 = show as a trial run; "demonstrated" may be off
+C13-0252 | MAJOR | 사장님 = company president, not "boss" | The president came to work wearing a short-sleeved summer suit, looking cool.
+C13-0252 | GLOSS | gloss is a definition sentence, not a gloss | pleasantly cool; moderately cool
+C13-0257 | UNSURE | 시위하다 sense (show off/pressure) and odd 밥도 없지 않고 clause
+C13-0271 | UNSURE | 유모 = wet nurse vs "nanny"
+C13-0298 | MINOR | 시행 romanised "siheng"; should be sihaeng | ...each line of a poem is called a 'sihaeng.'
+C13-0318 | MINOR | 낙엽이 졌다 = leaves fell; "covered the street trees" garbled | When autumn came, the street trees along the planting strip also shed their leaves.
+C13-0329 | MINOR | 식자 and 교수 unsexed; "man" invented | Professor Lee is a learned person who has walked the path of a scholar for decades.
+C13-0329 | GLOSS | 식자 unsexed | learned person; educated person
+C13-0332 | MINOR | 김 작가 sex not given; "Mr." invented | Critics praised Writer Kim's new book and did not hold back their compliments.
+C13-0370 | GLOSS | gloss is a sentence, not a gloss | Sinmungo; petition drum
+C13-0387 | GLOSS | passive 신비화되다 glossed "be mysterious" | be mystified; be made mysterious
+C13-0392 | GLOSS | 신생 = newly formed (organization), not newborn | newly formed; newly founded
+C13-0420 | GLOSS | 신인왕 = Rookie of the Year | Rookie of the Year; top rookie
+C13-0420 | MINOR | "his" invented for pitcher | ...went to the pitcher who won ten games in their first season.
+C13-0422 | MINOR | 신장개업 = grand opening of new shop, not "reopened" | At a newly opened shop, I received a gift commemorating its grand opening.
+C13-0443 | MINOR | "man" invented; 앉은뱅이 person unsexed | I heard a miraculous story about a person who had been unable to walk suddenly being able to walk.
+C13-0447 | GLOSS | "liege" means the lord, wrong direction | subject; retainer; official serving the king
+C13-0469 | MINOR | boss's harassment turned into mutual "bickering" | The subordinate wanted to quit the company because of the boss's constant nagging.
+C13-0431 | UNSURE | "received from their parents" not in Korean; set phrase implies it
+C13-0487 | GLOSS | 실밥 = stray threads from ripped stitching, not seam | stray threads; loose bits of thread
+C13-0488 | MINOR | 동생 sex not given; "brother" invented | My younger sibling was bitten by a slender, thread-like snake in the forest and went to the hospital.
+C13-0498 | MINOR | 김 씨 rendered "Mr. Kim"; sex not given | Looking closely at Kim's writing, it was flashy on the surface but had no substance.
+C13-0509 | GLOSS | 실연하다 = fail in love, be jilted | be disappointed in love; be jilted
+C13-0527 | MINOR | 김 씨 rendered "Mr. Kim"; sex not given | Kim, who slipped off a cliff, was found dead.
+C13-0539 | MINOR | 실쭉 = mouth twisted to one side; "sullenly" clashes with teasing | Jisu smiled with a slight twist of her mouth, as if teasing me.
+C13-0550 | UNSURE | 실팍하다 = plump/solid; "sturdier" may misrepresent fish
+C13-0558 | MINOR | "his" invented for the driver | That driver drove drunk during the suspension period, was sentenced to prison, and is now serving the term.
+C13-0579 | MINOR | 아저씨 rendered "Uncle" (not kin); 심부전/심장 마비 blurred | A man who usually had heart failure lost consciousness from a sudden cardiac arrest.
+C13-0584 | MINOR | 심술꾸러기 = spiteful/mean person, "mischievous" too mild | When we were young, my older sister was a spiteful child who liked teasing me.
+C13-0590 | GLOSS | "feeble-minded" is offensive/wrong for 심약하다 | timid; fragile-hearted; delicate
+C13-0590 | MINOR | 동생 sex not given; "brother" invented | My younger sibling had a fragile personality and was easily hurt even by small remarks.
+C13-0595 | MINOR | 김 감독 name dropped | After review, Director Kim's new film was judged to require revising its violent scenes.
+C13-0620 | GLOSS | "no two men" invents gender | everyone is different; to each their own
+C13-0637 | GLOSS | 싸고돌다 = go around/encircle, not cluster or crowd | go around; encircle
+C13-0642 | MINOR | 싸락눈 = snow pellets/graupel, not sleet | Snow pellets melt as soon as they fall, so they do not pile up white.
+C13-0646 | GLOSS | "cover up" is wrong; 싸잡다 = lump together | lump together; include all at once
+C13-0647 | GLOSS | "cover up" is wrong; 싸잡히다 = be lumped together | be lumped together
+C13-0647 | MINOR | 동생 sex not given; "brother" invented | The mistake was made by my younger sibling, but we were always lumped together, so I got scolded too.
+C13-0652 | GLOSS | 싹수 = sign of promise, not "chance" | promise; sign of future success
+C13-0662 | MINOR | 아저씨 rendered "Uncle" (not kin) | The man took one cigarette out of his pouch and smoked it.
+C13-0679 | GLOSS | 쌕쌕 = even breathing of a sleeper, not "zzz" | soft even breathing in sleep
+C13-0704 | MINOR | 김 씨 rendered "Mr. Kim"; sex not given | The townspeople gathered every night and whispered about Kim.
+C13-0707 | UNSURE | 묵 rendered "acorn jelly"; muk is generic starch jelly
+C13-0743 | MINOR | 아저씨 rendered "uncle" (not kin) | The drunken man babbled on about anything at all.
+C13-0746 | GLOSS | 씨암탉 = hen kept for breeding, not brood hen | breeding hen
+C13-0748 | MAJOR | 부장님 scolded; 과장님 came back; roles swapped | Perhaps because the department head had said something harsh to him, the section chief came back to his seat puffing and panting.
+C13-0765 | MINOR | 김 씨 rendered "Mr. Kim"; sex not given | Foolish Kim was cheated three times by the same person using the same trick.
+C13-0769 | MINOR | 아이 sex not given; "his" invented | The child struggled hard, trying to beat their dad at arm wrestling.
+C13-0774 | MINOR | 유민 is she; English says "his" | Yumin was so scared that her lower body trembled all over.
+C13-0805 | GLOSS | 아서라 = "don't do that", not calm down/please | don't!; stop that
+C13-0811 | UNSURE | gloss "be petrified" vs 뜻 (face changes from shock); not certain
+C13-0891 | GLOSS | 안도하다 here = live in peace; "rest" misleading | live in peace; settle comfortably
+C13-0896 | GLOSS | 안료 = pigment, not paints | pigment
+C13-0898 | GLOSS | 안마사 = masseur/masseuse, "massager" is a device | masseur; massage therapist
+C13-0933 | MINOR | 김 씨 rendered "Mr. Kim"; sex not given | Kim settled in a village in the countryside and lived farming.
+C13-0934 | MINOR | 안짱다리 = pigeon-toed (toes in), not bowed legs | Kim's back was bent, and their legs turned inward like pigeon-toed legs.
+C13-0934 | GLOSS | 안짱다리 = toes turned inward, not bow legs | pigeon-toed legs
+C13-0945 | GLOSS | "legless" wrong; 뜻 = can sit but not stand or walk, derogatory | person unable to stand or walk (derogatory)
+C13-0954 | MINOR | 유민 is she; English says "his parents" | Yumin, who needed some pocket money, fawned over her parents.
+C13-0957 | MINOR | 동생 sex not given; "brother" invented | My younger sibling has allergic rhinitis and is always sniffling.
+C13-0966 | MINOR | 알쏭달쏭 = multicolored pattern; "faint" wrong | After the rain stopped, a beautiful multicolored rainbow appeared between the clouds.
+C13-0967 | MINOR | 알쏭달쏭한 = multicolored; "faint" wrong | The children looked at the multicolored rainbow that had appeared in the sky.
+C13-0183 | UNSURE | 시대상 rendered "dark reality of the medieval era"; aspect-of-times sense
+C13-0203 | UNSURE | 장원 급제 rendered "top of his class"; first place in exam
+C13-0033 | UNSURE | 숲길이 끊겨 "path was cut off" nuance
+C13-0278 | UNSURE | gloss "buzzword" for 시쳇말 (current slang); sentence 'as they say'
+C13-0396 | UNSURE | 신선놀음 gloss "relaxing" vs idle carefree life
+C13-0410 | UNSURE | 신수 번듯하다 rendered "distinguished look"; sense uncertain
+C13-0688 | UNSURE | 썩히다 causative; "fish is rotting" drops the agent
+C13-0716 | UNSURE | 쑥밭 = mugwort-overgrown land; "wasteland" loses mugwort
+C13-0739 | UNSURE | 천하장사 rendered "champion strongman"; ssireum title nuance
+C13-0757 | UNSURE | 아귀다툼 gloss "argument; quarrel" too weak for greedy infighting
+C13-0808 | UNSURE | 아슬아슬 gloss "with a chill"; dictionary sense unusual
+C13-0940 | UNSURE | gloss "place of enshrinement" vs morgue in sentence
+C13-0229 | UNSURE | 시시각각 gloss vs 뜻 mismatch; "by the minute"
+C13-0431 | UNSURE | repeat check: 신체발부 'from their parents' addition
+C13-0211 | UNSURE | 시부렁시부렁하다 rendered "grumbling"; complaining vs jabbering
+C13-0518 | UNSURE | 실용화되다 rendered "being put to practical use"; fine but commercialization sense
+C13-0584 | UNSURE | 심술꾸러기 already flagged; "mischievous" strength
+C13-0661 | UNSURE | 쌈박하다 "clean and neat, with no burden" garbled for food taste
+C13-0856 | UNSURE | 악사 sex not given; "old musician" fine, "them" used
+END C13 (checked 1000 rows)

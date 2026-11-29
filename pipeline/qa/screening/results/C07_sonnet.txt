@@ -130,3 +130,4 @@ C07-1000 | MINOR | 미개척지 = land not yet opened up/developed, not "unexplo
 C07-0965 | UNSURE | sentence structure: letters blurred like thin paint on 화선지; English clause order
 C07-0897 | UNSURE | "sitting behind him" may be added; 뒤로 물러앉다 only moved back
 END C07 (checked 1000 rows)
+C07-0377 | UNSURE | judge left it open

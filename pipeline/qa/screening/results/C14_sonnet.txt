@@ -1,0 +1,95 @@
+C14-0004 | UNSURE | "omen" vs 암시 = hint/suggestion; strength of sense
+C14-0021 | GLOSS | 압권 = best part of many, not "overwhelming" | highlight; best part; masterpiece
+C14-0038 | MINOR | 아저씨 rendered "my uncle"; kinship invented | A man worked at compressing and processing timber to make desks.
+C14-0044 | MINOR | 앙상한 돌담 per 뜻 = loosely built wall; "bare" wrong sense | A loosely stacked stone wall surrounds the house.
+C14-0049 | GLOSS | 뜻 = fiercely attacking; "unyielding" misleading | somewhat fierce; feisty
+C14-0050 | GLOSS | "unyielding; unbending" does not fit fierce, sharp attitude | fierce; sharp-tongued
+C14-0052 | UNSURE | gloss "overambitious" vs sentence sense sly; check gloss
+C14-0060 | MINOR | 질문을 하기도 전에 = before I even asked; "finish" added | He answered before I even asked the question.
+C14-0067 | MINOR | 애교를 떨다 = act charming/cute; "coyness" suggests shyness | wriggled her body and acted cute to charm me.
+C14-0075 | MINOR | "little old man" invents male sex for the speaker | I am often treated like an old soul, since I do not act like a child but like an adult.
+C14-0077 | MAJOR | 생을 마감한 = died; "ended his life" implies suicide | People mourned his death; he had died at a young age.
+C14-0086 | MINOR | "by hand" is not in the Korean | Heavily soiled laundry should be given a rough first wash before it goes into the washing machine.
+C14-0089 | GLOSS | "premature child" wrong; means child who acts like an adult | precocious child; child who acts like an adult
+C14-0097 | MAJOR | 누나 is the speaker's sister (Mother's daughter), not "her older sister" | Mother always thinks of my older sister, who lives alone abroad, with pity.
+C14-0101 | MAJOR | 이 사장 = President Lee, not "Mr. Lee" | President Lee is a well-known drinker who especially enjoys expensive whisky.
+C14-0102 | GLOSS | 애지중지 = cherishing dearly; "blindly" wrong | dearly; with great care and affection
+C14-0110 | GLOSS | "pathetic" is contemptuous; 불쌍하여 = pitiful | pitiful; pitiable
+C14-0114 | GLOSS | "anxious; regrettable" misses tender affection sense used | tender; poignantly affectionate
+C14-0120 | MINOR | 크게 dropped: counts it as having paid a big bad-luck toll | ...I decided to count it as having paid a big toll of bad luck up front.
+C14-0131 | GLOSS | "be punished" not in 뜻 (꾸지람을 듣다) | be scolded
+C14-0135 | GLOSS | "punish" not in 뜻 (scold loudly and harshly) | scold; rebuke
+C14-0135 | MINOR | "My husband" invents speaker; Korean only says the husband | The husband severely scolded his son for the wrong he had committed.
+C14-0142 | UNSURE | gloss "shrewd" vs 뜻 firm/no gaps; "firm, shrewd" speech
+C14-0159 | MAJOR | 야합 = illicit sexual liaison; "colluded" is wrong sense | He was driven out under the false charge of having had an illicit affair with a prostitute.
+C14-0167 | UNSURE | 약삭빠르게 = slyly/self-servingly vs "cleverly"
+C14-0175 | GLOSS | 약아빠지다 = overly crafty and calculating; "smart" is positive | crafty; overly cunning
+C14-0195 | GLOSS | 얄밉다 = annoying/irritating; "hateful; spiteful" too strong | irritating; provoking
+C14-0201 | GLOSS | "corn" misleading for 양곡 (food grains) | grain; food grains
+C14-0216 | MINOR | 아저씨 rendered "Uncle"; kinship invented | A man reported the transfer tax on the capital gains from selling a house.
+C14-0218 | MINOR | 동생의 딸: sex of younger sibling invented, "my" dropped | My older brother and his wife, who had no children, took in a younger sibling's daughter as an adopted daughter.
+C14-0224 | MAJOR | 김 부장 = Department Head Kim, not "Director" | Department Head Kim flipped back and forth through the proposal copied on both sides.
+C14-0240 | MAJOR | 조선 = shipbuilding here, not Joseon | Through the shipbuilding workforce training center, many shipbuilding industry experts were produced.
+C14-0244 | MINOR | 아저씨 rendered "Uncle"; kinship invented | When the man turned the water pump with all his might, water gushed up.
+C14-0253 | MINOR | "his" invents sex of 아이 | The adopted child felt a mother's love through their adoptive mother.
+C14-0274 | UNSURE | 한강 대교 양편의 도로: roads vs "sides of bridge"
+C14-0277 | GLOSS | "devalue; disesteem" unnatural for 얕보다 = look down on | look down on; underestimate
+C14-0293 | MINOR | 동생 sex not given; "his leg"/"his younger sibling" invented | The older brother supported his younger sibling, who had hurt a leg, with an arm around the sibling's shoulders.
+C14-0303 | UNSURE | 어련하시겠습니까 likely sarcastic (잘나신 분); English reads sincere
+C14-0309 | GLOSS | 어르다 = soothe a child by gentle rocking, not "appease" | soothe; coax (a child)
+C14-0320 | MINOR | 우리 부부 = my spouse and I, not "my husband and I" | Since my spouse and I both work, we send our child to a daycare center.
+C14-0330 | MINOR | 어물어물하며 = moving sluggishly; "hesitating" wrong sense | A tiny snail crawled sluggishly all day and moved only about a hand's width.
+C14-0340 | GLOSS | "idiotic" too strong; 뜻 = a bit dull | dull; somewhat foolish
+C14-0342 | GLOSS | 어부지리 = third party profits while two quarrel; gloss wrong | windfall gained by a third party while two others fight
+C14-0346 | MINOR | 어설프게 완성한 = clumsily completed, not "half-finished"; 부끄럽게 = sheepishly | The new employee sheepishly handed in a plan that they had clumsily completed.
+C14-0361 | GLOSS | 어안 (이 막히다) = speechlessness; "loss" wrong | speechlessness; dumbfounded state
+C14-0392 | MAJOR | 김 부장 = Department Head Kim, not "Manager" | When Department Head Kim left the conference room, the employees grumbled, going on and on.
+C14-0400 | GLOSS | 어폐 = flaw in wording; gloss "misunderstanding" off | flaw or fault in wording; inaccurate expression
+C14-0403 | UNSURE | 어학 = language study; "linguistics" vs 언어학 in gloss and English
+C14-0414 | MINOR | 김 씨 = Kim, not "Mr. Kim"; sex not given | Kim was released after ten years of detention.
+C14-0425 | MINOR | 피해 가족 = victim's family; "bereaved" assumes death | The victim's family spoke calmly, in a restrained tone.
+C14-0428 | GLOSS | 억지스럽다 = forced; unreasonable, not "stubborn; obstinate" | forced; unreasonable
+C14-0428 | MINOR | 지어낸 듯 = as if fabricated; garbled "from somewhere"; sex of 재희 invented | Jaehee put on a forced smile that seemed somehow made up.
+C14-0429 | MAJOR | 사장님 = company president, not "the boss" | I have been putting on forced smiles all day to make a good impression on the president, and I am exhausted.
+C14-0435 | MINOR | "steep uphill road" while running down; contradictory | Yumin ran down the steep sloping road.
+C14-0444 | GLOSS | 언문 here = Hangul (old term), not "speech and writing" | Hangul (old term); vernacular Korean script
+C14-0446 | MAJOR | 김 사장 = President Kim, not "Mr. Kim" | President Kim was known for habitually using coercive language.
+C14-0455 | MAJOR | 김 과장 = Section Chief Kim, not "Manager" | Section Chief Kim gave the employees a hint about the company's future plans.
+C14-0459 | MINOR | 김 선생님 = Teacher Kim; "The Mr. Kim" invents sex | Teacher Kim, whom I remember, lived a pure, honest life where words matched deeds.
+C14-0466 | MAJOR | 얼갈이 = rough plowing in winter; English says "grown winter greens" | I planted vegetables in the field I had roughly plowed over in winter.
+C14-0479 | MINOR | "he" invents sex of 동생 | Jisu pressed her younger sibling, who kept being evasive, asking whether they were hiding something.
+C14-0489 | UNSURE | 얼쩡대다 per gloss/뜻 = fawn; English "hanging around" differs
+C14-0491 | MINOR | "him" invents sex of 교수님 | Jisu hung around the professor, chasing after them to get a good grade.
+C14-0495 | UNSURE | 얼핏 들리지 않아? present perception vs "Didn't you just hear"
+C14-0497 | MINOR | 우리는 = we; English says "My whole body" | Our whole bodies were bound with ropes, and we could not move at all.
+C14-0530 | MINOR | 업자 = business operator/contractor, not "trader" | The operator who secretly dumped wastewater into the river was arrested.
+C14-0530 | GLOSS | "trader; dealer" too narrow for 업자 | business operator; contractor
+C14-0546 | MINOR | "his" invents sex of 아이 | A child who had lost their mother was crying loudly on the street.
+C14-0550 | GLOSS | 엉큼하다 = sly, hiding designs; "overambitious" off | sly; underhanded
+C14-0552 | MINOR | 엊그저께 = a few days ago; "day before yesterday" too narrow | I already missed my hometown, which I had left only a few days earlier.
+C14-0552 | GLOSS | "some time ago" too vague; 뜻 = a few days ago | the other day; a few days ago
+C14-0560 | GLOSS | gloss is a truncated Korean-definition paraphrase, not a word | enamel
+C14-0580 | MINOR | 결항 = flights cancelled, not "airliners canceled" | Today all flights have been canceled because the weather has worsened.
+C14-0638 | MAJOR | 김 대리 = Assistant Manager Kim, not "Manager" | The handsome Assistant Manager Kim was a philanderer with complicated relationships with women.
+C14-0641 | MINOR | "he" invents sex of 범인 | The judge sentenced the criminal, also acknowledging the other crimes committed ten years earlier.
+C14-0646 | MAJOR | 여파 = small waves after a big wave; English says "aftereffects" | Jisu dipped her feet into the small waves that rolled in after a big wave had crashed.
+C14-0655 | MAJOR | 사장 = company president, not "CEO" | The president paid bonuses to employees with outstanding work competence.
+C14-0678 | MAJOR | 박 사장 = President Park, not "Mr. Park" | I tried to lure President Park, but instead I fell for his words and was used in turn.
+C14-0771 | MAJOR | 연상되다 here: Jisu evokes a skeleton; English says Jisu was reminded | Jisu was so thin and pale that she looked like a skeleton.
+C14-0754 | UNSURE | 그녀 rendered "the girl"; age implied?
+C14-0795 | MINOR | 김 씨 = Kim, not "Mr. Kim" | Kim borrowed one hundred million won at an annual interest rate of 3 percent.
+C14-0824 | MINOR | 최대 (at most) dropped | The average annual precipitation in this region is at most around one thousand millimeters.
+C14-0828 | MINOR | 연해 = sea near the coast; "shore" is land edge | The coastal waters of the island, famous as a resort, were a very beautiful color.
+C14-0853 | GLOSS | 열람권 = right to inspect/read records; "library card" off | right of access; right to inspect
+C14-0855 | MAJOR | 김 부장 = Department Head Kim, not "Director" | Department Head Kim read the minutes of the meeting to check the progress of the work.
+C14-0862 | MINOR | 헛소리 = delirious ravings, not "talking in his sleep" | My older brother, who had a fever, sweated cold all over and kept raving deliriously.
+C14-0884 | GLOSS | 염려증 = chronic anxiety/worrying, not "neurosis" | worry disorder; chronic anxiety
+C14-0904 | GLOSS | gloss is a full English sentence, not a verb gloss | prepare a corpse for burial (wash, dress in shroud, wrap)
+C14-0910 | GLOSS | gloss contains explanatory sentence instead of a word | candy seller; yeot peddler
+C14-0921 | MINOR | 영락 = leaves withering and falling; "decline" loses sense | It was very sad to watch the leaves wither and fall just when body and mind had grown weak and sickly.
+C14-0923 | MINOR | "his father" invents baby's sex | The baby's sleeping figure is exactly like that of the baby's father.
+C14-0925 | GLOSS | typo "grammer" | English grammar
+C14-0928 | GLOSS | 영부인 = First Lady / honorific for someone's wife; "Mrs." wrong | First Lady; (honorific) someone else's wife
+C14-0960 | GLOSS | 영유아 = infants and toddlers, not only "infant" | infants and toddlers; young children
+C14-0967 | MAJOR | 사 일 = four days, not three | Private Kim, who disobeyed the platoon leader's order for no reason, spent four days in the military prison.
+END C14 (checked 1000 rows)
