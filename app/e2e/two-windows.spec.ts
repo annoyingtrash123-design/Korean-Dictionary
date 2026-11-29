@@ -19,7 +19,7 @@ test('two windows of the app hand the engine over', async ({ context }) => {
   await expect.poll(() => a.evaluate(() => localStorage.getItem('kd.packs') ?? ''), { timeout: 240_000 }).toContain('stdict');
 
   const b = await context.newPage();
-  await b.goto('/');
+  await b.goto('/#/search');   // the app opens on Home; the search box is on the Search tab
   await b.bringToFront();
   await search(b, '천지');
   await expect(b.locator('.row .hw').first()).toHaveText('천지');
