@@ -1,6 +1,7 @@
 # Korean Dictionary — working agreement
 
-Offline Pleco-style Korean dictionary, an Android app only (Capacitor WebView; no website, no PWA).
+Offline Pleco-style Korean dictionary: an Android app (Capacitor WebView) and the same app as an installable website
+(PWA on GitHub Pages, for the owner's iPad).
 Rust pipeline (`pipeline/`) builds SQLite packs in CI, Rust→WASM engine (`core/`) searches them in
 the app's WebView, Preact UI (`app/`). Specs:
 `docs/SCOPE.md` (architecture + DB contract), `docs/READER.md` (Reader add-on).
@@ -36,10 +37,17 @@ the app's WebView, Preact UI (`app/`). Specs:
 - Public domain in Korea: authors who died before 1963. Laws/court rulings are unprotected.
 - wasm-opt: `export PATH=/tmp/claude-0/binaryen/bin:$PATH` in this sandbox before `npm run build:core`.
 - Local data for e2e: `cp -r pipeline/out/site-data app/public/data` after a pipeline build.
-- **App only (owner's decision, 2026-11):** the website and PWA are gone (removed 2026-11). GitHub Pages
-  is only the app's data host: the app downloads packs from `.../Korean-Dictionary/data/`, so the data
-  deploy must stay green and those URLs/file names must not change.
-- Android app (the owner's only install): Capacitor 8 in `app/android/`; the plugin wrappers and the data
+- **App + website (owner's decision, 2026-11-29):** the website/PWA came back for the iPad (it was removed 2026-11-17).
+  GitHub Pages serves the website at `/Korean-Dictionary/` and the packs at `.../Korean-Dictionary/data/`, which the
+  Android app downloads: those URLs/file names must not change. A website's storage lives in the browser: clearing
+  Safari/Chrome site data deletes its dictionaries (the Android app keeps them in its private folder). On the iPad, use it
+  from the Home Screen icon (Safari evicts plain-tab sites after ~7 days unused).
+- **Android live updates:** the app's code updates without a new APK (`app/src/lib/live-update.ts`, @capgo/capacitor-updater
+  in manual mode, self-hosted): each deploy publishes `app/bundle.json` + a zip next to `data/`. A bundle installs only on an
+  APK with the same native key (`app/scripts/native-key.mjs`: Capacitor plugins, capacitor.config.ts, hand-kept Android
+  files); changing any of those needs a new APK, and the app then offers it. Never break `notifyAppReady` at start: a bundle
+  that does not call it is rolled back.
+- Android app: Capacitor 8 in `app/android/`; the plugin wrappers and the data
   host URL live in `app/src/lib/native.ts`. The e2e specs run the same bundle in desktop Chromium against
   `vite preview`: `VITE_DATA_BASE=/` (playwright.config.ts) points it at the local `app/public/data`, and the
   Capacitor plugins fall back to their web implementations. `.github/workflows/android.yml` builds a signed APK on
