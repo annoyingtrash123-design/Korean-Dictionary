@@ -1,0 +1,91 @@
+C18-0026 | GLOSS | 뜻 is a person who reoffended; "recurrence of crimes" is wrong | repeat offender; recidivist
+C18-0028 | GLOSS | 뜻 is cutting cloth and sewing, not specifically machine | sewing; tailoring
+C18-0063 | GLOSS | 재인식 = recognize anew, not "rediscover" | re-recognize; reappraise
+C18-0073 | GLOSS | adverb of chattering; gloss lacks the sense | chattering; babbling
+C18-0057 | UNSURE | "revived for five years" vs continuously being staged again
+C18-0016 | UNSURE | 시선을 보내오다 rendering "looked on with concern"
+C18-0044 | UNSURE | gloss by-election vs 재선거 (re-run election)
+C18-0099 | GLOSS | 재주꾼 = skilled/talented person; "handyman" is wrong | talented person; skilled person
+C18-0122 | GLOSS | 재판장 = presiding judge, not "director judge" | presiding judge
+C18-0128 | MAJOR | 공항 공사 = airport corporation, not construction | The government decided to reorganize the airport corporation into a private-enterprise system.
+C18-0152 | GLOSS | 잿빛 = ash gray, not black | ash gray; grayish
+C18-0158 | GLOSS | 쟁쟁 is a clear ringing sound, "clearly" wrong | clink; clear ringing sound
+C18-0168 | GLOSS | 저개발국 = underdeveloped country; LDC is a specific UN class | underdeveloped country
+C18-0168 | MINOR | "least developed countries" is a specific UN category, not in Korean | Countries whose total national income has not reached an adequate level are classified as underdeveloped countries.
+C18-0173 | MINOR | 이하 = at or below ten percent, not "under" | We borrowed money from the bank at a low interest rate of ten percent or less.
+C18-0178 | GLOSS | 저나마 = even that much / at least that | even that; at least that much
+C18-0185 | GLOSS | "retard" is a slur; 뜻 is derogatory term for intellectually slow child | dimwit; slow child (derogatory)
+C18-0185 | MINOR | 저능아 is a derogatory term; "slow child" softens it | The famous soccer player confessed that as a child they had been teased as a dimwit.
+C18-0126 | UNSURE | 재편성 of radio programs rendered "rescheduled"; lineup reorganized?
+C18-0131 | UNSURE | "reevaluated as an indispensable role" awkward; 역할로 재평가
+C18-0177 | UNSURE | 저깟 사람들 rendered "petty people"
+C18-0187 | UNSURE | 저당권 gloss "mortgage" vs right of lien; "held the mortgage"
+C18-0148 | UNSURE | 잰걸음 "brisk pace" vs short quick steps
+C18-0199 | GLOSS | 저명인사 = prominent person, not "celebrity" | prominent figure
+C18-0208 | GLOSS | 저세상 = the world souls go to after death, not specifically "heaven" | the next world; the afterlife
+C18-0223 | MINOR | 김 씨 sex not given; "Mr." invented | Kim, a day laborer, is barely getting by on low wages.
+C18-0240 | MINOR | 김 모 씨 = a certain Kim; "Mr." invented | A composer, a certain Kim, was found to have violated copyright law through song plagiarism and paid a fine.
+C18-0252 | GLOSS | 저항력 = resistance to disease, not "immune system" | resistance (to disease); immunity
+C18-0285 | GLOSS | 적반하장 = wrongdoer blames the innocent; "nerve" is wrong | the guilty party turning on the innocent; brazen reversal of blame
+C18-0283 | UNSURE | 적막강산 "desolate wilderness" for a reed field at night
+C18-0197 | UNSURE | 저맘때 "that period" of dating; sense of age/stage
+C18-0285 | UNSURE | "pretended not to see one's own mistake" rendering of 모른 체하고
+C18-0214 | UNSURE | 눈코 뜰 사이 없이 idiom rendered "extremely busy"
+C18-0328 | GLOSS | verb entry; "pileup; backlog" are nouns | pile up; be backlogged
+C18-0329 | GLOSS | verb entry; "backlog" is a noun | pile up; be backlogged
+C18-0345 | GLOSS | 전공자 is a person who studies a field, not "major" | specialist; person who majored (in a field)
+C18-0372 | GLOSS | 엎어져 넘어지다 = fall over; "stumble to one's side" garbled | fall over; topple; overturn
+C18-0373 | GLOSS | 전도사 = evangelist who spreads Protestantism per 뜻 | evangelist; lay preacher (Protestant)
+C18-0377 | GLOSS | 엎어져 넘어지다/넘어뜨리다; "stand on one's side" is wrong | topple; overturn
+C18-0381 | GLOSS | 전락 = fall/decline in status, not "reduction" | downfall; falling (into a worse state)
+C18-0396 | GLOSS | "premise" is wrong for 전말 (whole course of events) | whole story; full account
+C18-0398 | MINOR | 전망대 = viewing platform, not astronomical "observatory" | The neighborhood I looked down on from the observation deck was really small.
+C18-0398 | GLOSS | "observatory" misleads for 전망대 | observation deck; lookout
+C18-0405 | GLOSS | 전모 = whole picture; "bottom; all" is wrong | full picture; whole story
+C18-0432 | GLOSS | 전산화 = computerization | computerization
+C18-0433 | GLOSS | 전산화하다 = computerize | computerize
+C18-0434 | MINOR | 우리 부부 = my spouse and I; "We couple" garbled | My spouse and I get along so well that others say we must have been married in a past life too.
+C18-0379 | UNSURE | 물레 as "spinning wheel" vs potter's wheel with a motor
+C18-0373 | UNSURE | 전도사 rendered "assistant pastor"
+C18-0364 | UNSURE | 전능한 권력 rendered "absolute power"
+C18-0335 | UNSURE | 적화 as riverbed turning red; sense of word
+C18-0498 | MINOR | 김 씨 sex not given; "Mr." and "his" invented | Kim moved from one basement rental room to another because of difficult circumstances.
+C18-0529 | MAJOR | 사장 = company president, not "boss" | On the president's errand, I went to a client and brought back a receipt slip.
+C18-0483 | UNSURE | 전위 (guarding at front) rendered "king's person"; gloss and sense unclear
+C18-0512 | UNSURE | 전철 gloss "mistake" vs following predecessor's footsteps
+C18-0475 | UNSURE | 전염 gloss "infection" vs contagion; transmitted through air or food
+C18-0569 | UNSURE | 절뚝발이 derogatory register lost in "lame"; gloss "cripple"
+C18-0593 | MINOR | 애인 sex not given; "boyfriend" invented | My older sister was dumped by her partner and fell into depression.
+C18-0598 | MAJOR | 사장 = company president, not "boss" | To save energy, the president emphasized power conservation to the employees.
+C18-0616 | MINOR | 우리 형제 = we siblings; "brothers" not given | Looking at the final writing Father left behind, we siblings shed tears.
+C18-0637 | GLOSS | "mucous" is an adjective; the noun is mucus | mucus
+C18-0680 | GLOSS | 접속사 is a part of speech: conjunction, not "conjunctive" | conjunction
+C18-0612 | GLOSS | 절판 = out of print; "sellout" misleads | out of print; sold out
+C18-0630 | UNSURE | 속이 쓰리다 rendered "my chest burned" (stomach/heartburn?)
+C18-0654 | UNSURE | "lived only in wandering" for 방랑으로 점철했다, garbled?
+C18-0699 | UNSURE | gloss "be replanted" for 접합되다 vs 뜻 joined
+C18-0754 | GLOSS | 정론 = sound, reasonable argument; "truth; righteousness" off | sound argument; just opinion
+C18-0774 | GLOSS | 정보통 = well-informed person, not "informer" (police sense) | well-informed person; information expert
+C18-0793 | GLOSS | 정삼각형 = equilateral triangle | equilateral triangle
+C18-0814 | GLOSS | 정신문화 = spiritual culture | spiritual culture
+C18-0828 | GLOSS | 정유 = essential oil (volatile aromatic), not "plant oil" | essential oil
+C18-0811 | UNSURE | 정신대 rendered as "comfort women system"; 뜻 is women forced to war sites
+C18-0754 | UNSURE | "assert the truth" for 정론 (sound opinion)
+C18-0809 | UNSURE | gloss "time" for 정시 (scheduled time/on time)
+C18-0850 | MINOR | 김 씨 sex not given; "Mr." invented | Kim, who had made a habit of stealing, sought to be cleansed of sin and live a new life.
+C18-0859 | GLOSS | 정처 = fixed place, not "aim" | fixed place; destination
+C18-0868 | GLOSS | 정치꾼 is derogatory "political hack"; "shrewd" adds a sense | political hack; scheming politician (derogatory)
+C18-0868 | MINOR | "shrewd" is not in 정치꾼 (derogatory politician) | The National Assembly member from our region was a political hack who thought only of self-interest.
+C18-0914 | MAJOR | 이 here is the number two, not "this" | Two multiplied by itself gives four, so two is the square root of four.
+C18-0921 | GLOSS | 제구실 = one's proper duty/role, not "contribution; purpose" | proper role; one's duty
+C18-0937 | GLOSS | 제련소 = smelter (metal extracted by melting ore) | smelter
+C18-0937 | MINOR | 제련소 = smelter; "refinery" suggests oil/other refining | My friend works transporting ore to the smelter.
+C18-0938 | GLOSS | 제련하다 = smelt; "to refine" has stray "to" and wrong sense | smelt; refine (metal from ore)
+C18-0943 | GLOSS | "be disowned" wrong; 제명 = struck from membership list | be expelled; have one's name struck from the roll
+C18-0944 | GLOSS | "disown" wrong; 제명하다 = expel from membership | expel; strike from the roll
+C18-0950 | GLOSS | 제보자 = informant; "tipper" is wrong | informant; tipster
+C18-0895 | UNSURE | 정히 in a receipt-like phrase; "properly kept in storage" unclear
+C18-0849 | UNSURE | 정죄 sense: cleansing sin vs condemning; "cleared of sins"
+C18-0927 | UNSURE | 제까짓 놈이 누굴 넘보냐 rendering "no right to aspire to someone like me"
+C18-0905 | UNSURE | 젖줄 gloss "mammary gland" vs sentence use (milk flow)
+END C18 (checked 1000 rows)
