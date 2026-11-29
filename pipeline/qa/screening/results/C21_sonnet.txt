@@ -1,0 +1,91 @@
+C21-0005 | UNSURE | 처량하다 = forlorn/pitiful; "sorrowful" may be slightly off
+C21-0021 | GLOSS | 처절하다 = harrowing, horribly sad; "desperate" is off | harrowing; piteous
+C21-0053 | MINOR | 김 씨 sex not given; "Mr." invented | Kim, who neglected his sick mother, was called a child who knew nothing of filial duty.
+C21-0065 | GLOSS | gloss contains stray definition text and "an hierarchical" typo | lowborn person; commoner of low status
+C21-0066 | MINOR | 김 씨 rendered "Mr. Kim", sex not given | Kim, drunk, told sensational and vulgar jokes.
+C21-0067 | UNSURE | 천백 배 "countless times"; gloss "hundreds of thousands" doubtful
+C21-0086 | GLOSS | 천연덕스럽다 = unaffected, natural, no pretence; "casual" misleading | unaffected; nonchalant
+C21-0098 | GLOSS | 천진 = innocence, naturalness; "genuineness" misleading | innocence; artlessness
+C21-0126 | MINOR | 철교 = iron bridge; "railway" added | The army blew up the iron bridge to keep the enemy from crossing the river.
+C21-0135 | UNSURE | 철들 나이 = age of discretion; "age to grow up" vague
+C21-0137 | GLOSS | 철렁 is a sloshing of liquid, not "slash" | with a slosh; sloshing
+C21-0145 | UNSURE | 철모르는 어린아이라고 봐주기에는: "did not understand" may weaken the sense
+C21-0190 | GLOSS | 철커덕 = loud clunk/clack of hard objects; "pop" wrong | with a clunk; with a clack
+C21-0192 | GLOSS | 철컥 = clack of hard objects; "pop" wrong | with a clack; with a clunk
+C21-0207 | UNSURE | 이번 출장 비용까지 첨가하여 청구: "added travel costs" vs "including travel costs"
+C21-0228 | GLOSS | 첫날밤 = wedding night, not just "first night" | wedding night
+C21-0239 | GLOSS | 청교도 = Puritans (people), not "Puritanism" | Puritan
+C21-0244 | GLOSS | 청년기 = youth/young adulthood (20s), not adolescence | youth; young adulthood
+C21-0250 | UNSURE | 청량제 rendered "breath freshener"; 뜻 is a refreshing medicine, gloss "tonic"
+C21-0256 | MAJOR | 의원 = lawmaker; "Assemblyman" is a banned rendering | Lawmaker Kim practiced a life of honest poverty and won citizens' support.
+C21-0258 | GLOSS | gloss is a truncated definition, not a gloss | cheongsachorong; blue-and-red silk lantern
+C21-0266 | GLOSS | 청소함 = cleaning-supplies cabinet/closet, not "box" | cleaning-supplies closet
+C21-0275 | GLOSS | gloss is a truncated definition | cheongsimhwan; calming herbal pill
+C21-0280 | MINOR | 청운 (blue clouds) dropped from translation | An airplane is passing over the sky where blue-grey clouds hang low.
+C21-0280 | GLOSS | gloss has stray capital and full stop | blue clouds
+C21-0286 | GLOSS | 청일점 = only man among women; "single blue dot" is literal | the lone man among women
+C21-0292 | GLOSS | gloss is a definition with colon | cheongju; refined rice wine
+C21-0306 | GLOSS | 청회색 = bluish gray; "gunmetal" is a different shade | bluish gray
+C21-0313 | GLOSS | 체계성 = systematic quality, not "system" | systematic quality; systematicness
+C21-0330 | UNSURE | 체불 = arrears generally; "unpaid wages" may be added specificity
+C21-0336 | GLOSS | 체외 = outside the body; "exterior" vague | outside the body
+C21-0354 | GLOSS | 쳇바퀴 = sieve frame per 뜻, not "treadwheel" | sieve frame
+C21-0358 | MINOR | 쳐올리다 = thrust upward hard; "hit the ball" misleads for a basketball shot | The player thrust the ball high and launched a three-point shot.
+C21-0360 | GLOSS | gloss is a full definition rather than a gloss | small cottage; tiny thatched house
+C21-0361 | GLOSS | gloss is a full definition rather than a gloss | thatched house; straw-roofed house
+C21-0369 | GLOSS | "hyperstress" is not the sense; 초긴장 = extreme tension | extreme tension
+C21-0375 | GLOSS | 초대형 = extra-large, "super" incomplete | extra-large; giant
+C21-0381 | MINOR | 김 씨 sex not given; "Mr." invented | Kim's drunk driving led to the deaths of many people.
+C21-0384 | GLOSS | gloss is a full definition rather than a gloss | (archaic) hand lantern
+C21-0385 | GLOSS | gloss is a full definition rather than a gloss | lantern light
+C21-0406 | GLOSS | gloss is a full definition rather than a gloss | cursive script; grass script
+C21-0414 | GLOSS | 초식 = plant-based diet; "vegetables diet" ungrammatical | herbivorous diet; plant-eating
+C21-0437 | MINOR | 사장 = company president; "CEO" is not the fixed rendering | The president was disappointed that few employees at the company work with steadfast commitment.
+C21-0457 | MINOR | 촉망을 받다 = be seen as promising; "highly hoped for" garbled | My older brother, who had been seen as promising by those around him since childhood, is now an excellent doctor.
+C21-0459 | MINOR | 사장님 = company president; "CEO" is not the fixed rendering | The president had high hopes for the excellent new employees who had joined the company.
+C21-0470 | GLOSS | 촉진제 = accelerator that helps the catalyst work; not "catalyst" | accelerator; promoter
+C21-0503 | MINOR | 박 씨 sex not given; "Mr." invented | Park oversaw every part of this event, including the exhibitions and performances.
+C21-0503 | GLOSS | 총괄 = overall supervision/management; "generalization; summary" misses sentence sense | overall management; oversight; summing up
+C21-0507 | MINOR | 총대 = body/barrel of the gun; "gunstock" is a specific part, "a" for the hunter's gun | The hunter raised the gun and aimed at a pheasant.
+C21-0507 | GLOSS | 총대 = body of a gun per 뜻, gunstock is only the wooden part | gun body; gun barrel
+C21-0518 | GLOSS | 총명 per 뜻 = good memory, not just "smart" | good memory; sharp-mindedness
+C21-0519 | GLOSS | 총명하다 per 뜻 = having a good memory | having a good memory; bright
+C21-0526 | MINOR | 김 씨 sex not given; "Mr." invented | The deceased Kim was found shot to death on a hillside.
+C21-0581 | MINOR | 사장 = company president; "CEO" not fixed rendering | The president strengthened employee training and aimed to maximize staff's work ability.
+C21-0621 | GLOSS | 추대 = installing/electing someone as leader; "having someone as one's boss" unclear | installation as leader; being elected leader
+C21-0622 | GLOSS | 추대되다 = be elected/installed as leader; "be positioned over someone" unclear | be installed as leader; be elevated
+C21-0623 | GLOSS | 추대하다 = elect/install someone as leader; "be under; have someone over" wrong | install as leader; elect
+C21-0628 | MINOR | "survived the crashed airplane" garbled; 추락된 비행기에서 = from the crashed plane | Ji-su miraculously survived the plane crash.
+C21-0635 | MINOR | 사장 = company president; "CEO" not fixed rendering | President Kim picked out only the good apples from the harvest and put them in the box.
+C21-0638 | MINOR | 김 선생 sex not given; "his" invented | Seung-gyu attended a memorial rally for Teacher Kim, who gave their life for independence.
+C21-0640 | MINOR | 김 시인 sex not given; "his face" invented | Next to the memorial monument of Poet Kim, there is also a stone tablet engraved with the poet's face.
+C21-0644 | MINOR | 이 씨 sex not given; "Mr." invented | Lee was plagued by scandals involving the opposite sex.
+C21-0675 | MINOR | 추종하다 here = match/rival; "follow" misleads | In the art of making ceramics, no one can match him.
+C21-0710 | MINOR | 사장 = company president; "CEO" not fixed rendering | As land prices rose around here, President Park amassed a considerable fortune.
+C21-0722 | MAJOR | 의원 = lawmaker; "Assemblyman" is a banned rendering | Finally, the truth surrounding Lawmaker Kim's ouster came to light.
+C21-0732 | MAJOR | 춘추 = spring and autumn (seasons passed, then winter), not "years" | Before we knew it, spring and autumn had passed and winter had come.
+C21-0742 | MINOR | 약혼자 sex not given; "fiancé" masculine | My cousin's fiancé(e) turned out to be a former convict who had just been released.
+C21-0743 | MINOR | 한 씨 sex not given; "Mr." invented | Famous entertainer Han goes to a university to teach as an adjunct professor.
+C21-0744 | MINOR | 박 씨 sex not given; "Mr." invented | Novelist Park teaches fiction writing by going to a university to lecture.
+C21-0753 | MAJOR | 의원 = lawmaker, not "Assemblyman"; 강 의원 sex not given | Lawmaker Kang's remarks became an issue, and they were expelled from the party.
+C21-0757 | MINOR | 박 씨 sex not given; "Mr." invented | Park, who had appeared before the police and court on fraud charges, was released after paying bail.
+C21-0770 | GLOSS | 출범 per 뜻 = a ship leaving port, not "launch" | departure of a ship; setting sail
+C21-0771 | GLOSS | 출범되다 per 뜻 = ship sets sail; "be made to launch" wrong | set sail; leave port
+C21-0772 | GLOSS | 출범시키다 = make a ship leave port | send off a ship; set (a ship) sailing
+C21-0783 | MINOR | 만년 사원 = perpetual low-ranking employee; "permanent employee" misleads | Despite outstanding ability, Min-jun was slow to get ahead and remained a rank-and-file employee for years.
+C21-0804 | GLOSS | 출전권 = right to enter a competition; "finals" not in 뜻 | right to compete; entry right
+C21-0864 | MINOR | 김 씨 sex not given; "Mr." and "his" invented | Kim's company does well because its employees are generally loyal and honest.
+C21-0865 | MINOR | 김 씨네 공장 sex not given; "Mr." invented | A fire broke out at the Kims' factory, and flames were soaring high into the sky.
+C21-0865 | GLOSS | 충천하다 = soar up to the sky; "skyrocket" is figurative | soar high; shoot up to the sky
+C21-0879 | MINOR | 김 씨 sex not given; "Mr." invented | Kim selected only the important opinions and reported them to the superior.
+C21-0889 | MINOR | 미화 상태 = state of cleanliness/tidiness; "beautification" garbled | Right after taking office, the principal inspected how clean and tidy the school was.
+C21-0829 | UNSURE | 출하하다 = ship out goods; "released" may be too loose
+C21-0928 | MINOR | 층층시하 translation "household of layered serving" is garbled | Our in-laws' household, where we live with several generations of elders above us, is truly 층층시하: elders on every level.
+C21-0938 | MINOR | 치기배 = pickpockets/snatchers; "punks" loses the theft sense | A police car sounds its siren and chases the fleeing pickpockets.
+C21-0943 | MINOR | 감은 눈을 살짝 치뜨고 = opened closed eyes slightly, rolling up; "glanced up" loses this | The child, head bowed, slightly lifted the lids of closed eyes and secretly looked around.
+C21-0947 | UNSURE | 치맛자락 gloss "train" vs hem/skirt flap; translation "hem" differs
+C21-0003 | UNSURE | 부모님의 원수 = mortal enemy/parents' killer; "enemy of his parents" may be weak
+C21-0346 | UNSURE | 체통이 서지 않다 = lacked dignity; "lost face" is 체면 sense
+C21-0730 | UNSURE | 춘삼월 = lunar March in spring; "in March" drops lunar/spring-in-full-bloom sense
+C21-0083 | UNSURE | "changed a world of difference" garbled English for 천양지차로 달라졌다
+END C21 (checked 1000 rows)
