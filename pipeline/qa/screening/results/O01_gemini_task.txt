@@ -1,0 +1,29 @@
+C04-0206 | MAJOR | 전쟁 means war, not battle | The veteran commander devised tactics with the young generals for the next war.
+C04-0542 | MAJOR | 능사 means something one does best, not one's purpose | Ji-su's mother considers boasting about her studious daughter to be her forte.
+C04-0690 | MAJOR | 단김에 refers to the boiler's heat, not her body warmth | Yumin turned on the boiler and took a quick shower while the water was hot.
+C04-0863 | MAJOR | Omits 답례를 했다 (in return) | The president waved their hand continuously in return while receiving greetings from one person after another.
+C04-0951 | GLOSS | Adverbial expression, not a verb phrase | in short; to get to the point; on earth
+C05-0010 | MAJOR | Replaces 어머니 (Mother) with She | Mother knits with bamboo knitting needles.
+C05-0100 | MAJOR | 당황스럽다 means disconcerting or flustering, not embarrassing | I found the unscheduled visits of my in-laws disconcerting.
+C05-0228 | MAJOR | Omits 덜커덩덜커덩했다 and invents strong wind | The signboard rattled in the wind as if it were about to fall at any moment.
+C05-0337 | MAJOR | Omits introduction/arrival from 도래지 | Ji-su visited a temple famous as the place where Korean Buddhism was first introduced.
+C05-0617 | MINOR | Invents gender for 우리 부부 (my spouse and I) | My spouse and I have shared joys and sorrows for twenty years.
+C05-0720 | MINOR | Invents gender (he) for gender-neutral 동자승 | This child monk has grown up in the temple since they were a newborn baby.
+C05-0773 | MINOR | Invents gender (his) for gender-neutral 아이 | The child looked at their father rudely and scoffed.
+C06-0220 | MAJOR | 충고에 means in response to advice, not following it | In response to their parents' advice, the child argued back vociferously with their own opinion.
+C06-0594 | MINOR | Replaces 한 남자 (a man) with He | A man stood in a dead-end place blocked off by a large wall.
+C07-0330 | MAJOR | Misreads 사찰 (inspection) as temple | The king who went out on an inspection witnessed the difficult realities of the people, and his heart ached.
+C07-0330 | GLOSS | Noun gloss for a verb headword | witness; see with one's own eyes
+C08-0080 | MAJOR | 동생 means my younger sibling here, not Mom's | Mom looked suspicious and grilled my younger sibling.
+C08-0660 | MAJOR | Translates 싹 (shoots) as seeds | A tree absorbs nutrients from the ground, and its shoots gain the power to sprout.
+C10-0462 | MAJOR | Adds forty-year-old not in sentence or definition | He has an unswayable spirit, not beguiled by most things.
+C10-0950 | MAJOR | Translates 사사로이 (privately) as generously | He privately treated the employees who had worked overnight for several days to dinner.
+C12-0972 | MAJOR | Present tense 살랑인다 translated as past | The hem of the woman's skirt flutters in the fair breeze.
+C13-0033 | MAJOR | Misreads adverb 도로 (back) as noun road | I was walking through the forest when the forest path ended, so I had to come back out.
+C13-0203 | MAJOR | Past tense translated as present perfect | He excelled at poetry and prose from childhood, and at a young age he passed the civil service exam at the top of his class.
+C14-0489 | MAJOR | Misses defined sense of flattering/fawning over | There are always people fawning over those who hold power.
+C17-0528 | MAJOR | 자맥질 means paddling/bobbing in water, not diving | For Jisu, who cannot even tread water, let alone swim, playing in the water is not enjoyable at all.
+C18-0512 | MAJOR | Translates 그 (he) as They | He too followed in the footsteps of his predecessor, the former section chief, by accepting bribes, and was fired after it came to light.
+C19-0317 | MINOR | Invents gender (Mr.) for 김 씨 | When war broke out in the country, Kim served as a civilian accompanying the army.
+C19-0535 | MAJOR | 주섬주섬 means one by one, not hastily | I gathered the books on the desk one by one and put them into my bag.
+END O01 (checked 500 rows)
