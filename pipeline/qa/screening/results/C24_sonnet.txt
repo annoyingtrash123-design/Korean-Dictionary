@@ -1,0 +1,93 @@
+C24-0004 | GLOSS | 하대 = treating someone as inferior, not inhospitable | treating as inferior; condescension
+C24-0005 | GLOSS | 하대하다 = treat as inferior, not inhospitably | treat as inferior; look down on
+C24-0017 | GLOSS | typo "sunglight" | daylight hours; one whole day
+C24-0024 | MAJOR | 사장 = company president, not boss | The company president ordered the researchers to develop new technology.
+C24-0026 | GLOSS | gloss is a definition, not a word | harmonica
+C24-0027 | MAJOR | 사장 = company president, not boss | The company president asked employees to speak up with their suggestions.
+C24-0029 | MINOR | garbled; 하물며 = all the more so, "much less" trailing is confusing | Jisu, who couldn't even swallow water, had no way of getting rice down.
+C24-0036 | UNSURE | 하사관 rendered "sergeant"; old term for NCO, unsure of fit
+C24-0044 | MAJOR | 교사 = instigation, not a commission | It was said the killer committed the murder at someone's instigation.
+C24-0044 | GLOSS | henchman not in 뜻 (person who directly killed) | killer; actual perpetrator
+C24-0050 | MINOR | 하염없다 here = dazed/vacant from worry, not "endless despair" | The mother who had lost her son sat in a dazed, vacant state for over a month.
+C24-0052 | GLOSS | gloss is a definition | hao-style (semi-formal honorific) speech ending
+C24-0052 | UNSURE | 하오체 rendered as generic "polite speech"
+C24-0079 | GLOSS | 뜻 is a person devoted to study | studious person; scholarly type
+C24-0090 | GLOSS | typo "compulsary" | compulsory school age
+C24-0108 | MINOR | 학습지 방문 교사 is a worksheet-subscription visiting teacher, not homeschooling | I asked the visiting study-worksheet teacher to look after the children's studies.
+C24-0108 | GLOSS | 학습지 = periodically home-delivered study worksheets, not homeschooling | study worksheets; subscription workbook
+C24-0115 | MINOR | 학장을 거쳐 = after serving as dean; garbled "went through the dean" | Professor Kim served as dean of the engineering college and then became university president.
+C24-0133 | MINOR | 선생께서는 is third person; "Sir, you" invents direct address | The teacher gave his life for the independence and self-reliance of our people.
+C24-0137 | GLOSS | gloss is a definition and truncated | hangwa; traditional Korean confectionery
+C24-0142 | MINOR | 한국화 화가 = painter of Korean-style painting, not just Korean painter | Minjun went to see an exhibition by a famous Korean-painting artist.
+C24-0144 | UNSURE | 한나절 after lunch: "half a day passed" odd; maybe a few hours
+C24-0148 | MINOR | 귀하게 자란 = raised cherished; "raised preciously" is garbled | Minjun, the only son of a prominent family, was raised as a cherished child.
+C24-0158 | MINOR | 최 씨 = Choi; "Mr." invented | Choi is a loafer who drinks well and likes to mingle with people.
+C24-0168 | GLOSS | "being Korean-American" wrong; 뜻 = Korea and the US | Korea and the United States; Korea-U.S.
+C24-0173 | GLOSS | gloss is truncated definition | Korean Peninsula
+C24-0175 | UNSURE | 달리고 있었다 could be running or driving; "driving" assumed
+C24-0184 | MINOR | 자식을 먼저 떠나보내다 = lose a child before oneself; "sending away" misleads | The elderly person said that the most heartbreaking thing in their life was losing a child before them.
+C24-0196 | GLOSS | grammar "Korean and Japan" | Korea and Japan
+C24-0207 | GLOSS | 한줄기 = one hard burst of rain, not "stream" | a burst of rain; a downpour
+C24-0220 | MINOR | 한통속이 되다 = be in cahoots; "formed a team" misleads | Yumin also got in cahoots with her friends and deceived Jisu.
+C24-0222 | GLOSS | 한풀 = to some degree, not "evidently" | somewhat; to some extent
+C24-0222 | UNSURE | 한풀 꺾이다 = lose some edge; "dropped considerably" may overstate
+C24-0238 | MINOR | "inconvenient body" garbled; 불편한 몸 = ailing/disabled body | That old woman carries heavy things around despite her ailing body.
+C24-0244 | MINOR | 이 씨 = Lee; "Mr." invented | Isn't that old man coming over with a cane Lee?
+C24-0264 | GLOSS | "zinced plate" is odd wording | galvanized sheet iron; tin plate
+C24-0276 | MINOR | 함지 = square wooden tub/bowl, "box" misleads | The candy seller put candy in a wooden tub and went around the neighborhood.
+C24-0279 | UNSURE | 눈물겨운 웃음 = touching/pitiful smile; "tearful smile" may be off
+C24-0284 | GLOSS | gloss is a definition | hapkido
+C24-0311 | MINOR | 합성된 사진 = composite/doctored photo, not "synthesized" | A recently composited photo was used in an advertisement and caused controversy.
+C24-0319 | UNSURE | 회장님 "chairman" fine; checking 합승하다 sense in this context
+C24-0332 | MINOR | "gassho" is the Japanese term; Korean is hapjang | The monk greeted us with his palms pressed together in hapjang.
+C24-0341 | UNSURE | 이산가족 "separated by war" adds cause not in Korean
+C24-0346 | MAJOR | 사장 = company president, not boss | The president's opinion agreed with the employees' opinions, so the meeting ended early.
+C24-0353 | GLOSS | 항간 = the streets/common folk; "village; town" too narrow | common people; the street (rumor-mill)
+C24-0359 | GLOSS | 항균 = antibacterial, "being antibiotic" is wrong | being antibacterial
+C24-0376 | MINOR | 항해사 = ship's mate/deck officer, not navigator | The mate operated the ship along the route according to the captain's instructions.
+C24-0380 | MINOR | garbled "Jisu seems to be quenched"; 해갈 = thirst quenched | Jisu's thirst seems quenched only after she has finished a whole glass of water.
+C24-0387 | MINOR | 해결사 = fixer/enforcer, not debt collector; 김 모 씨 = a certain Kim | A certain Kim, who hired a fixer to threaten the debtor, was arrested by police.
+C24-0387 | GLOSS | 해결사 solves problems by violence for pay, not just debt collection | fixer; enforcer; hired muscle
+C24-0388 | MINOR | 조난자 = people in distress, not "survivors" | The coast guard patrolled the sea searching for missing people in distress.
+C24-0388 | GLOSS | typo "coastal guard" | coast guard
+C24-0397 | MINOR | garbled; 해답은 = the answer he gave was 'reading books' | His answer to how English should be taught correctly was 'reading books.'
+C24-0405 | GLOSS | gloss is a definition, truncated | haera-style (plain, lowest speech level)
+C24-0406 | UNSURE | "Those who bore the fruit of love" for 두 사람 vague
+C24-0421 | MINOR | 승규 씨 = Seunggyu; "Mr." invented | Seunggyu was born in 1945 as a child of the liberation.
+C24-0460 | UNSURE | 납치되어 = kidnapped; "taken by a pirate ship" weaker
+C24-0465 | MINOR | "slightly out of mind" garbled | Jisu kept smiling to herself, as if slightly out of her mind.
+C24-0471 | MAJOR | 부장 = department head, not "Section Chief Kim"; name invented | The department head did not explain why Assistant Manager Kim was being dismissed.
+C24-0481 | GLOSS | 해탈 = liberation from worldly suffering, not Nirvana | liberation; release from worldly attachments
+C24-0481 | MINOR | 해탈 = liberation, not nirvana | The monk practiced controlling the anger in his heart to attain the liberation the Buddha spoke of.
+C24-0485 | MAJOR | 웃지 못할 = no laughing matter, not "make you unable to stop laughing" | When hosting a live radio show, sometimes happenings that are no laughing matter occur.
+C24-0492 | MINOR | "the nuclear family progresses" garbled | As the nuclearization of families progresses, the number of family members is decreasing.
+C24-0493 | GLOSS | typo "missle" | nuclear missile
+C24-0517 | MINOR | 행려병자 = sick homeless wanderer, not "ill traveler" | A sick homeless person wandered here and there all his life and died nameless.
+C24-0545 | MINOR | "customers with severe violence" garbled; 행패가 심한 = who made violent scenes | When they met customers who caused a violent scene, shop goods were sometimes smashed.
+C24-0552 | MAJOR | 제주 = chief mourner (ritual host), not a name "Je-ju" | The chief mourner lit incense and stuck it into the censer.
+C24-0553 | GLOSS | 향료 = fragrance/flavoring material, not spice or herb | fragrance; flavoring; perfume
+C24-0562 | MINOR | 노인 has no sex; "old man" invented | The elderly person sank into thought, remembering the beloved hometown.
+C24-0599 | UNSURE | 바구니를 허리춤에 끼고 = tucked in waistband vs held at waist
+C24-0590 | GLOSS | 허랑하다 = unreliable, not steady; "nonsensical; frothy" wrong | unreliable; frivolous; feckless
+C24-0615 | GLOSS | "scratch scratch" is not a gloss | scratching and digging; scraping
+C24-0649 | MINOR | 허접하다 = shoddy/low quality; "sloppy" misleads | My singing is so poor that I don't go to karaoke with my friends.
+C24-0649 | GLOSS | 뜻 = low quality and shoddy | shoddy; low-quality; trashy
+C24-0701 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The man who had been bellowing could not say a word in front of the menacing-looking men.
+C24-0708 | GLOSS | 헛걸음질하다 = make a wasted trip, not "stumble" | make a wasted trip; go in vain
+C24-0736 | GLOSS | gloss is a definition | hegemony
+C24-0769 | MINOR | 형제 = siblings; "brothers" assumed | The siblings look so markedly different that it is hard to think of them as family.
+C24-0776 | MAJOR | 김 사장 = President Kim; title dropped, "Mr." invented | President Kim's house was an old mansion remodeled in a modern style.
+C24-0790 | MINOR | 현생을 떠도는 넋 = souls wandering in this world; "in this lifetime" odd | The monk said offerings must be made to comfort the souls wandering this world.
+C24-0793 | MINOR | 아저씨 = a man/mister, not kin "Uncle" | The man was able to devote himself only to business, supported by his virtuous wife.
+C24-0800 | MINOR | 현실화하다 = bring in line with reality; "realized fees" misleads | The city adjusted public utility rates to reflect reality, taking citizens' cost of living into account.
+C24-0837 | MAJOR | 부장 = department head, not manager | The company's president, administration department head and sales department head were all brothers, so it valued blood ties.
+C24-0843 | UNSURE | 한국 시장을 개척했다: Korean market opened up in Vietnam, meaning unclear
+C24-0863 | MINOR | 아내와 = with his wife; "the wife" garbled | Section Chief Kim overcame the hardships by working closely with his wife.
+C24-0867 | MINOR | 조씨 = Cho; "Mr." invented | Tonight's concert will feature the vocalist Cho performing together with the orchestra.
+C24-0907 | MINOR | 형제애 = sibling affection; "brotherly" clashes with 동생 as sibling | Last night I met my younger sibling, who lives far away, and we drank together and shared sibling affection.
+C24-0908 | GLOSS | 뜻 = between older and younger brother, wider than "sibling relationship" | relationship between brothers
+C24-0930 | MINOR | 정신을 호도하다 = muddle/deceive the mind; "gloss over our spirit" garbled | We must not be fooled by sweet words that muddle our minds.
+C24-0954 | GLOSS | 호사가 = person who loves taking on projects, not nosy busybody | person who loves to start projects; dabbler
+C24-0954 | MINOR | "busybody" = nosy person, wrong sense | Father likes to take on many projects at once.
+C24-0988 | UNSURE | 민준 listed as 양녀 (adopted daughter); odd sentence, translation faithful
+END C24 (checked 1000 rows)
