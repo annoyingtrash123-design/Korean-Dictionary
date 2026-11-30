@@ -1,0 +1,136 @@
+C04-0121 | GLOSS | a rich vein, not the mine itself | rich vein; bonanza
+C04-0135 | MINOR | "Chairman" invents male gender | Chair Kim came forward to negotiate with management, representing every union member.
+C04-0206 | MAJOR | old general rendered as a veteran; war as battle | The old general planned tactics for the next war with the young generals.
+C04-0248 | GLOSS | definition is recording and then writing it down | audio recording and transcription
+C04-0298 | MAJOR | the opponent is not the one who must practice | He is not the most skilled player, but he is no easy opponent, so I cannot neglect practice.
+C04-0327 | GLOSS | definition also includes people who cannot speak | the deaf or the mute
+C04-0373 | GLOSS | a noun, bewitching someone into pining | captivating allure
+C04-0455 | MAJOR | "painstaking" means meticulous, not tearfully pitiful | After four years of heartrending effort, the athletes won Olympic gold medals.
+C04-0455 | GLOSS | pitiful enough to bring tears, not merely moving | heartrending; pitiable
+C04-0486 | MAJOR | boiled scorched-rice broth, not scorched rice itself | Grandmother made me a savory broth by pouring water on scorched rice and boiling it.
+C04-0486 | GLOSS | water boiled with rice stuck to the pot | scorched-rice broth
+C04-0529 | MINOR | the named snake becomes a generic snake | The red-banded snake coiled around an animal larger than itself.
+C04-0542 | MAJOR | 능사 is her forte, not her purpose | Jisu's mother thinks boasting about her studious daughter is what she does best.
+C04-0555 | MINOR | "ideal type" is a calque for ideal partner | At forty he finally met the ideal partner he had dreamed of and held a late wedding.
+C04-0555 | GLOSS | someone who starts late, not a late bloomer | late starter
+C04-0576 | MAJOR | the work was rushed, not the workers pressed | With no time even to eat, I rushed the work and barely finished in time.
+C04-0690 | MAJOR | while the boiler was still hot, not while she was | Yumin turned the boiler on and showered quickly while it was still hot.
+C04-0690 | GLOSS | while the heat has not yet cooled | while still hot
+C04-0727 | MAJOR | a stopped waterway, not a utility shutoff | Excessive development shrank the river, and days when the flow stops have increased.
+C04-0767 | MAJOR | 단초 is the start, not a clue | Any problem can be solved surprisingly easily once its beginning is found.
+C04-0824 | MINOR | boiled down until thick, not merely boiled | When I reduced the soy sauce, a musty smell filled the house and stung the nose.
+C04-0824 | GLOSS | boil a liquid down until thick | boil down; reduce
+C04-0871 | MINOR | followed existing models, not copied a work | Minjun made a piece that only followed what already existed, so he got a poor grade.
+C04-0916 | MAJOR | trying is the thing regarded as due, not an extra command | For humanity's future, trying not to repeat history's mistakes should be seen as what ought to be.
+C05-0010 | MAJOR | subject is Mother, not a bare "she" | Mother knits with bamboo knitting needles.
+C05-0100 | GLOSS | cannot be anticipated, not inconsistent | unpredictable
+C05-0228 | MAJOR | the rattling is left out entirely | In the wind the signboard clattered as if it would fall any moment.
+C05-0268 | GLOSS | standing alone and conspicuous, not stately | standing solitary
+C05-0309 | MINOR | "the house" is not in the Korean | Yumin, visiting the countryside, saw a blue flame like a will-o'-the-wisp on the back hill.
+C05-0337 | MAJOR | where Buddhism first arrived, not its first place | Jisu visited a temple famous as the place where Buddhism first reached Korea.
+C05-0350 | MINOR | "no" adds a refusal the Korean lacks | Our child is prettiest when laughing and shaking its head from side to side.
+C05-0377 | GLOSS | one who has realized the Way, not an ascetic | enlightened adept; master of the Way
+C05-0392 | MINOR | "farming" is added; it was simply rural | Our once-rural village has gradually urbanized, and cinemas, cafes, and such have appeared.
+C05-0417 | GLOSS | one who has realized the Way, not an ascetic | enlightened adept; master of the Way
+C05-0436 | GLOSS | drawing out a conclusion, not just inference | derivation of a conclusion
+C05-0460 | MINOR | "small" is not in the Korean | This striped T-shirt has an anchor shape on the chest and suggests the navy.
+C05-0521 | MINOR | generalized to people rather than the speaker | As I grow older, my parents press me harder and harder to marry.
+C05-0607 | MINOR | "group" is added to living together | We lived together while going to university.
+C05-0617 | MINOR | "my husband" invents the speaker's gender | As a couple, we have shared joys and sorrows for twenty years.
+C05-0721 | MAJOR | a dong head, not a village chief | The newly elected neighborhood chief sent the residents a written thank-you.
+C05-0721 | GLOSS | head of an urban dong, not a village | neighborhood-office chief
+C05-0773 | MINOR | "his" genders the child | The child looked at their father brazenly and scoffed.
+C05-0817 | GLOSS | quiet talk together, not necessarily affectionate | in low murmurs
+C06-0036 | MINOR | 시원한 here means satisfying, not refreshing | Our striker fired a cracking goal that shook the other team's net.
+C06-0054 | MINOR | she could not sleep at all, not "not well" | Jisu went camping in the mountains but could not sleep because mosquitoes were swarming.
+C06-0083 | MAJOR | heaving up and down, not back and forth | There was an earthquake so strong the bookshelves heaved up and down.
+C06-0220 | MAJOR | the child argued against the advice, not followed it | In answer to their parents' advice, the child noisily insisted on their own view.
+C06-0305 | MINOR | outdoors, not the countryside | The weather was fine, so I cut class and went out with friends.
+C06-0336 | MINOR | coming this way afloat, not drifting up | A single white sailboat is floating this way through the waves.
+C06-0594 | MINOR | "a man" is reduced to a bare "he" | A man stood in a dead end blocked by a high wall.
+C06-0596 | MINOR | "rough" is added; it is an ordinary seal | That everyday seal was a bit of wood the size of a little finger, carved with three Korean characters.
+C06-0638 | MINOR | "let expire" adds a choice to let it lapse | After Kim's exclusive contract with the agency expired, the popular entertainer signed with another agency.
+C06-0710 | MINOR | husband's sisters, not specifically younger sisters | Mother said that as eldest daughter-in-law she even looked after her husband's younger brothers and his sisters.
+C06-0941 | MAJOR | acrid choking dust, not a stuffy cloud | When I entered the basement, acrid dust billowed up.
+C07-0091 | MAJOR | unbroken continuity, not mere consistency | No one can imitate the craftsmen's unbroken tradition of skill.
+C07-0093 | MAJOR | outward looks, not inner qualities | Seunggyu was so taken by her striking looks that a cry of admiration escaped him.
+C07-0256 | MAJOR | "by that person" misassigns who was slandered | Representative Kim claimed it was a slander that he had taken illegal political funds.
+C07-0304 | MINOR | "your" is not specified | The New Year cards said they hoped, above all, that one's work would go well.
+C07-0330 | MAJOR | the king went out to inspect, not left a temple | The king went out on an inspection, saw the people's hardship, and his heart ached.
+C07-0330 | GLOSS | a verb, to see firsthand | witness with one's own eyes
+C07-0377 | MAJOR | "the pastor" is not in the sentence | We once visited a church where we had ministered for several years.
+C07-0524 | MAJOR | a blank mind, not selflessness | I closed my eyes and concentrated in order to enter a state free of all thought.
+C07-0524 | GLOSS | a trance with every thought cast off | thought-free trance
+C07-0613 | MAJOR | changing incomparably, not in countless ways | As we age, it is hard to keep up with fashions that change beyond all comparison.
+C08-0089 | MAJOR | 몸살 is body aches, not a cold | Seunggyu felt a slight fever and chills, then came down with body aches.
+C08-0261 | MINOR | a hole at the bottom, not under the yard | Rats coming in through a hole at the bottom of the yard woke the family.
+C08-0562 | MINOR | she carried the tray in; that is omitted | Mother set fruit and juice on a tray and carried it into her daughter's study.
+C08-0593 | MAJOR | loses his bearings, not moral right and wrong | He is short-tempered, flares up over trifles, and can no longer tell one thing from another.
+C08-0660 | MAJOR | buds sprout; "seeds" is added | A tree takes up nutrients from the soil and gains the strength for its buds to sprout.
+C09-0317 | MAJOR | the book was a gift, not bought by the teacher | Even a single book brought as a gift put the teacher in a good mood, and they would smile.
+C09-0425 | MINOR | a sudden radical change, not a mild reform | Our company sought new growth through a radical overhaul of its system.
+C09-0788 | GLOSS | "man" genders a general salaried person | salaried worker (disparaging)
+C09-0812 | MINOR | a red seal, not red seal ink | Teacher Kim sealed the letter firmly with a red seal and sent it.
+C10-0081 | MINOR | "on the floor" is not said | Children swollen yellow from hunger, unable to eat, lay where they were.
+C10-0105 | MINOR | a packed noisy crowd, not only chatter | Seunggyu got lost among the people milling and chattering.
+C10-0462 | MAJOR | unswayed by temptation, not age forty | He has a spirit unswayed by temptation and is not taken in by ordinary things.
+C10-0684 | MINOR | a repeated smile, not a smirk | Jisu looked at us with a smiling face, as if it were very funny.
+C10-0950 | MAJOR | privately, not generously | He privately bought dinner for the staff who had worked overnight several nights.
+C11-0050 | MINOR | 악어 is a crocodile, not an alligator | The story of a man who fought an crocodile to the death in a swamp has been in the news.
+C11-0059 | MINOR | a simultaneous sweep, not a nationwide one | Police swept illegal gambling shops and arrested a gambling ring.
+C11-0101 | MINOR | wild raspberries, not berries in general | I picked wild raspberries on the trail and ate them.
+C11-0469 | MAJOR | aloof, not flirtatiously coy | The aloof cat in the alley would not come close even when I offered food.
+C11-0469 | GLOSS | cool and uninterested, not coy | aloof; standoffish
+C11-0473 | GLOSS | prim and cool, not coy | prim; aloof
+C11-0497 | MINOR | a little sideways smile, not a pout | I watched a long time because the baby's smiling, twitching mouth was so cute.
+C11-0559 | MINOR | raw shrimp, not necessarily still alive | Mother likes fresh raw shrimp dipped in vinegared chili paste.
+C11-0792 | MINOR | the vanguard leader, not just a commander | When the vanguard commander leading the army was killed, the men were all busy fleeing.
+C11-0906 | MAJOR | dimmed sunlight, not slanting sunlight | The two always have tea in late afternoon, when the weakened sun falls at the window.
+C11-0956 | MAJOR | a wise, virtuous woman, not a saint | She was a virtuous woman whose every action was worth following.
+C12-0043 | MINOR | success or failure, not an unspecified fate | Whether this matter succeeds or fails rests in my hands.
+C12-0077 | MAJOR | self-brainwashing, not merely telling oneself | I brainwashed myself into believing I could do it even in a hard situation.
+C12-0179 | MINOR | pleasingly full, not a "generous cut" | A gracefully full hanbok makes the wearer look more refined and elegant.
+C12-0311 | MAJOR | electing the executive board, not council members | We demand the steering committee be convened to elect next year's executive board.
+C12-0378 | MINOR | the teacher's inner intent, not "meaning of the teacher" | Foolish as we were, we could not grasp the teacher's deep real intent.
+C12-0525 | MAJOR | pine flowers, not pine pollen | In May, yellow pine flowers bloom on the pines.
+C12-0612 | MINOR | retired from active work, not a battlefield | After retiring from the front line of work, he applied to receive his pension.
+C12-0633 | MAJOR | gentle-looking, not plain or unattractive | A gentle-looking country woman smiled simply and held out a handful of corn.
+C12-0749 | MAJOR | gathered up, not removed | The valuable treasures were very likely gathered up in secret by grave robbers.
+C12-0838 | MINOR | these were the symptoms he showed | He showed early stroke symptoms: his blood clotting and his vessels constricting.
+C13-0033 | MAJOR | 도로 means "back," not "the road" | Walking in the woods, I found the path broken off and had to turn back out.
+C13-0222 | MINOR | "sulked" is added | My younger sibling was needlessly jealous of the youngest, who got all the family's love.
+C13-0396 | GLOSS | neglecting work to idle or play | carefree idling
+C13-0584 | MINOR | when she was young, not "when we were" | My older sister, a mean child when little, liked teasing me.
+C13-0707 | MINOR | muk, not specifically acorn jelly | I like the smell of muk being cooked, drifting from the kitchen.
+C13-0716 | MAJOR | a mugwort field, not a generic wasteland | The farmer tilled the abandoned mugwort field and made it useful land.
+C13-0808 | MAJOR | a glass bottle, not a glass of water | When I pressed a glass bottle of ice water to my cheek, the chill raised goosebumps.
+C13-0940 | GLOSS | a place where something is kept safe | place of safekeeping
+C14-0004 | MINOR | a hint, not an omen | Last night's dream felt like a hint of a new turn my life would take.
+C14-0142 | MINOR | firm and tight, not shrewd | That friend declined my request politely in a firm, crisp tone.
+C14-0142 | GLOSS | solid and without gaps, not shrewd | firm; solid
+C14-0274 | MAJOR | the roads on both sides are jammed | Right now the roads on both sides of Hangang Bridge are completely jammed.
+C14-0489 | MAJOR | fawning, not merely hanging around | There are always people fawning around those who hold power.
+C15-0162 | MAJOR | 당숙 is father's male cousin, not an uncle | If the man my father's cousin means is that older brother, he too is a cousin of my father, five degrees off.
+C15-0233 | MINOR | frightening, not strict | However sharp and solid Jisu is, she could not act bold even before her frightening father.
+C15-0385 | MAJOR | a large bell, not a pompom | Jisu went out on a cold winter day in a hat with a large bell.
+C15-0935 | MINOR | "her" genders Yurim | Yurim broke the savings account midway and got back only the principal.
+C16-0015 | MAJOR | bitter and wronged, not heartbroken | I burst into tears, so aggrieved that my friend had died so young.
+C16-0211 | MINOR | a brazen smile, not a sly one | When I entered the shop, the clerk smiled brazenly and asked what I was looking for.
+C17-0528 | MINOR | ducking under, not diving | For Jisu, who cannot even duck under the water, let alone swim, water play is no fun.
+C17-0776 | MAJOR | tied in a cinched shape, not a neat bunch | Jisu went about with her thick long hair tied so it was nipped in.
+C18-0126 | MINOR | the lineup was reshuffled, not merely rescheduled | With the overhaul, the station's radio programs were reorganized.
+C18-0324 | MINOR | 조교 is an assistant, not the drill instructor | The assistant instructor ordered the trainees to form a column four abreast.
+C18-0630 | MINOR | "my" is not in the Korean | The esophageal lining was raw, so the chest burned whenever food was eaten.
+C18-0699 | GLOSS | joined together, not replanted | be joined together
+C18-0809 | GLOSS | the fixed or appointed time | appointed time
+C19-0090 | GLOSS | aging early, not the disease progeria | age prematurely
+C19-0264 | MINOR | one country, not several | It is said that in a certain country matrilineal society lasted until the nineteenth century.
+C19-0317 | GLOSS | go to war with the army, not necessarily fight | accompany the army to war
+C19-0444 | MAJOR | a weekly newspaper, not a magazine | The weekly paper our company publishes has fewer readers than the daily.
+C19-0461 | MAJOR | in external affairs, not "outwardly" as in seemingly | Working abroad to restore national sovereignty, they strove for independence.
+C19-0484 | MINOR | "asked" and "former" are added | Professor Jeong came to officiate at a student's wedding.
+C19-0535 | MAJOR | one by one, not hastily | I picked up the books on the desk one by one and put them in my bag.
+C19-0561 | MAJOR | the prosecutor in charge, not the chief prosecutor | The prosecutor in charge of the case said they would take responsibility for the investigation.
+C19-0650 | MAJOR | steep passes, not ridges | Jirisan has more than twenty steep passes over 1,000 meters high.
+C19-0747 | MINOR | small or mid-sized, not only small | In size that country is a small-to-medium nation, but it is economically rich.
+END O01 (checked 500 rows)
