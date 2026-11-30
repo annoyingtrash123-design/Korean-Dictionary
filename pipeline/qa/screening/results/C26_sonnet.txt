@@ -1,0 +1,60 @@
+C26-0024 | MINOR | 우리 부부 = my spouse and I, not "my husband" | My spouse and I do not interfere in each other's work outside.
+C26-0032 | MINOR | 조카 is the speaker's niece/nephew; "their" and "she is busy" garbled | At my older sister's house, my brother-in-law handles housekeeping and raising my niece or nephew in place of my sister, who often works overtime.
+C26-0025 | UNSURE | 지은 = built; "designed by" may shift sense
+C26-0069 | MAJOR | 군 here is the county, not the military | The various agricultural support projects promoted by the county are contributing greatly to stabilizing farm household income.
+C26-0076 | MINOR | "I" invented; Ji-su opened the door per Korean | When Ji-su opened the door, someone had come into the room, just as her intuition had told her.
+C26-0085 | GLOSS | 저승 is the afterlife/other world, not heaven | the other world; the afterlife
+C26-0116 | MINOR | 활활 = slowly, freely flapping; "vigorously" contradicts 뜻 | The butterfly flapped its wings slowly and freely as it flew away.
+C26-0124 | GLOSS | "smoke sensor" not in 뜻 | alarm; warning device
+C26-0103 | UNSURE | "fingerprint seal" may be a garbled rendering of 지문 날인
+C26-0047 | UNSURE | 정통 사극 = "authentic" vs orthodox/traditional historical drama
+C26-0131 | GLOSS | "doe" is too narrow; 암컷 is any female animal | female (animal)
+C26-0153 | MINOR | 아내 = wife, 아들 = son; English says "Mother" and "the child" | My wife sent our son into the bathroom and had him brush his teeth.
+C26-0161 | GLOSS | "detonator" is a device, not the explosive substance | explosive; blasting powder
+C26-0198 | MINOR | 돌돌 굴러가다 = roll lightly; "in whirls" is garbled | Because the necklace broke, the beads rolled across the floor.
+C26-0183 | UNSURE | gloss "contract" vs 조약 = treaty; sentence of individuals making a treaty
+C26-0132 | UNSURE | 제치다 rendered "dodged"; may be got past/beat
+C26-0180 | UNSURE | -게 되었다 rendered "was to dance"; sense of ended up
+C26-0259 | MINOR | 장 씨 = Jang; "Mr." invents sex | Jang, a truck driver, has been to every corner of the country.
+C26-0310 | MAJOR | 과장 = section chief, not "Director" | Section Chief Kim's story was so boring that the staff kept yawning.
+C26-0292 | UNSURE | 하기야 sense (come to think of it) and gloss fit; "Of course" may shift meaning
+C26-0334 | MINOR | 조도 = illuminance (light per area), not luminous intensity | Because the room was dark, I replaced the bulb with one of higher illuminance.
+C26-0334 | GLOSS | 조도 = amount of light received per area | illuminance
+C26-0336 | UNSURE | gloss "yardstick" vs 뜻 length standard; map scale 천 분의 일 척도
+C26-0343 | GLOSS | "effeminate" is wrong; 뜻 is weak will | weak; weak-willed; frail
+C26-0349 | MINOR | 우발적으로 = on impulse, not "accidentally" | The culprit confessed that he committed the crime on impulse, out of anger.
+C26-0365 | MINOR | 작품 품평회 = critique session of works, not product exhibition | Writer Kim was extremely tense throughout the review session of the works.
+C26-0409 | GLOSS | 근신 = restrained conduct in repentance, not probation | self-restraint; penitent conduct
+C26-0410 | MINOR | garbled word order; meaning of comparison unclear | The complications of diabetes are more frightening than the disease itself.
+C26-0415 | MINOR | 우주 비행사 = astronaut, "space aviator" misleading | That person is Korea's first astronaut.
+C26-0475 | MAJOR | 사장 = company president, not "owner"; 직원들 = employees | That president was a ruthless business owner who forced his employees to work without even paying the minimum wage.
+C26-0483 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The man looked at least thirty years old at first glance.
+C26-0519 | GLOSS | 묘기 = marvelous feat or stunt, not "talent" | marvelous feat; stunt
+C26-0447 | UNSURE | 강박증 rendered "obsession with washing"; compulsion vs obsession
+C26-0448 | UNSURE | 대모 = woman acting as mother; "godmother" may add religious sense
+C26-0542 | MINOR | 아저씨 = a man/mister, not kin "Uncle" | The man wrapped the live octopus around his chopsticks in coils and put it in his mouth in one bite.
+C26-0584 | GLOSS | 지랄하다 is vulgar; "act rashly" loses the register | act crazy; throw a fit (vulgar)
+C26-0608 | MINOR | 부모님을 죽인 사람 = one person who killed his parents; "killers" plural, garbled | Murderous intent could be felt in his eyes as he looked at the person who had killed his parents.
+C26-0533 | UNSURE | 주행 for a 비행사 rendered "first run"; sense unclear
+C26-0573 | UNSURE | 온실 with gloss "heated room" vs "greenhouse" in the sentence
+C26-0626 | GLOSS | 전 = third stage (turn) of 기승전결, not climax | turn; the third stage of a four-part structure
+C26-0627 | MAJOR | 저 = he/she reflexive; the person does as they wish, not "me" | Tell him to do as he likes.
+C26-0633 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The man used a file to shave off the rough iron.
+C26-0700 | MINOR | 년 is an insult; "wretched woman" loses abusive register | The woman muttered that she was a rotten bitch.
+C26-0701 | MAJOR | 이 형 = Lee (male friend, honorific "hyeong"), not "this older brother" | Only Lee went to that place alone.
+C26-0709 | GLOSS | 주지 = being widely known; "being established" wrong | making widely known; publicizing
+C26-0625 | UNSURE | 건 = case/item; "admission documents" may drop counted sense
+C26-0735 | MAJOR | 소 here is "small" (opposite of 대), not "ox" | There are cases where the small is sacrificed for the sake of the great.
+C26-0738 | MINOR | 빼다 = dress up neatly; "put on" drops the sense | For the holiday, Min-jun dressed up neatly in a hanbok from the morning.
+C26-0765 | MINOR | garbled "had even barely dried"; 채 = not yet fully | I put on the clothes before they had even dried, and now my body feels chilly.
+C26-0785 | MINOR | 고 이 = second year of high school, dropped | My older female cousin will be in the second year of high school next year.
+C26-0807 | MINOR | 탈이 생기다 = a problem arose, not "accident" | The planned work ran into trouble and could no longer be pushed forward.
+C26-0818 | UNSURE | 진정을 내다 = file a petition; "complaint" may shift sense
+C26-0837 | MINOR | 쉬 = easily, not "quickly" | Jisu easily succeeded at the task that I had given up on because it was too hard.
+C26-0854 | MINOR | 딱히 here = pitifully (look at with pity), not "particularly" | Nobody looked upon him with pity.
+C26-0880 | MINOR | 아줌마 = middle-aged woman, not "auntie" | Since I was young, I have only ever played middle-aged woman roles.
+C26-0969 | MINOR | 노리다 = glare menacingly; "sharp eye on" loses hostility | Minjun walked past Jisu, whom he usually regards as an enemy, glaring at her.
+C26-0975 | GLOSS | 유지 = local notable; "persuasive person" is wrong | local notable; community leader
+C26-1000 | GLOSS | 기지 = military base, not "station" | base; military base
+C26-0965 | UNSURE | gloss adds "female entertainers" not in 뜻 (high-class restaurant)
+END C26 (checked 1000 rows)

@@ -1,0 +1,80 @@
+C27-0008 | GLOSS | 탁 is a sudden hard hit/bump sound, not just a slap | with a thud; smack
+C27-0030 | MINOR | 회장 = chairman, not president | Seungkyu's mother was elected chairman of our school's parents' association.
+C27-0034 | GLOSS | 개시 here = starting business/trading, not creating a market | opening for business; start of trading
+C27-0040 | MINOR | 언니 of Jisu = her older sister, not "an" | Jisu coveted her older sister's new shoes, so she took them and wore them.
+C27-0047 | GLOSS | 정작 noun = the real/important thing, not "fact" | the real thing; the point
+C27-0059 | MINOR | 지상 = supreme, not "earthly" | While dating Jisu, I felt that this was truly the supreme, ultimate love.
+C27-0077 | MINOR | 그런지 (perhaps because) dropped | Grandfather, perhaps because he was a former actor, is still handsome.
+C27-0083 | GLOSS | 당 here = "this/the present"; "something spoken" wrong | this; the present
+C27-0089 | MAJOR | 종 per 뜻 = seed, not species | I brought back rare plant seeds from abroad.
+C27-0089 | GLOSS | 종 sense here is seed | seed
+C27-0022 | UNSURE | 대사 as "issue" vs big undertaking; 경제 위기 as 대사 odd
+C27-0009 | UNSURE | 죽을 채우다: whether set of ten plates exactly as translated
+C27-0079 | UNSURE | 전력 = past career; "record of being active as singer" wording
+C27-0092 | UNSURE | 사면 for drunk driving; "amnesty measure" fine? meaning of restoration of licence
+C27-0113 | UNSURE | 연 = per year vs total; "won" added to 500조 외화
+C27-0119 | MINOR | 해외로 파병된 modifies 삼촌; garbled order | Jisu wept when she heard the news that her uncle, who had been sent overseas, was killed in action.
+C27-0145 | GLOSS | 토 is a particle/ending, not "suffix" | particle (postposition or ending)
+C27-0162 | MINOR | 테 = band/hoop tied around, not "frame" | We put a band around the product, whose glue had not dried yet, and kept it until it dried.
+C27-0162 | GLOSS | 테 = band tied round an object | hoop; band
+C27-0158 | UNSURE | 축 = written prayer read at rites; "prayer scroll" acceptable?
+C27-0103 | UNSURE | 마음이 턱 놓였다 rendering of 턱 (sudden relief)
+C27-0107 | UNSURE | 지우다 + 뜬눈으로: "wide awake" and 귀가하지 않은 tense
+C27-0204 | UNSURE | 억울했던지 guess ending dropped; 치 떨리는 sense (teeth-gnashing anger)
+C27-0213 | GLOSS | "assemblyman" gendered/wrong rendering of 의원 | member of an assembly; lawmaker
+C27-0247 | UNSURE | 하사 rendered "staff sergeant"; Korean lowest NCO, usually sergeant
+C27-0279 | MINOR | 일병 = private first class | Private First Class Kim, a radio operator, handles radio communication within the unit.
+C27-0285 | MINOR | 술 rendered "beer"; Korean gives only liquor | On days when he had downed a big bowl of liquor, he told the same story every time, which wore people out.
+C27-0292 | MINOR | "Dear" added; 임자 is a plain "you" | You, too, will grow old with the years, just as I have.
+C27-0214 | UNSURE | 국장 as "director" vs bureau chief
+C27-0221 | UNSURE | "they" used for 승규, who is house-convention he
+C27-0316 | MINOR | "hanging lonely" garbled; 달랑 = dangling | Only a few leaves were left dangling on the branch.
+C27-0316 | GLOSS | 달랑 = dangling; "feebly" wrong | dangling; swinging lightly
+C27-0318 | UNSURE | 괜찮은 셈 = counts as okay; "as good as it gets" may overstate
+C27-0340 | MINOR | 성악가 = vocalist, "opera" added | Jisu, who was born with a fine voice, became a classical vocalist.
+C27-0349 | UNSURE | 영감 as honorific for high status; "elderly gentleman" added?
+C27-0360 | MINOR | 노인 has no sex | The elderly person hosted a banquet and treated the guests.
+C27-0364 | GLOSS | 기수 = nose of aircraft; "nose cone" too specific | nose (of an aircraft)
+C27-0373 | GLOSS | 조정 here = royal court, not "administrative court" | royal court; the government of a monarch
+C27-0381 | MINOR | 공사 = minister (diplomatic rank), "legation counselor" wrong | I was dispatched as minister to the Korean embassy in Japan.
+C27-0400 | MINOR | "the father's" should be his father's | Minjun carried on his father's trade and took up firing pottery.
+C27-0327 | UNSURE | 경감 rank rendered "senior inspector"
+C27-0306 | UNSURE | 이모 해산: "Aunt's first child was delivered" voice and aunt kin
+C27-0446 | MINOR | 반나절 = several hours, not "half a day" | We walked straight for several hours from dawn and finally managed to reach the destination.
+C27-0448 | GLOSS | 정찰 here = price tag, not "fixed price" | price tag; fixed price (marked on tag)
+C27-0401 | UNSURE | 고소를 당하다: "reported" vs formally charged/sued by victim
+C27-0441 | UNSURE | 철조망 가시 = barbs of barbed wire; "barbed wire of the fence" blurred
+C27-0426 | UNSURE | 일기로 생을 마감: "life ended" acceptable for died at forty?
+C27-0505 | MINOR | "his" invented; 김 씨 sex not given | Kim and friends gathered to discuss a destination for the summer vacation trip.
+C27-0522 | MINOR | 키 = winnowing basket/tray, not sieve | The farmer put the sesame seeds, husks half peeled, into a winnowing basket and shook them.
+C27-0533 | UNSURE | 고물 回중시계: "junk" vs old pocket watch
+C27-0546 | UNSURE | 사각 sound of cutting grass; "crunching" may be wrong sound
+C27-0559 | GLOSS | 보수 here = conservatism, not "conservation" | conservatism; being conservative
+C27-0586 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The man took the seat of honor and put on airs.
+C27-0521 | UNSURE | 까불다 gloss "boast" vs actual act cheeky; 친척 형 rendering
+C27-0603 | MINOR | 이 학년 = second year, not "this school year" | I lacked the required number of attendance days, so I had to repeat second year.
+C27-0689 | MINOR | garbled "crown prince's highness" | The official bid farewell to His Highness the Crown Prince and left the palace.
+C27-0697 | GLOSS | 물리다 here = make hold in mouth, not "be bitten" | put in the mouth; make hold between teeth or lips
+C27-0640 | UNSURE | 손을 빌며 = pleading with palms together; "rubbed their hands"
+C27-0651 | UNSURE | 혼수 sense deep sleep vs "coma" in translation
+C27-0683 | UNSURE | 여차하면 굶어야 했다 tense/modality of 여차하다
+C27-0795 | MAJOR | 감사원 here = an auditor (person, per 뜻), not the Board | It came to light that an auditor who should have uncovered corruption had instead taken bribes from corrupt officials and manipulated the audit results.
+C27-0771 | UNSURE | 간구하다 gloss "beg" vs pray for success in 승규 sentence
+C27-0775 | UNSURE | 간사를 부리다 + 이사 = director; "acted as if they would" rendering
+C27-0723 | UNSURE | 가교 공사 gloss "bridging"; "bridge construction" ok?
+C27-0813 | MINOR | 강건한 생활 자세 = steadfast attitude to life, "strong lifestyle" garbled | Jisu has a steadfast attitude toward life and a fine character, so her relationships with people are smooth.
+C27-0820 | MINOR | 강매를 하는 바람에: they forced sales; "tricked into sales" garbled | Because vendors at the tourist spot pushed forced sales on us, we spent money needlessly.
+C27-0824 | MINOR | 강박적 per 뜻 = coercive, not "obsessive" | Unable to resist my parents' coercive demands, I reluctantly went on to medical school.
+C27-0825 | MINOR | 강박적 per 뜻 = coercive, not "obsessive" | The company president always gave unilateral orders to employees and showed a coercive attitude.
+C27-0839 | GLOSS | 강판 = pitcher pulled from game, not "substitution" | removal of a pitcher from the game
+C27-0842 | MAJOR | 강하 = rivers and streams; "Jianghe" is untranslated | Water flows through rivers and streams into the sea.
+C27-0802 | UNSURE | 감수 = supervising/editorial review; "review of experts" fine?
+C27-0845 | UNSURE | 강호 "powerful teams with long traditions" sense check
+C27-0913 | UNSURE | 거사 sense: "assassination" added; gloss says rebellion; 안중근 context
+C27-0946 | MINOR | 마음의 결이 곱다 = a fine, gentle nature; "fine-grained heart" garbled | Jisu is a person with a truly fine and gentle nature.
+C27-0964 | MINOR | 노인 has no stated sex | The elderly person clicked their tongue as they watched a man who talked back without any propriety.
+C27-0986 | GLOSS | 고가 here = elevated/aerial (ladder), not "overpass" | elevated; aerial (installed high above)
+C27-0999 | MINOR | 반나절 = several hours, not "half a day"; ridges not furrows | The farmer spent several hours planting crops in three ridges.
+C27-0909 | UNSURE | 거금 이백 년 전: "about" added; gloss "ago"
+C27-0919 | UNSURE | 건건이 "helped with everything" vs helped in each matter
+END C27 (checked 1000 rows)
