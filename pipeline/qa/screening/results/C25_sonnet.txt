@@ -1,0 +1,62 @@
+C25-0001 | MINOR | 귀를 씻는 호쾌한 물소리 garbled; 호쾌한 (hearty) lost | The poet struggled to put into words the exhilarating, ear-cleansing sound of the water.
+C25-0012 | GLOSS | 호피 is tiger skin only, not leopard | tiger skin; tiger fur
+C25-0066 | UNSURE | 남편은: "My husband" possessive not in Korean
+C25-0069 | MINOR | 혼신의 연기 = all-out performance, not "whole-body"; 주인공 not "actor" | The main character gave an all-out performance, sparing no effort.
+C25-0070 | MINOR | 두고 = while engaged; "left the man" overstates | My older sister fell in love with someone else while engaged to another man.
+C25-0087 | UNSURE | 혼탁 rendered "pollution"; turbidity/cloudiness sense
+C25-0091 | GLOSS | 혼합물 is a mixture, not composite | mixture
+C25-0092 | MINOR | 아저씨 = middle-aged man, not kin "Uncle" | The man mixed soil with compost and spread it over the field.
+C25-0108 | MINOR | 맏이는 아내와: "eldest child ... a spouse ... their" hides he/wife | The eldest son lived with his wife and looked after his widowed mother.
+C25-0115 | GLOSS | 홀짝이다 = drink little by little; guzzle wrong | sip; drink in small sips
+C25-0116 | MAJOR | 홀짝하다 per 뜻 = drink down in one gulp, not sip | Seung-gyu poured liquor into a paper cup and downed it in one gulp.
+C25-0130 | UNSURE | 홍당무 뜻 says radish but sentence translated carrot
+C25-0131 | GLOSS | gloss contains pasted definition text; should be short | fulling club; wooden laundry-beating stick
+C25-0140 | GLOSS | 홍일점 is not "single red dot"; the only woman among men | the only woman among men; the one standout
+C25-0140 | UNSURE | sentence 홍일점 for a 공격수: "only woman" vs 뜻 standing out
+C25-0162 | GLOSS | gloss truncated mid-word by pasted text | money paid to a gisaeng or prostitute
+C25-0170 | GLOSS | 화류계 = world of bar/entertainment women, not just prostitution | the entertainment/nightlife world (of bar hostesses)
+C25-0209 | MINOR | 화친 = friendly relations; "peace treaty" is added | The two countries broke their amity and went to war.
+C25-0235 | GLOSS | 확성기 is a loudspeaker/megaphone, not "speaker" | loudspeaker; megaphone
+C25-0238 | MAJOR | 확실시하다 = regard as certain, not "make certain" | Our school's board regarded the current president's re-appointment as certain.
+C25-0238 | GLOSS | 확실시하다 = regard as certain, not make certain/clear | regard as certain; take for granted
+C25-0269 | UNSURE | 환기되다 per 뜻 = be aroused, but sentence/translation is "refreshed atmosphere"
+C25-0314 | MINOR | 활개 = arms and legs (limbs); "arms" only | Seung-gyu lay down with his arms and legs spread wide and fell asleep.
+C25-0322 | MINOR | 자녀들/부모님: "My children... my parents'" possessive not in Korean | The children gave great vitality to their parents' lives.
+C25-0325 | MINOR | 활보하다 = stride boldly, not "stroll" | Yu-min, feeling the spring air, strode about the campus to the fullest.
+C25-0336 | GLOSS | 활용도 = degree of utilization, not usability | degree of utilization; use
+C25-0376 | GLOSS | "Mongoloid" is offensive; 황인종 = yellow race | East Asian person; yellow race (dated)
+C25-0376 | MINOR | "Mongoloid" offensive term for 황인종 | I suffered discrimination as an Asian and went through hard years of study in America.
+C25-0377 | GLOSS | 황토 is yellowish loess earth, not red clay | yellow earth; loess
+C25-0378 | GLOSS | 황토색 = yellowish brown, not red clay/red brown | ochre; yellowish brown
+C25-0378 | MINOR | 황토색 = yellowish-brown, not "red-clay brown" | the river water ran muddy and turned yellowish brown.
+C25-0379 | GLOSS | 황톳길 = road of yellowish-dark earth, not red clay | yellow-earth road
+C25-0453 | GLOSS | 회장단 = group of chairman and vice-chairmen, not "senior management" | executive group of chairperson and vice-chairpersons
+C25-0465 | GLOSS | 회칙 = club/association bylaws, not "law" | bylaws; club rules
+C25-0474 | UNSURE | 뜻 says sailing via several places; English says "return flight"
+C25-0475 | UNSURE | 뜻 says sailing via several places; English says "sailing back"
+C25-0494 | GLOSS | 횡단로 = path for crossing a road, not "shortcut" | crosswalk; path across a road
+C25-0507 | MAJOR | 사장 = company president, not "boss" | Workers under a high-handed company president did not even receive their wages.
+C25-0512 | GLOSS | 효모 = yeast, not leaven | yeast
+C25-0542 | GLOSS | typo "larnyx" | voice box; larynx
+C25-0545 | MINOR | 후드득 = popping/sputtering of roasting beans; "pitter-patter" misleads | From the kitchen came the popping sound of beans roasting, along with a savory smell.
+C25-0546 | MINOR | 후드득후드득 = loud popping/sputtering; "pitter-patter" misleads | When oil was added and the beans were roasted, a loud sputtering sound arose.
+C25-0552 | MINOR | 후려갈기다 = strike very hard; "slapped" loses force | Angry, I struck the man hard across the cheek.
+C25-0573 | MINOR | 후사하다 = reward generously; "repaid" loses sense | I generously rewarded the person who saved my life.
+C25-0590 | MINOR | 후일담 = story of what happened afterward, not behind-the-scenes | I casually asked a friend what had become of the couple after their marriage.
+C25-0590 | GLOSS | "behind-the-scene story" wrong for 후일담 (afterward story) | epilogue; sequel story; what happened afterward
+C25-0638 | MINOR | 단숨에 훌쩍였다 = downed in one gulp; "sipped" contradicts | That man, saying he was thirsty, downed a cold coffee in one gulp.
+C25-0648 | UNSURE | gloss/뜻 say slander but English says "interference"; which sense is intended
+C25-0649 | UNSURE | gloss/뜻 say slander but English says "obstruct the work"
+C25-0652 | GLOSS | typo "vancant" | empty; vacant
+C25-0665 | GLOSS | 휘둘리다 = be shaken about; wielded/brandished are wrong | be shaken about; be buffeted
+C25-0708 | GLOSS | 휴머니즘 = humanism, not humanitarianism | humanism
+C25-0777 | GLOSS | "Negroid" is offensive/outdated | Black people; the black race
+C25-0799 | MINOR | 약속이 있는지 = as if he had an appointment (guess), not purpose | Seung-gyu kept glancing at his wristwatch, as if he had an appointment.
+C25-0864 | MINOR | 김 씨 = "Kim" (surname + ssi), not "Mr. Kim" | Excessive drug inhalation led Kim to his death.
+C25-0892 | MINOR | 김 사장 title dropped: "Kim's business" | President Kim's business prospered so greatly that it expanded to several branches.
+C25-0916 | MINOR | 아저씨 = a man/mister, not kin "Uncle" | The man was not much help, but he was generous in his own way.
+C25-0934 | MINOR | 희생양 = sacrificial lamb offered at a rite; "scapegoat" is a different sense | The sacrificial lamb placed on the altar suddenly ran away.
+C25-0934 | GLOSS | 희생양 = sheep offered as sacrifice, not "sacrifice" | sacrificial lamb
+C25-0938 | MINOR | 아저씨 = a man/mister, not kin "Uncle" | The man diluted strong liquor with water and drank it.
+C25-0893 | UNSURE | 흥행 sentence: "box-office production" rendering of 흥행의 형태를 갖추었다
+END C25 (checked 1000 rows)
