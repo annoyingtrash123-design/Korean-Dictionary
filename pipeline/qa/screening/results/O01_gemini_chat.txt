@@ -1,0 +1,82 @@
+C04-0207 | GLOSS | "old folks" misses the organizational faction sense | older faction; veteran faction
+C04-0554 | MAJOR | Past counterfactual "could have won" mismatches non-past "승리할 수 있다" | If Coach Kim had coached, our team could easily win this game.
+C04-0690 | MAJOR | "while she was still warm" misreads 단김에 (while boiler heat was still warm) | Yumin turned on the boiler and took a quick shower while the heat had not cooled.
+C04-0863 | MAJOR | Omits 답례 ("in return") | The president waved continuously in return while receiving greetings from one person after another.
+C04-0951 | GLOSS | Adverb defined as an imperative verb phrase | in short; to get to the point; on earth
+C05-0010 | MAJOR | Replaces 어머니 ("Mother") with "She" | Mother knits with bamboo knitting needles.
+C05-0100 | MAJOR | "embarrassing" misreads 당황스럽다 ("flustering/disconcerting") | I found my in-laws' unpredictable visits flustering.
+C05-0228 | MAJOR | Omits the headword 덜커덩덜커덩했다 ("rattled/clattered") | The signboard rattled in the wind as if it were about to fall.
+C05-0436 | GLOSS | "inference" is inaccurate for 도출 (deriving a conclusion or solution) | derivation; drawing out
+C05-0607 | MINOR | Unnatural rendering "as a cohabiting group" for 동거 생활 | When we attended university together, we lived together.
+C05-0617 | MINOR | Invents gender ("My husband") for gender-neutral 우리 부부 | My spouse and I have shared joys and sorrows for twenty years.
+C05-0773 | MINOR | Invents gender ("his") for gender-neutral 아이 ("the child") | The child looked at their father in a rude way and scoffed.
+C05-0883 | MAJOR | Replaces 아저씨 ("the man") with "He" and misreads 둥치까지 ("down to the base") | The man cut the tree down to the base of its trunk to make a raft.
+C06-0036 | MINOR | Literal "refreshing goal" misrenders 시원한 득점포 ("thrilling/crisp goal") | Our team's striker fired a thrilling goal that shook the opposing team's net.
+C06-0054 | MAJOR | Adds "well" ("could not sleep well" vs. 잠을 잘 수가 없었다 "could not sleep") | Ji-su went camping in the mountains, but mosquitoes were swarming, so she could not sleep.
+C06-0220 | MAJOR | "Following their parents' advice" misreads 부모님의 충고에 ("In response to their parents' advice") | In response to their parents' advice, the child argued vociferously for their own opinion.
+C06-0574 | MAJOR | "cannot help but respect" misreads -아/어 마지않다 ("deeply/sincerely respect") | Admiral Yi Sun-sin is a hero whom Koreans deeply respect.
+C06-0594 | MAJOR | Replaces 한 남자가 ("a man") with "He" | A man stood in a dead-end spot blocked off by a large wall.
+C06-0638 | MINOR | Adds volition ("let... expire") not in 계약이 만료한 후에 ("after... expired") | Kim, a popular entertainer, signed with another agency after their exclusive contract with their agency expired.
+C06-0645 | GLOSS | "generous; enough" misleads for 만만하다 ("full; brimming") | full; brimming; abundant
+C06-0802 | MINOR | "fled" misses the political exile sense of 망명하다 | As Japanese repression of the independence movement grew severe, he went into exile in China.
+C06-0941 | MINOR | "stuffy" misses the acrid/irritating sense of 매캐하다 | When I entered the basement, acrid dust swirled hazily in the air.
+C07-0091 | MINOR | "consistent" misreads 면면한 ("unbroken/continuous across generations") | The craftsmen's unbroken skill cannot be imitated by anyone.
+C07-0256 | MAJOR | Misreads 그가 as the plotter ("by that person") instead of the accused (Kim) | Representative Kim claimed it was a slanderous fabrication that he had received illegal political funds.
+C07-0330 | MAJOR | Misreads 사찰 ("inspection tour") as "temple" | The king, who went out on an inspection tour, witnessed the difficult realities of the people and his heart ached.
+C07-0377 | MAJOR | Invents "the pastor" as subject of 목회했던 instead of "we" | We once visited the church where we had pastored for several years.
+C07-0519 | MINOR | "manageable" misreads 무난하다 ("easily achievable/smooth") for growth target | Experts expect economic growth in the second half to reach seven percent without difficulty.
+C07-0897 | MINOR | Adds "behind him" not in 뒤로 물러앉았다 ("moved back and sat down") | I gave my seat to Seungkyu and moved back to sit down.
+C08-0080 | MAJOR | "her younger sibling" makes 동생 Mom's sibling instead of the speaker's | Mom gave a doubtful look and grilled my younger sibling.
+C08-0089 | MINOR | "caught a cold" misrenders 몸살에 걸렸다 ("came down with body aches") | Seunggyu felt a slight fever and chills, and then came down with body aches.
+C08-0660 | MAJOR | Translates 싹 ("buds/shoots") as "seeds" | A tree absorbs nutrients from the ground, giving its shoots the strength to sprout.
+C08-0720 | MINOR | Ungrammatical noun "their domineering" for 발호 ("acting domineeringly/abusing power") | The king strictly governed his subjects to prevent them from acting domineeringly.
+C09-0263 | MINOR | "momentum" misreads 기세 ("formidable presence/aura") | People, overwhelmed by Chair Kim's formidable presence, dared not approach carelessly.
+C09-0317 | MAJOR | "they had bought as a gift" reverses giver/receiver for 선물로 사온 책 | The teacher would smile with a light grin even at a single book brought as a gift.
+C10-0462 | MAJOR | Adds "forty-year-old", misreading this sense of 불혹 ("unswayed by temptation") | He has a spirit unswayed by temptation, not easily beguiled by most things.
+C10-0950 | MAJOR | Omits the headword 사사로이 ("privately/personally") and substitutes "generously" | He privately treated the employees who had worked overnight for several days to dinner.
+C11-0414 | GLOSS | "communicate" misleads for 마음이나 뜻이 서로 통하다 | understand each other; be on the same wavelength; have in common
+C11-0497 | MAJOR | "pouted" uses the wrong sense of 샐쭉거리다 (뜻: twitching mouth as if smiling) | I watched the baby for a long time because their mouth, twitching into a little smile, was so cute.
+C11-0601 | GLOSS | "life cycle" is biological, not cultural history of daily life | history of everyday life; social history
+C11-0906 | MINOR | "slanting" misreads 설핏 ("dimly/faintly") | The two always drink tea in the late afternoon, when the fading sunlight shines by the window.
+C12-0077 | MAJOR | Weakens 세뇌하였다 ("brainwashed") to "told" | I brainwashed myself into believing I could accomplish it even in difficult situations.
+C12-0094 | MINOR | Awkward rendering "through which everything could be seen" for 속이 훤히 들여다보이는 ("sheer") | A man was wearing a sheer fine-ramie jeogori.
+C12-0158 | MINOR | "bad food" is overly literal for 불량 식품 ("substandard/unsafe food") | The district office launched a crackdown to eradicate substandard food.
+C12-0188 | MAJOR | Translates 앞집 ("the house across the way") as "the house next door" | It seemed the people in the house across the way had just moved in, as I heard noisy sounds of people bustling back and forth.
+C12-0311 | MAJOR | Translates 회장단 ("the executive officers") as "council members" | We demand the convening of the steering committee to elect next year's executive officers.
+C12-0319 | MINOR | Bare "a junior" is ambiguous for 후배 ("a junior colleague/alumnus") | My father pleaded with a junior colleague to find me a job.
+C12-0377 | MAJOR | Misreads idiom 꿩 먹고 알 먹기 ("killing two birds with one stone") | To put it in colloquial terms, this situation is a case of killing two birds with one stone.
+C12-0452 | MAJOR | "where four people lived" misreads 네 식구만 살던 ("their family of four") | That person planned to sell the house where just their family of four had lived and move the whole family to the main family home in the countryside.
+C12-0525 | MAJOR | Translates 송화 ("pine blossoms", per 뜻: 소나무의 꽃) as "pine pollen" | In May, yellow pine blossoms bloom on the pine trees.
+C12-0586 | MINOR | Literal "retake academy" is unclear for 재수 학원 ("college-exam retake cram school") | As university enrollment quotas dropped sharply last year, the number of students at college-exam retake cram schools increased greatly this year.
+C12-0633 | MINOR | "plain-looking" misreads 수더분하게 생긴 ("genial-looking/easygoing-looking") | A genial-looking country woman smiled simply and offered a handful of corn.
+C12-0749 | MINOR | "removed" misses the sense of 수습되다 ("gathered up/collected together", per 뜻) | The valuable treasures were probably secretly gathered up by grave robbers.
+C12-0838 | MAJOR | Distorts syntax of 뇌졸중 초기 증세를 보였다 ("showed early symptoms of a stroke") | He showed early symptoms of a stroke, in which blood clots and blood vessels contract.
+C12-0972 | MINOR | Past tense "fluttered" mismatches present-tense 살랑인다 ("flutters") | The hem of the woman's skirt flutters in the gentle breeze.
+C13-0014 | MINOR | "I could not breathe" flattens 숨통이 터질 것만 같았다 ("my windpipe would burst") | I felt as if my chest were blocked and my windpipe were about to burst.
+C13-0033 | MAJOR | Misreads adverb 도로 ("back") as noun 도로 ("road") | I was walking through the forest when the forest path ended, so I had to come back out.
+C13-0035 | MINOR | "playground" is misleading for 운동장 ("sports field/track") | I ran at a leisurely pace on the sports field.
+C13-0203 | MINOR | Present perfect "has excelled" clashes with past historical context | He excelled at poetry and prose from childhood, and at a young age passed the civil service exam at the top of his class.
+C13-0257 | MAJOR | Translates typo 밥도 없지 않고 (for 먹지 않고, "not eating") as eating | My daughter protested to her mother, refusing even to eat, demanding to be sent abroad to study.
+C13-0431 | MAJOR | Adds "and hair they had received from their parents" not in Korean | Scholars of Joseon treasured their bodies, so they did not even cut their hair.
+C13-0661 | MINOR | Word-for-word "neat, with no burden" misrenders 쌈박하고 부담이 없다 ("clean and light") | This restaurant does not use chemical seasonings, so its food tastes clean and light.
+C14-0489 | MAJOR | "hanging around" misses this sense of 얼쩡대다 (뜻: flattering/fawning over) | There are always people fawning over those who hold power.
+C15-0051 | MAJOR | "her knees had gone weak" misreads literal 오금이 저려서 ("backs of her knees ached") | Grandmother said the backs of her knees were aching so much she could not get up.
+C15-0385 | MAJOR | Translates 왕방울 ("large bell", per 뜻: 크기가 큰 방울) as "large pompom" | Jisu went out on a cold winter day wearing a hat with a large bell on it.
+C15-0701 | MINOR | Adds "several times" from figurative sense of 우려먹다 ("steep/extract") | Jisu, who is frail, carefully boiled and steeped a restorative herbal medicine to drink.
+C16-0086 | MINOR | Present tense "can't digest" mismatches past-tense 소화가 되지 않았다 ("couldn't digest") | Whenever I drank alcohol, stomach acid would reflux into my esophagus and my food wouldn't digest.
+C16-0602 | MAJOR | "slanderous allegations against the party leader" reverses target in 당 대표 음해 의혹 | A civic group demanded an investigation into allegations of a smear campaign against the party leader.
+C16-0932 | MAJOR | "leave a faraway foreign land" reverses direction for 이역만리를 떠나서 | Jisu resolved to leave for a faraway foreign land and begin a new life.
+C17-0202 | MAJOR | "a list of papers" uses wrong sense of 일람 (뜻: 한 번 죽 훑어봄) | After looking over the papers related to the topic, we classified them by type.
+C17-0528 | MAJOR | Translates 자맥질 ("paddling/bobbing in water", per 뜻) as "dive" | For Jisu, who cannot even paddle in the water, let alone swim, water play is not enjoyable at all.
+C18-0512 | MINOR | Translates 그 ("he") as "They" (violating rule that 그 must be "he") | He too followed in the footsteps of his predecessor, the former section chief, by accepting bribes, and was fired after it came to light.
+C19-0166 | MINOR | Adds "cheap" not present in 조악한 물건들 ("poor-quality/shoddy goods") | Mother scolded me for bringing home a pile of shoddy, poor-quality goods.
+C19-0279 | MINOR | "humble writing" misapplies self-deprecating register to criticize a newspaper's poor articles | This newspaper has only poor articles, so there is nothing worth reading.
+C19-0317 | MINOR | Invents gender ("Mr.") for gender-neutral 김 씨 | When war broke out in the country, Kim went to the war front as a civilian attached to the military.
+C19-0444 | MAJOR | Translates 주간지 ("weekly newspaper", per 뜻) as "weekly magazine" | The weekly newspaper published by our newspaper company has fewer readers than the daily paper.
+C19-0461 | MINOR | Literal "worked outwardly" misrenders 대외적으로 노력하며 ("made diplomatic/external efforts") | To restore national sovereignty, they made diplomatic efforts abroad and strove for independence.
+C19-0516 | MINOR | Literal "from the morning" misrenders 아침부터 일찍 ("early in the morning") | Yumin, who is on weekly duty this week, came to work early in the morning.
+C19-0535 | MAJOR | "hastily" misreads 주섬주섬 ("one by one / gathering scattered items") | I gathered the books on the desk one by one and put them into my bag.
+C19-0625 | MAJOR | "chief editorialist" misreads this sense of 주필 (뜻: 편집을 책임지는 사람, "editor-in-chief") | Managing Editor Kim was well known as the editor-in-chief of the weekly magazine.
+C19-0747 | MINOR | Omits "medium-sized" in 중소 국가 ("small- or medium-sized nation") | In terms of size, that country is a small- or medium-sized nation, yet it is economically wealthy.
+C19-0871 | MAJOR | "distillery" implies liquor production; 증류 공장 here is a "distillation plant" | At a distillation plant, fragrant raw materials are extracted from flower petals to make perfume.
+END O01 (checked 500 rows)
