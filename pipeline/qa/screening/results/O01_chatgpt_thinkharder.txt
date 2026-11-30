@@ -1,0 +1,64 @@
+# ChatGPT, first paste (owner: Think Harder; ran 2m46s)
+C04-0037 | GLOSS | 너스레 means glib, witty banter, not merely idle talk | glib banter; witty chatter
+C04-0248 | GLOSS | 녹취 means recording and documenting speech, not necessarily transcribing it | audio recording; recording a conversation
+C04-0451 | GLOSS | 눈뜬장님 describes someone unable to see despite having their eyes open | someone blind despite having their eyes open
+C04-0455 | MAJOR | 눈물겨운 means moving or heart-rending, not merely painstaking | After four years of moving, tearful effort, the athletes won gold medals at the Olympics.
+C04-0480 | MAJOR | 눈칫밥 means eating while being conscious of others' disapproval, not grudgingly offered meals | He spent his youth doing odd jobs for other households and eating while constantly having to watch others' reactions.
+C04-0527 | GLOSS | 늠름하다 describes dignified, stalwart bearing, not exclusively manliness | dignified; stalwart; imposing
+C04-0542 | MAJOR | 능사 means one's forte or something one does well, not one's sole purpose | Ji-su's mother considers boasting about her studious daughter to be her forte.
+C04-0542 | GLOSS | 능사 means something one is well suited to doing | forte; one's strong suit
+C04-0554 | MAJOR | Korean expresses a hypothetical coaching situation, not a completed past victory | If Coach Kim were coaching, our team could surely win this game.
+C04-0690 | MAJOR | 단김에 means while the heat or momentum lasts, not while Yumin herself is warm | Yumin turned on the boiler and promptly took a shower while the water was still hot.
+C04-0727 | MAJOR | Definition concerns blocked water flow, not interruption of household water supply | Excessive development has reduced the river's water volume, and there are now many days when its flow stops completely.
+C04-0801 | MAJOR | 달그림자 is the moon's reflection in water, not its shadow | The moon's reflection on the water also rippled when the wind blew and waves rose.
+C04-0801 | GLOSS | Dictionary definition specifically identifies the moon's reflection in water | reflection of the moon on water
+C04-0951 | GLOSS | 대관절 is an interrogative expression meaning what on earth, not come to the point | what on earth; in the world
+C05-0228 | MAJOR | 덜커덩덜커덩하다 specifically describes repeated rattling or clattering sounds | The signboard rattled repeatedly in the wind as though it might fall at any moment.
+C05-0817 | GLOSS | 두런두런 describes quiet conversation among several people, not necessarily affectionate whispers | quiet murmuring conversation; low-voiced chatting
+C06-0008 | GLOSS | 드문드문 also describes things appearing sparsely or here and there | sparsely; here and there; occasionally
+C06-0083 | MAJOR | 들썩들썩 means repeatedly moving up and down, not back and forth | There was an earthquake so strong that the bookshelves shook up and down.
+C06-0267 | MAJOR | 땅굴 means an underground tunnel, not a natural limestone cave | An underground limestone tunnel tens of thousands of years old was discovered in that region.
+C06-0941 | MAJOR | 매캐하다 describes an irritating, acrid smell, not merely stuffiness | When I entered the basement, acrid dust filled the air in a hazy cloud.
+C07-0093 | MAJOR | 면모 means outward appearance here, not personal qualities | Seung-gyu was captivated by her outstanding appearance and could not help exclaiming in admiration.
+C07-0613 | MAJOR | 무쌍하게 means extraordinarily or tremendously, not in countless ways | As we grow older, fashion changes tremendously, making it difficult to keep up.
+C08-0080 | MAJOR | 미심쩍은 얼굴 means a doubtful or uneasy expression, not a suspicious-looking face | Mom looked doubtful as she questioned her younger sibling.
+C08-0462 | MAJOR | 반말지거리 implies disrespectful, rude speech, not merely informal speech | Grandfather, furious at the young boy's disrespectful remarks, shouted at him.
+C08-0660 | MAJOR | The Korean subject gaining the ability to sprout is the tree's shoots, not its seeds | The tree absorbs nutrients from the soil, gaining the strength to send out new shoots.
+C09-0812 | MAJOR | 봉인하다 involves sealing with a stamped seal, not merely applying seal ink | Teacher Kim stamped the letter with a red seal, firmly sealed it, and mailed it.
+C09-0823 | GLOSS | 부가세 specifically means value-added tax, not a generic surtax | value-added tax (VAT)
+C10-0462 | MAJOR | 불혹 refers to freedom from temptation, not an unswayable forty-year-old | He has a resolute spirit that is not swayed by ordinary temptations.
+C11-0559 | MAJOR | 생새우 means raw, uncooked shrimp; being alive is not specified | Mother likes eating fresh raw shrimp dipped in vinegared red pepper sauce.
+C11-0767 | GLOSS | 선량 refers to an elected representative, particularly a legislator | elected representative; legislator
+C11-0906 | MAJOR | 설핏 describes fading sunlight, not sunlight shining at an angle | The two always drink tea in the late afternoon, when the sunlight has begun to fade at the window.
+C11-0956 | MAJOR | 성녀 means a wise and virtuous woman, not necessarily a religious saint | Every aspect of her behaviour was that of a wise and virtuous woman worthy of emulation.
+C12-0158 | MAJOR | 불량 식품 means substandard or unsafe food, not simply bad-tasting food | The district office launched a crackdown to eliminate unsafe food products.
+C12-0390 | GLOSS | 속사포 is a rapid-firing cannon or gun, not a rapid firer | rapid-fire gun; rapid-firing cannon
+C12-0525 | MAJOR | 송화 refers to pine flowers; pollen itself does not bloom | In May, yellow pine flowers bloom on the pine trees.
+C12-0749 | MAJOR | 수습되다 means scattered possessions are collected and put in order, not removed | The valuable treasures were most likely secretly collected and gathered by grave robbers.
+C12-0987 | MAJOR | Korean definition describes tag, where one person chases and catches others, not hide-and-seek | Children in the neighborhood were playing tag in the alley.
+C12-0987 | GLOSS | The definition describes a chasing-and-catching game rather than a hiding game | tag; a chasing game
+C13-0716 | MAJOR | 쑥밭 specifically means a field overgrown with mugwort, not generic wasteland | The farmer cultivated the abandoned mugwort field and turned it into useful farmland.
+C13-0940 | GLOSS | 안치소 means a place for safely keeping something; morgue is contextual | storage place; repository
+C14-0403 | GLOSS | 어학 means language studies, not specifically the academic discipline of linguistics | language studies; language learning
+C14-0403 | MAJOR | 어학과 문학 means language studies and literature, not necessarily linguistics | When I studied English literature at university, I took both language studies and literature courses.
+C14-0489 | MAJOR | 얼쩡대다 includes flattering and cunningly ingratiating oneself, not merely hanging around | People who flatter and ingratiate themselves are always hanging around those in positions of power.
+C15-0051 | MAJOR | 오금 refers specifically to the hollow behind the knee, which was numb or tingling | Grandmother said the backs of her knees were tingling so badly that she could not stand up.
+C16-0338 | MAJOR | Translation reverses the relationship between milk and dairy products | I get a stomachache even from dairy products, not to mention milk.
+C16-0932 | MAJOR | 이역만리를 떠나다 means depart for a distant foreign land, not leave one | Jisu decided to go to a faraway foreign land and start a new life.
+C17-0202 | MAJOR | 일람 means surveying or scanning papers, not reviewing a list of papers | After surveying the papers related to the topic, we classified them by type.
+C17-0247 | GLOSS | 일삼다 means to make a habit of doing something or engage in it regularly | make a habit of; engage in regularly
+C18-0131 | MAJOR | Translation incorrectly equates the actor with the indispensable role | Although the actor played a supporting role, they came to be recognized as indispensable to the drama.
+C18-0373 | MAJOR | 전도사 is an evangelist who spreads Protestant teachings, not necessarily an assistant pastor | I met the evangelist and began attending church.
+C18-0373 | GLOSS | 전도사 specifically describes someone responsible for spreading Protestant teachings | evangelist; Protestant preacher
+C18-0811 | MAJOR | 정신대 is not synonymous with comfort women; the Korean definition specifies forced wartime mobilization | The citizens' group demanded practical measures for survivors of the women forcibly mobilized by Japan during the Pacific War.
+C18-0811 | GLOSS | Comfort women specifically implies sexual enslavement, absent from this Korean definition | women forcibly mobilized by Japan during the Pacific War
+C19-0027 | MAJOR | 제헌 means establishing or drafting a constitution, not promulgating an existing one | An event was held to mark the anniversary of the establishment of the constitution.
+C19-0193 | MAJOR | 조정안 is a proposal to resolve a dispute through compromise, not merely an adjusted plan | The government announced a compromise proposal concerning its tax policy, which had faced strong public opposition.
+C19-0279 | MAJOR | 졸고 means poor-quality writing, not humble or modest writing | This newspaper contains nothing but poor-quality writing, leaving nothing worth reading.
+C19-0444 | MAJOR | 주간지 is a weekly newspaper, not necessarily a weekly magazine | The weekly newspaper published by our company has fewer readers than its daily newspaper.
+C19-0484 | MAJOR | 제자 means student; former is an unsupported addition | Professor Jeong was asked to officiate at a student's wedding.
+C19-0650 | MAJOR | 준령 means a high, steep mountain pass, not a ridge | Jirisan has more than twenty steep mountain passes exceeding 1,000 metres in elevation.
+C19-0747 | MAJOR | 중소 국가 means a small-to-medium-sized country, not exclusively a small nation | In terms of size, that country is small to medium-sized, but economically wealthy.
+C19-0789 | MAJOR | 중재인은 reconciles disputing parties; the translation implies an adjudicator deciding their conflict | The dispute among the executive board members was settled by a mediator appointed by the committee.
+C19-0924 | MAJOR | Translation confuses attracting foreign tourists with increasing their attraction | The government aimed to attract more foreign tourists by developing tourism products.
+END O01 (checked 500 rows)

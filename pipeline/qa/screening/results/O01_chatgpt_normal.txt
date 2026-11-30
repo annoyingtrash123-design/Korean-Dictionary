@@ -1,0 +1,75 @@
+# ChatGPT, second paste (owner: normal; ran 7m57s)
+C04-0248 | GLOSS | 녹취 means an audio recording, not a written transcription. | audio recording; recorded conversation
+C04-0480 | MAJOR | The recipient is self-conscious; the meal is not necessarily reluctantly offered. | He spent his youth doing odd jobs for other households and eating meals while constantly minding their reactions.
+C04-0480 | GLOSS | 눈칫밥 means food eaten while minding others' reactions, not food unwillingly offered. | a meal eaten while mindful of others; a meal received under someone else's watchful eye
+C04-0486 | MAJOR | 눌은밥 is porridge made by boiling water with rice stuck to the pot. | Grandmother made savory scorched-rice porridge by boiling water with the rice stuck to the pot.
+C04-0486 | GLOSS | The dish is boiled scorched-rice porridge, not the scorched rice itself. | scorched-rice porridge; rice boiled with water after sticking to the pot
+C04-0542 | MAJOR | 능사 means a forte or something one does well, not one's purpose. | Ji-su's mother considers boasting about her studious daughter her forte.
+C04-0542 | GLOSS | The definition is one's aptitude, not one's perfect job or business. | one's forte; something one is well suited to and can do well
+C04-0563 | MINOR | 노인 does not specify male gender. | The elderly person played the flute, tooting merrily in high spirits.
+C04-0593 | MAJOR | The traditional tool is left as an unexplained transliteration. | The woman sitting on the wooden floor held a piece of cloth and a wooden laundry beater.
+C04-0690 | MAJOR | 단김에 means acting while the heat or momentum lasts, not while her body is warm. | Yumin turned on the boiler and quickly showered while the heat was still on.
+C04-0727 | MAJOR | The definition concerns a blocked waterway, not interruption of a public water supply. | Excessive development has reduced the river's flow, and there are now many days when it stops flowing.
+C04-0951 | GLOSS | 대관절 introduces an emphatic question; it does not mean simply getting to the point. | what on earth; how in the world; after all
+C05-0228 | MAJOR | The translation omits the repeated rattling sound expressed by 덜커덩덜커덩하다. | The sign rattled repeatedly in the wind as though it might fall at any moment.
+C05-0607 | MAJOR | Cohabiting group incorrectly adds a group and distorts the meaning of living together. | We lived together while attending university.
+C06-0083 | MAJOR | 들썩들썩 describes repeated vertical movement, not horizontal back-and-forth movement. | The earthquake was so strong that the bookshelves shook up and down.
+C06-0099 | MAJOR | 들어앉히다 means make someone sit down inside, not merely usher them indoors. | The mother and daughter seated us in the room and began serving us liquor.
+C06-0220 | MAJOR | 따따부따 implies loud, blunt arguing, not following parental advice or arguing back and forth. | In response to their parents' advice, the child loudly and bluntly argued their own point.
+C06-0336 | MAJOR | 떠오다 means float towards this side; the translation loses the direction. | A single white sailboat is drifting towards us through the waves.
+C06-0596 | MAJOR | 막도장 means an ordinary, commonly used seal, not a roughly made stamp. | That ordinary seal was carved from a piece of wood the size of a little finger, with three Korean characters for a name.
+C06-0720 | MAJOR | 발호 means abuse of power, not simply domineering behavior. | The king ruled his subjects strictly to prevent them from abusing their power.
+C06-0720 | GLOSS | The definition describes arbitrary abuse of power, not a domineering state. | abuse of power; high-handed, arbitrary conduct
+C06-0941 | MAJOR | 매캐하다 describes an irritating, acrid smell; stuffiness does not convey that sensation. | When I entered the basement, a cloud of acrid dust was swirling through the air.
+C07-0093 | MAJOR | 면모 is defined here as outward appearance, not personal qualities. | Seung-gyu was captivated by her striking appearance and could not help exclaiming in admiration.
+C07-0613 | MAJOR | 무쌍하게 means extraordinarily or dramatically, not changing in countless different ways. | As we grow older, it becomes difficult to keep up with fashions that change so dramatically.
+C08-0462 | MAJOR | 반말지거리 means insolent, disrespectful informal speech, not merely informal speech. | The grandfather, enraged by the young boy's insolent way of speaking, shouted at him.
+C10-0462 | MAJOR | 불혹 means being unswayed by temptation, not being forty years old. | He has a resolute spirit that is not swayed by temptation.
+C10-0667 | GLOSS | 빌빌 implies sluggish movement caused by low energy, not mere slowness. | listlessly; sluggishly; weakly
+C10-0738 | GLOSS | 빼꼼히 describes a small opening or something slightly ajar, not simply distinctness. | slightly ajar; through a narrow opening
+C10-0950 | MAJOR | 사사로이 means privately or in a personal capacity; generously omits this distinction. | He personally treated the employees who had worked overtime for several nights to dinner.
+C11-0059 | GLOSS | The definition describes gambling for unlikely windfalls, not speculation generally. | gambling; games of chance
+C11-0906 | MAJOR | 설핏 describes sunlight growing weak or fading, not sunlight slanting. | The two always drink tea in the late afternoon, when the sunlight falling by the window has begun to fade.
+C11-0949 | MAJOR | 성깔 means an irritable, bad temper, not an eccentric temperament. | He is small in build, but has a very irritable temper.
+C11-0989 | MAJOR | 성성하다 means white in patches, not that the entire beard has turned gray. | Seeing his grandfather's beard flecked with gray after so long made him sad.
+C12-0077 | MAJOR | 세뇌하다 means brainwash, not merely encourage oneself with positive words. | I brainwashed myself into believing I could succeed even in difficult circumstances.
+C12-0390 | GLOSS | 속사포 is a rapid-firing artillery piece, not a person who fires rapidly. | rapid-fire cannon; quick-firing artillery piece
+C12-0749 | MAJOR | 수습되다 means be collected and put in order, not merely removed. | The valuable treasures were probably secretly collected by grave robbers.
+C12-0749 | GLOSS | The headword is passive or intransitive, not the active act of collecting things. | be collected and put in order; be recovered
+C12-0987 | MAJOR | The definition describes one person catching the others, which is tag, not hide-and-seek. | The neighborhood children were playing tag in the alley.
+C13-0716 | MAJOR | 쑥밭 is land overgrown with mugwort, not simply abandoned wasteland. | The farmer cultivated the abandoned patch overgrown with mugwort and turned it into useful land.
+C14-0489 | MAJOR | 얼쩡대다 includes ingratiating flattery and deception, not merely hanging around. | There are always people fawning over and hovering around those in power.
+C15-0051 | MAJOR | 오금이 저리다 describes tingling or numbness behind the knees, not simply weakness. | Grandmother said the backs of her knees were tingling, so she could not get up.
+C16-0015 | MAJOR | 원통하다 conveys indignation and grievance, not simply heartbreak or sadness. | I burst into tears, bitterly aggrieved that my friend had died so young.
+C16-0024 | MAJOR | 원흉 here means the main culprit behind the deficit, not its ringleader. | President Kim was criticized by employees as the main culprit behind the company's deficit.
+C16-0058 | MAJOR | 웬만큼 means an ordinary or reasonable amount; the translation reverses the implication. | The lid does not seem likely to open with any ordinary amount of force.
+C16-0286 | GLOSS | 유심하다 here means meaningful or suggestive, not being mindful. | meaningful; suggestive; having an underlying meaning
+C16-0602 | MAJOR | 음해 의혹 concerns covert harm directed at the leader, not allegations made by the leader. | A civic group called for an investigation into allegations that the party leader was being secretly smeared and undermined.
+C16-0602 | GLOSS | 음해 means covertly harming someone, which is broader than verbal slander. | secretly undermining someone; covertly harming someone
+C17-0247 | GLOSS | 일삼다 means do habitually or make a regular practice of, not necessarily treat as work. | do habitually; make a regular practice of
+C17-0528 | MAJOR | 자맥질 means moving up and down in water, not simply diving. | For Jisu, who cannot even bob in and out of the water, let alone swim, playing in the water is not enjoyable at all.
+C17-0528 | GLOSS | 자맥질 describes repeatedly bobbing or dipping in water, not simply dipping something. | bob up and down in water; dip in and out of water
+C17-0776 | GLOSS | 잘록 describes an indented or pinched-in shape, not merely curvature. | pinched in; indented; narrow at one point
+C18-0126 | MAJOR | 재편성 means reorganizing the programs, not merely rescheduling them. | With the overhaul, the broadcasting station reorganized its radio programs.
+C18-0131 | MAJOR | The actor is reevaluated as having an indispensable role, not as being a role. | Though the actor had only a supporting role, they were reevaluated as playing an indispensable part in the drama.
+C18-0373 | MAJOR | 전도사 is an evangelist who spreads Protestant teachings, not necessarily an assistant pastor. | I met the evangelist and began attending church.
+C18-0373 | GLOSS | The definition describes someone spreading Protestant teachings, not a pastor or assistant pastor. | evangelist; Protestant preacher or missionary
+C18-0475 | GLOSS | 전염 means the transmission of disease between people, not simply infection. | transmission of disease; contagion
+C18-0512 | MINOR | 그 explicitly refers to he, not singular they. | He too followed in the footsteps of his predecessor, the former section chief, by accepting bribes, and was fired when it came to light.
+C18-0654 | MAJOR | 점철하다 means be marked by a connected series of events, not simply live in wandering. | After his business failed, his life was marked by nothing but wandering.
+C18-0699 | GLOSS | Be replanted is unrelated to the defined sense of joining things together. | be joined; be fused; be connected
+C18-0811 | MAJOR | The Korean definition specifies women forcibly taken to wartime locations, not specifically sexual slavery. | The citizens' group demanded practical measures for survivors of the women forcibly mobilized by Japan during the Pacific War.
+C18-0811 | GLOSS | The gloss conflates 정신대 with comfort women, exceeding the supplied Korean definition. | women forcibly mobilized by Imperial Japan for wartime service
+C19-0027 | GLOSS | 제헌 means establishing or founding a constitution, not inaugurating one. | establishment or founding of a constitution
+C19-0317 | MINOR | 김 씨 does not specify Mr. or male gender. | When war broke out in the country, Kim served as a civilian accompanying the army.
+C19-0317 | GLOSS | 종군하다 means accompany troops to the front, not necessarily fight as a soldier. | accompany troops to the front; serve with an army in the field
+C19-0444 | MAJOR | 주간지 is defined as a weekly newspaper, not a weekly magazine. | The weekly newspaper published by our newspaper company has fewer readers than the daily newspaper.
+C19-0460 | MAJOR | 주군 is specifically the king who rules a hereditary monarchy, not a generic lord. | The general served his king with utmost loyalty and devoted all his strength to defending the country.
+C19-0461 | MAJOR | 대외적으로 means internationally or externally, not outwardly in appearance. | They worked internationally to restore their country's sovereignty and achieve independence.
+C19-0535 | MAJOR | 주섬주섬 means picking things up one by one, not doing so hastily. | I picked up the books scattered across the desk one by one and put them into my bag.
+C19-0506 | GLOSS | 주무 means taking charge of administrative work, not general competence. | being responsible for; being in charge of administrative work
+C19-0561 | MAJOR | 주임 검사 is the prosecutor in charge of a case, not necessarily the chief prosecutor. | The prosecutor in charge announced that they would take responsibility for the investigation.
+C19-0650 | MAJOR | 준령 is a steep mountain pass, not a ridge. | Jirisan has more than twenty steep mountain passes over 1,000 meters high.
+C19-0747 | MAJOR | 중소 국가 includes medium-sized countries as well as small ones. | In terms of size, that country is small to medium-sized, but economically wealthy.
+C19-0924 | MAJOR | 관광객 유치를 means attracting tourists, not increasing their attraction or appeal. | The government aimed to attract more foreign tourists by developing tourism products.
+END O01 (checked 500 rows)
