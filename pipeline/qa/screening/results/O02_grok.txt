@@ -1,0 +1,149 @@
+C19-0983 | MAJOR | 고향 is his hometown, not the countryside | Teacher Kim, following a long-held view, went back to his hometown after retiring.
+C20-0049 | GLOSS | ill feeling toward a region, not discrimination | regional prejudice; regional animosity
+C20-0229 | GLOSS | a blood-sucking tick, not a mite | tick
+C20-0351 | MINOR | jealousy and hatred, not envy alone | Min-jun resented Seung-gyu's success with jealousy.
+C20-0496 | MAJOR | 가로채다 is seized by fraud, not embezzled | The swindler who took another's property was sentenced to prison.
+C20-0497 | GLOSS | forced labor levy, not a military draft | forced labor conscription
+C20-0506 | MAJOR | the rain had already fallen, not was pouring | Looking at the sky, I could already see signs that heavy rain had fallen in the west.
+C20-0538 | MAJOR | 짤록 is cinched in, not tied neatly | Ji-su goes about with her long hair cinched with a cord.
+C20-0538 | GLOSS | a pinched, narrowed part, not a curve | pinched in; nipped narrow
+C20-0549 | MINOR | "jjanggu" is left untranslated | Ji-su has a bulging forehead.
+C20-0564 | GLOSS | a loud ringing clang, not a small clink | with a loud clang
+C20-0614 | GLOSS | a light repeated slosh, not "gently" | with a light slosh
+C20-0676 | MAJOR | scrunched an eyebrow, not raised one | The child, displeased, pouted and scrunched an eyebrow.
+C21-0005 | MINOR | lonely and forlorn, not sorrowful | The forlorn crying of the woman next door was heard.
+C21-0067 | GLOSS | a very large number, not hundreds of thousands | a great many
+C21-0083 | MINOR | "changed a world of difference" is ungrammatical | Compared with fifty years ago, Seoul has changed as much as heaven and earth.
+C21-0145 | MAJOR | too serious to excuse as a naive child | The wrong was too great to overlook as mere childish ignorance.
+C21-0207 | MAJOR | this business-trip cost, not travel costs in general | I added even this business-trip cost and claimed the expenses.
+C21-0250 | GLOSS | a refreshing medicine, not a tonic | refreshing medicine; mouth freshener
+C21-0330 | MAJOR | arrears in general, not unpaid wages | As deficits piled up, the company's unpaid sums also grew, and its debts kept increasing.
+C21-0947 | GLOSS | the hanging part of a skirt, not a gown's train | skirt hem; trailing skirt
+C22-0019 | MINOR | bodily contact, not "working together" | Through this sports activity, the graduates could get familiar with the juniors by physical contact.
+C22-0024 | MINOR | "one's" should be the teacher's own children | The teacher loved the orphanage children even more than their own.
+C22-0026 | MINOR | "her" is not identified | We decided to leave the children at the wife's family home for a few days.
+C22-0125 | MAJOR | parched and thirsty, not scratchy | Maybe because the room is dry, my throat feels parched.
+C22-0273 | MAJOR | 큰맘 먹다 means she took the plunge | Despite tight finances, she took the plunge and bought the children a piano.
+C22-0331 | MINOR | another region, not necessarily faraway | My uncle left his hometown and went elsewhere to do business.
+C22-0393 | MAJOR | calm and unflappable, not merely quick | Seunggyu handles any assigned task with easy composure.
+C22-0393 | GLOSS | calmly and deftly, not just easily | with calm ease
+C22-0942 | MAJOR | he patted his belly and stayed silent | Despite the younger sibling's earnest plea, the older brother patted his belly and said nothing.
+C23-0054 | MAJOR | an exceptional break with precedent, not "shocking" | It was extraordinary that he was promoted to team leader so soon after joining.
+C23-0054 | GLOSS | a break with set form, not shock | an unconventional exception
+C23-0320 | MAJOR | a dry scuff on sand, not rustling | Yumin walked barefoot over the sand with a dry scuffing sound.
+C23-0586 | MAJOR | brutal cruelty, not political tyranny | The bandit committed crimes with brutal cruelty.
+C23-0586 | GLOSS | "tyranny" misleads; it is brutality | brutality; atrocity
+C23-0635 | MAJOR | she popped it open once; "tried" is added | My daughter popped open once the door of the dollhouse she got as a gift.
+C23-0635 | GLOSS | one sudden flip of a small door | with a sudden flip
+C23-0657 | MAJOR | the group's own corruption shocked society | The corruption of a civic group that professed humanitarianism greatly shocked society.
+C23-0718 | MINOR | Jisu applied the cream herself | Jisu's hands were puffy and rough, so she put cream on them.
+C23-0756 | MAJOR | innate character, not dignity | That high official seemed to have a character unlike ordinary people's.
+C23-0833 | GLOSS | weathering only; aeration is a different process | weathering
+C23-0853 | MAJOR | hit by a bomb, not shot | A dozen or so soldiers were hit by a bomb fired by a terrorist group.
+C24-0036 | MINOR | an NCO, not specifically a sergeant | When the noncommissioned officer entered, the soldiers jumped up in surprise.
+C24-0222 | GLOSS | to some degree, not "evidently" | somewhat; to a certain extent
+C24-0341 | MINOR | "by war" is not in the Korean | Separated families began singing Arirang together, holding hands.
+C24-0599 | MAJOR | tucked at the waist, not merely held there | The girl had a basket tucked at her waist.
+C25-0087 | MAJOR | turbidity, not pollution in general | Wastewater from the factory has made the stream seriously turbid.
+C25-0130 | MAJOR | a red radish, not a carrot | The child picked a red radish out of the salad and ate it.
+C25-0140 | GLOSS | the figurative sense is a standout | a conspicuous standout
+C25-0474 | MAJOR | a multi-stop routing, not a return flight | This flight is planned to call at four cities along the way.
+C25-0475 | MAJOR | sailing from port to port, not sailing back | While calling at successive ports, the crew checked the ship carefully at each stop.
+C25-0648 | MAJOR | slander, not interference | When I was young, a bad friend's slander once got me shunned in class.
+C25-0649 | MAJOR | they meant to slander, not obstruct the work | When Assistant Manager Kim was recognized, people appeared who envied that and meant to slander them.
+C26-0573 | MAJOR | a heated room, not a greenhouse | When I lay on the heated room's floor, the warmth thawed my body.
+C26-0965 | GLOSS | an upscale restaurant; entertainers are not in the sense | upscale restaurant with drink and fine food
+C27-0113 | MAJOR | 연 is a total, not per year | Our company earns a total of 500 trillion in foreign currency from exports.
+C27-0158 | MINOR | 종손 is the ritual heir, not the head | The family's ritual heir wrote the rite address before the ancestral service.
+C27-0204 | MAJOR | teeth chattering, not a trembling voice | The victim, deeply wronged, went on in a voice with teeth chattering.
+C27-0221 | MINOR | 승규 is he, not they | Seunggyu cut in line, saying he was busy, and that was morally wrong.
+C27-0318 | MINOR | "괜찮은" is good enough, not the best possible | Seunggyu reckoned that this much was good enough.
+C27-0401 | MAJOR | a formal criminal complaint, not "reported" | He was accused of assault for hitting a passerby.
+C27-0441 | MINOR | the wall's barbed wire, not a fence | Climbing over the wall, the thief got caught on the barbed wire's barbs.
+C27-0533 | MINOR | an old keepsake, not junk | My older brother always carried the old pocket watch Father left as a keepsake.
+C27-0546 | MINOR | a swish of cutting, not a crunch | As Father cut the lawn, it made a swishing sound.
+C27-0640 | MAJOR | clasped hands in plea, not rubbed them | The culprit knelt before the owner, clasped his hands, and begged for mercy.
+C27-0651 | MAJOR | deep sleep, not a coma | After sleeping dead to the world for a long time, I could not sleep any more.
+C27-0771 | MINOR | earnestly sought, not prayed | Seunggyu worked hard, earnestly seeking success.
+C27-0802 | GLOSS | expert supervision of a book, not proofreading | expert review; editorial supervision
+C27-0909 | MINOR | a full two hundred years, not "about" | This relic is a statue regarded as a royal guardian deity a full two hundred years ago.
+C27-0909 | GLOSS | as far back as, not simply "ago" | as long ago as
+C27-0913 | MAJOR | "assassination" is not in the Korean | An Jung-geun carried out the great deed and hardened his will for the homeland's restoration.
+C27-0913 | GLOSS | a major undertaking, not a rebellion | a momentous act
+C28-0047 | MAJOR | the group took turns; not only "I" sang | At karaoke, my friends and I took turns singing one song each and had a great time.
+C28-0103 | MAJOR | the claim was empty talk | Minjun blithely told Jisu the wedding preparations were all finished.
+C28-0331 | MAJOR | melasma blotches, not freckles | Dark facial blotches gradually appeared under Grandmother's eyes.
+C28-0331 | GLOSS | facial blotches, not freckles | melasma; dark facial patches
+C28-0383 | MINOR | 승규 is he, posing as a senior | Seunggyu, playing the senior, bought juniors drinks and gave them life advice.
+C28-0643 | MINOR | a huge row, not "a big scene" | After I made the child cry for nothing, I could not escape my wife charging at me in a huge row.
+C29-0987 | MINOR | a round board, not a computer disk | The teacher had the class write their daily schedule on a round board.
+C30-0043 | GLOSS | of a type, not "categorical" | typological; of a certain type
+C30-0271 | GLOSS | charitable deeds, not mere help | almsgiving; charitable acts
+C30-0276 | MINOR | the running of the household, not chores | My mother handed the household management over to her daughter-in-law.
+C30-0416 | MINOR | "gave some disciplinary action" is ungrammatical | The teacher imposed a light sanction on the students who talked in class.
+C30-0431 | MAJOR | about as high as Minjun's, not "at least" | The grades ought to turn out about as good as Minjun's.
+C30-0633 | MAJOR | a squeaking rub, not carelessly | Ji-su was wiping the window with a rag, rubbing it with a squeak.
+C31-0064 | MINOR | the collar gaped open, not merely loose | When the wind blew, he drew his gaping collar closed.
+C31-0067 | MAJOR | sleeves gaped wide, not merely loose | My frugal father would not discard even clothes with sleeves hanging wide open.
+C31-0122 | MAJOR | they roared while booing, not cheered | At the opponent's foul, people roared and jeered.
+C31-0122 | GLOSS | a loud shout, not a cheer | a loud cry
+C31-0126 | MINOR | she yanked the covers off | My wife yanked the blanket off and woke me.
+C31-0174 | GLOSS | slightly white in a spot, not briefly appearing | flecked white
+C31-0192 | MAJOR | a wardrobe, not a chest of drawers | No part of the old wardrobe's frame was sound.
+C31-0300 | MINOR | spun around once; "swooped" is added | The acrobat spun around once in a circle in the air.
+C31-0603 | MAJOR | lying on their arms, not in bed | In the ward, patients lay on their arms, illness plain on their faces.
+C32-0784 | MAJOR | the day after tomorrow, not "soon" | The day after tomorrow it will be four years since our school was built.
+C32-0808 | MAJOR | autumn-colored leaves, not maple leaves | The tree was covered with brightly colored autumn leaves.
+C32-0871 | GLOSS | write down what is said, not dictate | take dictation
+C32-0957 | MINOR | a field watch-hut, not a garden hut | It's hot, so let's eat cool watermelon in the field hut.
+C33-0097 | MAJOR | 사이다 is lemon-lime soda, not cider | I put coins in the drink machine and pressed the button under the soda.
+C34-0116 | MAJOR | cannot view it simply, not "let it go" | I cannot see his behavior so simply.
+C34-0127 | MAJOR | 산모 is a woman after childbirth | A woman who has just given birth must take care not to exercise too hard.
+C34-0210 | MINOR | one's own code, not taste | It is not good to shun something outright just because it does not match your code.
+C34-0533 | MINOR | "anyway" is dropped and turned into "so" | Professor Kim has several famous books and many lecture requests; anyway, he is an authority in that field.
+C34-0557 | MINOR | went, not "was taken" | The child had a fever and went to the pediatric clinic.
+C34-0699 | MAJOR | early winter, not the season before winter | I bought thick clothes in winter, when the season had come early.
+C34-0762 | MINOR | wildly, not "without stopping" | To forget everything, he ran wildly with all his strength.
+C34-0971 | MINOR | 근대 is the modern period, not early modern | In the present age, women's social status has risen compared with the modern period.
+C35-0990 | MAJOR | liver and intestines, not the liver alone | Seung-gyu got a disease of the liver and intestines and had to be treated.
+C36-0187 | MINOR | a floor rag, not a mop | I spilled milk on the floor and wiped it with a rag.
+C36-0327 | MINOR | "the face" should be her face | Yu-min had many worries, so her expression was dark.
+C36-0528 | MAJOR | a footbridge over a gorge, not an overpass | A narrow footbridge hangs over a gorge with a rushing current.
+C36-0874 | MINOR | a long wooden container, not a pail | Grandfather keeps pencils and pens in a long wooden container, using it as a pencil case.
+C36-0902 | MAJOR | older brother and younger sister, not just siblings | My older brother and I are brother and sister, ten years apart.
+C36-0942 | MAJOR | Chuseok is the day after tomorrow | Maybe because things have been hard lately, it does not feel like the holiday even though Chuseok is the day after tomorrow.
+C37-0030 | MAJOR | three tries per round, not three in all | In the high jump, there are three chances to clear the bar in each round.
+C37-0125 | MINOR | people boarded, then the open door closed | As soon as people got on, the open elevator door soon shut by itself.
+C37-0252 | MINOR | indoor oversocks, not overshoes | Even about ten years ago, most students had to wear indoor oversocks in class.
+C37-0371 | MAJOR | two, three, or four children | If I marry, I want to have two, three, or four children.
+C37-0485 | MINOR | 유민 is she, not their | Yu-min decided to knit a sweater herself as a gift for her boyfriend.
+C37-0555 | MAJOR | hooves, not horseshoes | The groom carefully bathed the horse and also trimmed its hooves.
+C37-0555 | GLOSS | the horse's hoof, not a horseshoe | hoof
+C37-0660 | MAJOR | replaced the blade, not sharpened it | The razor blade had dulled, so I put in a new one.
+C38-0131 | MINOR | 엄살 is exaggerated fussing | Yu-min made a fuss that the ankle bone hurt after spraining an ankle.
+C38-0302 | MINOR | a cartoon character, not a hero | Jisu became very popular with looks like a cartoon character.
+C38-0359 | MINOR | milky white fog, not thick fog | Going out in the morning, I found the forest under milky fog mysterious.
+C38-0492 | MINOR | "Korean" is not in the Korean | Two hill mynas were put in the birdcage Dad had made.
+C38-0509 | MINOR | the path was already narrow | A bicycle was parked on the side path, which was narrow enough already.
+C38-0538 | MINOR | wronged as well as sad | He felt the bitterness of having no money to buy food even when hungry.
+C38-0649 | GLOSS | the brokerage office, not the broker | real-estate agency; brokerage office
+C38-0681 | MINOR | the sleeves are wide, not the openings | This garment is made with wide sleeves, so air flows well.
+C38-0936 | MINOR | "one's" should be her own parents | Jisu treats her parents-in-law as warmly as her own parents.
+C38-0945 | MINOR | out in public, not "the market" | A rumor going around in public reached my ears too.
+C39-0033 | MINOR | putting plans into action, not "practice" | Successful people emphasized a life of acting on one's plans.
+C39-0057 | MINOR | 강된장, not plain doenjang | Wrapping rice and seasoned soybean paste in blanched cabbage is a rare delicacy.
+C39-0065 | MINOR | "the head" should be my head | Perhaps because I was still drunk, my head ached from morning.
+C39-0132 | MINOR | the belittling "four-eyes" is lost | A short four-eyes showed off and cut in on what I was saying.
+C39-0199 | MAJOR | a pet dog, not any pet | A moderate walk is good for a pet dog's health.
+C39-0199 | GLOSS | a dog one dotes on | pet dog
+C39-0203 | MINOR | clothes for going out, not outerwear | My older sister is choosing accessories to match her going-out clothes.
+C39-0233 | MINOR | "On last January 1" is ungrammatical | On this past January 1, solar New Year's Day, I went to the sea to see the sunrise.
+C39-0322 | MAJOR | the sixth work, not the sixth time | I am reading this author's sixth work.
+C39-0382 | MINOR | "his" girlfriend, whom he dated | Min-jun married for love the girlfriend he had dated since high school.
+C39-0452 | MAJOR | an artist, not an entertainer | My niece or nephew, talented at piano from childhood, grew into an excellent artist.
+C39-0517 | MINOR | wife of the maternal uncle, not "maternal aunt" | My maternal uncle's wife married him young and suffered a great deal.
+C39-0522 | MINOR | the speaker of "said" is not the mother | I was told my maternal grandmother died when my mother was in high school.
+C39-0691 | MINOR | "they" should be the speaker's household | My mother carefully looked over every part of the house we were moving into.
+C39-0721 | MINOR | "his" girlfriend | Seung-gyu does not even look at women other than his girlfriend.
+C39-0742 | MINOR | "a human obligation" is misleading | Abandoning one's parents is not what human decency requires.
+END O02 (checked 500 rows)
