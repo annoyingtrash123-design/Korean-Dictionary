@@ -1,0 +1,38 @@
+C35-0031 | GLOSS | 뜻 is daytime, "day" is vague | daytime
+C35-0042 | MINOR | "sunken" added; Korean only says accident ferry | The ferry involved in the accident was found to have carried passengers beyond its capacity.
+C35-0043 | MAJOR | 사장님 = company president, not "boss" | The president rejected my suggestion without even listening to it.
+C35-0067 | MINOR | "with sharp teeth" misattached to swam; teeth bit the prey | The shark bit its prey with its sharp teeth and swam off into the sea.
+C35-0082 | UNSURE | 난리 sense war/disturbance vs "chaos"; unsure translation fits 뜻
+C35-0085 | MINOR | 한결 = much more; "a bit cooler" understates | The weather has become noticeably cooler.
+C35-0095 | GLOSS | "be worn" is passive; 뜻 is to fasten/put on someone | put on; fasten on
+C35-0133 | GLOSS | 공개 = opening to public/disclosure, not announcement | disclosure; making public
+C35-0148 | MINOR | 지팡이를 짚다 = walk leaning on a cane, not carry | Grandfather walked with a cane because of his bad leg.
+C35-0165 | MINOR | 면접 = meeting in person; "interview" misleads | Jisu decided to meet customers in person to introduce the product.
+C35-0184 | UNSURE | 곧잘 = often or quite well; unsure "often" is right
+C35-0238 | GLOSS | 야호 is a shout/call, not a sigh | a shout of "yahoo" called out when climbing a mountain
+C35-0267 | MINOR | 아주머니 = a woman/ma'am, not "aunt" | The woman sprinkled a little sesame seed appetizingly over the bibimbap.
+C35-0301 | MINOR | 위쪽 = upper part of village; "Above" misleads | In the upper part of our village, the houses are packed close together.
+C35-0348 | MINOR | 승무원 = crew member; "Flight attendants" narrows/invents setting | The crew members were checking the passengers' tickets.
+C35-0396 | MINOR | 마땅히 = as is right/proper, not "naturally" | We should rightly respect our elders.
+C35-0434 | MINOR | 내 정신 좀 봐 = look how absent-minded I am | Oops, look at me, how forgetful of me.
+C35-0461 | MAJOR | 고장난 modifies the light, not the house | My uncle fixed the broken light in the basement of our house.
+C35-0558 | MINOR | 탑 = tower/monument; "pagoda" adds a meaning | A tower commemorating independence was erected in the park.
+C35-0596 | GLOSS | 목사 is a Protestant pastor; "priest" is wrong | pastor; minister
+C35-0598 | MAJOR | 사장 = company president, not "company head" | The president did not appear in the meeting room, saying he/she was not feeling well.
+C35-0684 | MINOR | 보관 상태 = state of preservation; "for storage" garbled | This book has been poorly kept.
+C35-0686 | MAJOR | 동기 here = siblings per 뜻, not classmates of same batch | We siblings get along so well that we travel together every vacation.
+C35-0710 | UNSURE | 설득했다 persuaded (success) vs urged/tried to persuade; unsure
+C35-0711 | MINOR | 허허 = hearty open-mouthed laugh, "chuckled" understates | Grandfather laughed heartily, "heo-heo", at the news of my sibling's college admission.
+C35-0713 | MINOR | 아저씨 = a man/mister, not "uncle" | The man mistook Jisu, who had short hair, for a boy.
+C35-0742 | GLOSS | 조작 = fabrication/manipulation, "forgery" too narrow | fabrication; manipulation
+C35-0744 | MINOR | 가마솥 = cauldron/iron pot, not kettle | The cauldron in which rice was cooking gave off heat all around.
+C35-0786 | MINOR | 구박했다 = berated/picked on, "complained" understates | My wife berated me, saying other husbands help with the housework so their wives live comfortably, and only I do not.
+C35-0833 | MAJOR | 사장님 = company president, not "boss" | The president came to work, barely acknowledging the employees' greetings.
+C35-0834 | MAJOR | 지적을 당하다 = be singled out/called on, not criticized | The moment Seungkyu was singled out as the presenter, he became flustered and his face turned red.
+C35-0855 | UNSURE | 입국 게이트 rendered "immigration gate" yet people boarding; unsure of sense
+C35-0877 | GLOSS | "with much trouble" does not fit the usual 'after a long time/at last' sense | at long last; for once
+C35-0942 | MINOR | 가오리 = ray; "Skate" is a different fish | A ray is usually cooked steamed, but in some regions it is also eaten raw as sashimi.
+C35-0961 | MINOR | 우리 부부 = my spouse and I, not "my husband and I" | My spouse and I value our family life above all else.
+C35-0988 | MINOR | 간이식 = simple/basic-type; "prefabricated" is added | There are two simple restrooms around the park.
+C35-0990 | UNSURE | gloss "liver and intestines" vs sentence liver condition; unsure which sense
+END C35 (checked 1000 rows)
