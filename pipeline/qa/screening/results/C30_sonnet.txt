@@ -1,0 +1,75 @@
+C30-0005 | MINOR | "my older brother"/"my younger sibling" adds possessives and clashes | The older brother, who cared only about himself, was not the sort to grant his younger sibling's request.
+C30-0011 | GLOSS | 뜻 covers scholar or school, gloss only scholar | Confucian school; Confucian scholar
+C30-0019 | GLOSS | 뜻 is "especially/unusually", gloss "alone; only" misleads | especially; particularly; unusually
+C30-0031 | UNSURE | 보관소 rendered "storage office"; is "office" added?
+C30-0037 | MINOR | 놀란 마음을 가다듬고 garbled as "collected the surprise from his mind" | Seung-gyu composed his startled nerves and calmly handled the matter.
+C30-0043 | UNSURE | 유형적 문체 rendered "typical styles"; sense of type-based uncertain
+C30-0072 | MINOR | 선생님 given "my"; possessive not in Korean | I asked a teacher about the formal procedures of a funeral.
+C30-0075 | UNSURE | 장인 rendered "craftsman"; gendered word for unsexed person?
+C30-0086 | MINOR | "this unjammed" garbled; meaning is traffic not jammed is rare | It is extremely unusual for traffic not to be this congested during a holiday.
+C30-0119 | UNSURE | 우리 부부 rendered "my husband and I"; context gives 남편 but table says spouse
+C30-0131 | MINOR | 일각 = 15 minutes; "a short while" loses the quarter-hour | Min-jun could not hold out even a quarter of an hour and gave up after ten minutes.
+C30-0134 | MINOR | 일간 = in the next few days; "sometime" loses that | We wrapped up by agreeing to meet again in the next few days to discuss it further.
+C30-0149 | MINOR | 식품 = food; "daily necessities" widens it | Our family buys everyday foods at the supermarket in front of the house.
+C30-0153 | MAJOR | 일전에는 미안했다 = sorry about the other day; apology time misplaced | Min-jun apologized, saying he was sorry about the other day.
+C30-0157 | MINOR | invented "my" and "his" for 형/동생; relation unclear | The older brother found his younger sibling, who was better than him at everything, admirable, yet in a way also resented them.
+C30-0171 | UNSURE | 입신의 경지 = godlike level; "sublime" may be too weak
+C30-0212 | MINOR | "his novels" invents sex of 작가 | Critics who learned about the writer's life judged the novels to be autobiographical.
+C30-0216 | UNSURE | 자족한 생활 rendered "self-sufficient life"; may mean contented life
+C30-0243 | MINOR | 잦아졌다 = dried up; "subsided" misleads | Because it kept not raining, the water in the stream had all dried up.
+C30-0249 | MINOR | 재배 = bowing twice; "a deep bow" loses the double bow | My younger sibling, now fairly poised, bowed twice before the ancestral rites table.
+C30-0260 | MINOR | "by a crowd" added; Korean only says cornered | A cornered bull charged aggressively at the person attacking it.
+C30-0271 | UNSURE | gloss "help; sharing" vs 뜻 "doing many good deeds"; alms sense unverified
+C30-0276 | UNSURE | 집안 살림살이 rendered "household chores"; may mean household management
+C30-0277 | MAJOR | blame reversed: Korean says blame can be placed on all of us | The blame for the accident that the student suffered can be placed on all of us.
+C30-0282 | UNSURE | 전격적으로 집행 rendered "swiftly"; sense is suddenly/abruptly
+C30-0327 | MAJOR | 과장's own transfer, not "predecessor's"; 전임 here = transfer | The section chief adjusted to the new department within a week of transferring.
+C30-0355 | MINOR | 절충 here is negotiation; "fierce compromise" garbled | The ruling and opposition parties held fierce negotiations over the law revision.
+C30-0355 | GLOSS | 뜻 is negotiating and settling, not compromise | negotiation; settlement
+C30-0368 | GLOSS | 정가 = fixed/list price, not "original price" | list price; fixed price
+C30-0394 | MAJOR | 의원 = lawmaker, not "Congressman" | Lawmaker Kim, who has many supporters, also had many political rivals.
+C30-0396 | GLOSS | 뜻 is "in a stopped state"; "quiet; calm" wrong | static; stationary
+C30-0398 | MAJOR | 정정하다 here = towering/tall (뜻), not "healthy" | I looked up at the tall trees that spread their branches vigorously.
+C30-0413 | MINOR | 제수 is younger brother's wife, so 동생 is a younger brother | My younger brother and his wife actively prepared for the ancestral rites.
+C30-0413 | GLOSS | 제수 = specifically a man's younger brother's wife | younger brother's wife
+C30-0416 | UNSURE | 제재를 주었다 rendered "gave disciplinary action"; strength and phrasing uncertain
+C30-0424 | MINOR | 저 인간 is contemptuous; "that person" loses register | Where does that jerk pick up such rude things to say?
+C30-0431 | UNSURE | "Your grades" assumes addressee; Korean subject unstated, 조만치 sense of "that much"
+C30-0455 | MINOR | 졸을 잡다 = capture a pawn, not "grab" | While playing janggi, I captured a pawn and lost my chariot.
+C30-0458 | GLOSS | 종단 = cutting lengthwise (vertical section), not "passing through" | cutting lengthwise; longitudinal section
+C30-0458 | UNSURE | "cross-section" for 종단 (vertical cut); may be longitudinal section
+C30-0531 | UNSURE | 계속 못살게 될 것 rendered "keep getting poorer"; may be keep living poorly
+C30-0560 | MINOR | 사장 = company president, not "CEO" | President Kim decides by intuition on the parts that are difficult to judge rationally.
+C30-0570 | MINOR | 진동시키다 here = shake; "vibrate violently" misleads for a boat in waves | A big wave rolled in and rocked the boat we were on.
+C30-0580 | MINOR | 진취적 = enterprising; "progressive disposition" misleads | Yu-min has an enterprising nature, working hard at anything for the sake of their dream.
+C30-0580 | GLOSS | 진취적 = actively pushing forward, not "progressive" | enterprising; go-getting
+C30-0581 | MINOR | 진취적 기세 = enterprising momentum; "progressive" misleads | The enemy was greatly surprised by our spirited, aggressive momentum.
+C30-0581 | GLOSS | 진취적 = actively pushing forward, not "progressive" | enterprising; go-getting
+C30-0633 | MINOR | "carelessly" added; 찍찍 is squeaky rubbing | Ji-su was wiping the window by rubbing it with a rag, which squeaked.
+C30-0647 | MINOR | 차장 = deputy department head, not "deputy manager" | My uncle was recently promoted from deputy department head to department head.
+C30-0647 | GLOSS | 차장 = deputy department head | deputy department head
+C30-0666 | MINOR | 발에 챈다 = keeps getting in my feet's way; "kicked against my feet" garbled | Because I had not cleaned the house in a long time, I kept tripping over trash.
+C30-0696 | MINOR | "Your Majesty" added; Korean only addresses a superior | I am overwhelmed that you regard this humble one so kindly.
+C30-0725 | MINOR | 초특급 = top-grade; "top-secret" adds secrecy | He heard top-grade information about a new corporate investment in advance from a junior.
+C30-0726 | MINOR | "first inning" invents baseball; Korean only says start of the match | Our country's players were piling up points overwhelmingly from the very start of the match.
+C30-0730 | MINOR | 아저씨 = a man (mister), not kin "an uncle" | When the elder passed away, a man climbed onto the roof and performed the soul-calling ritual.
+C30-0750 | MINOR | "Sincerely yours" added; 총총 = in haste | I have much more to say, but I will hastily put down my pen here.
+C30-0767 | MINOR | "cattle shed" contradicts pigs; 축사 = livestock shed | This is a livestock shed where dozens of pigs are raised.
+C30-0767 | GLOSS | 축사 is any livestock building; "cattle shed; pigpen; stable" too narrow | livestock shed; barn
+C30-0775 | MINOR | "to the monastery" not in Korean; 출가시키다 = make leave home | My parents sent my older brother out of the home and had him follow our uncle around to learn trade.
+C30-0777 | MINOR | "entered religious life" not in Korean; 출가 = left home | Seung-gyu left his hometown to earn money, went out on his own, and came back after succeeding.
+C30-0791 | MINOR | "prepared the cooking" garbled; 취사 준비 = meal preparation | When evening came, Mom prepared to cook the meal.
+C30-0795 | MAJOR | 치받다 = heave up from below; "rammed" is wrong sense | I heaved the stone he handed me up onto my head and carried it to another place.
+C30-0803 | UNSURE | 희롱을 당한 rendered "sexually harassed"; "sexual" may be added
+C30-0812 | MINOR | 침식 = sleeping and eating, not "meals and lodging" | The novelist, struck by inspiration, forgot sleep and meals and immersed themselves in writing.
+C30-0812 | GLOSS | 뜻 is sleeping and eating, not lodging | sleeping and eating
+C30-0813 | MINOR | 아저씨 = a man, not necessarily an "uncle" | The man I met after a long time looked gaunt, as if already consumed by illness.
+C30-0845 | MINOR | 탄력적 = springy/elastic; "flexible" loses spring | One could feel the overflowing energy in the dancers' springy movements.
+C30-0845 | GLOSS | "tensible" is not a normal word; 뜻 is springy | elastic; springy
+C30-0854 | MINOR | 생일을 챙기다 = mark/celebrate birthdays, not "prepare" them | Father was so busy with work that he could not even celebrate the children's birthdays.
+C30-0865 | MAJOR | 사장님 = company president, not "director"; "genre" for 직역 unsupported | The president bought up all the works with a folksy flavor from that region.
+C30-0865 | UNSURE | 직역 may be typo for 지역 (region); "genre" unverifiable
+C30-0959 | MINOR | 아내 here is the speaker's wife ("my"); "The wife's" loses that | My wife's words, which seemed to disregard me, set off my pent-up sorrow.
+C30-0984 | MAJOR | 필부 = woman here; "ordinary individuals" loses women being excluded | This work is open only to men who have done military service, and women are excluded.
+C30-1000 | MINOR | 하수 = low-skilled person, not "novice" (beginner) | Colleagues treated Min-jun, who did the work poorly, as an unskilled hand.
+END C30 (checked 1000 rows)
