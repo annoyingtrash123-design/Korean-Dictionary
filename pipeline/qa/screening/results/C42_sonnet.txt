@@ -1,0 +1,26 @@
+C42-0002 | MINOR | 체감 온도 = apparent/feels-like temperature, "sensory temperature" misleading | The perceived temperature hovered around minus ten degrees, and the cold was fierce.
+C42-0002 | GLOSS | not "sensory temperature" | apparent temperature; feels-like temperature
+C42-0005 | MINOR | 촬영 기사 sex not given; "cameraman" invents male | The camera operator carefully checked the camera, lights, and so on before shooting the photos.
+C42-0016 | UNSURE | "general children" awkward for 일반 아동들
+C42-0018 | GLOSS | "padding jumper" is not natural English | padded jacket; puffer jacket
+C42-0036 | UNSURE | "quick information ability" for 빠른 정보력 sounds off
+C42-0046 | UNSURE | gloss "be endowed" and sense of 주어지다 here (assigned problem)
+C42-0048 | GLOSS | "crumple" is wrong for 뭉치다 | clump together; form a lump
+C42-0052 | GLOSS | "phonograph" is not a sense of 녹음하다 | record (sound)
+C42-0056 | GLOSS | 조작하다 here = fabricate/falsify, not "forge" | fabricate; falsify; manipulate
+C42-0064 | UNSURE | "no face to meet my parents" literal for 체면이 없다/불효
+C42-0068 | GLOSS | 우리말 = Korean language | Korean (language)
+C42-0071 | GLOSS | 부정적 = negative, not "contradictory" | negative
+C42-0072 | GLOSS | 부정적 = negative, denying, not "contradictory" | negative; denying
+C42-0085 | GLOSS | "Winnie-the-Pooh" not in 뜻 | teddy bear; (cute) bear
+C42-0099 | UNSURE | 품이 크다 rendered "chest of the dress too big"; sense of 품 in context
+C42-0101 | MINOR | 체조 here = daily exercises; "gymnastics" suggests the sport | I start every morning with simple exercises.
+C42-0115 | GLOSS | 까다롭다 = demanding/strict, "complex; intricate" is off | demanding; strict; tricky
+C42-0118 | MINOR | 보고 따라 그렸다 = copied by looking, not "traced" | The child looked at the pattern of the butterfly and copied it onto drawing paper.
+C42-0122 | MINOR | 잘 따랐다 = was fond of/devoted to, not "followed" | Ji-su was devoted to her stepfather, as if he were her real biological father.
+C42-0140 | MINOR | 유치하다 here = young (age); "childish" adds a different sense | Yeong-su is still just a young child, so please do not scold too harshly even if they make a mistake.
+C42-0142 | GLOSS | 차비 = fare | fare; transportation fare
+C42-0147 | MINOR | 눈감다 = died (euphemism); "closed his eyes" reads literal | Grandfather passed away peacefully, surrounded by his family.
+C42-0162 | GLOSS | "popular" is not the sense of 일반적 | being general; being common; being universal
+C42-0163 | GLOSS | "popular" is not the sense of 일반적 | general; common; universal
+END C42 (checked 173 rows)

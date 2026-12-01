@@ -1,0 +1,92 @@
+C04-0001 | GLOSS | "freeze" is not this sense of chilling | cool; chill
+C04-0379 | GLOSS | "tower" misnames an open-walled pavilion | open pavilion
+C04-0532 | MINOR | an eye-roll is not a sidelong glare | I found Seunggyu's slick way of talking annoying, so I glared at him sideways.
+C04-0965 | MINOR | "some" is wrong; it is the class | The students in the class pooled money and paid their friend's surgery costs.
+C04-0995 | MAJOR | "Continentality climate" is not a continental climate | A continental climate has large day-night and summer-winter temperature gaps, unlike a maritime climate.
+C05-0157 | MAJOR | the parking spaces are too narrow | That lot's parking spaces are too narrow, so it is not suitable for large cars.
+C05-0157 | GLOSS | "luxury-sized" is wrong; it means a large vehicle | large vehicle; full-size car
+C05-0376 | MINOR | "했는지" is a guess, not a fact | His uniform was soaked with sweat, as if he had trained with all his energy.
+C06-0406 | GLOSS | strutting is a swagger; this is firm footsteps | with heavy, distinct steps
+C06-0449 | MINOR | the cloudy water resulted; "a water" is off | After the rice was washed, cloudy rice-washing water resulted.
+C06-0780 | MINOR | drops "again today" and that he was still not eating | Today again, Seunggyu was not eating, saying there was no tasty side dish.
+C07-0283 | MINOR | 모심기 is transplanting seedlings, not planting rice | From late spring to early summer, rice transplanting is in full swing in farming villages.
+C07-0673 | MINOR | 서운한 is feeling wronged, not merely sad | My former lover turned away looking let down, as if hurt by my heartlessness.
+C07-0907 | MAJOR | the country fell on hard times | As the country fell on hard times, schools too are running campaigns such as passing uniforms on to younger students.
+C07-0971 | MINOR | the tip splayed out of shape, not worn down | After long use, the toothbrush tip was completely splayed.
+C08-0265 | MINOR | 후드득 is a patter, not a thud | When people shook the base of the palm trunk, the coconuts pattered down.
+C08-0478 | MAJOR | a half-full bottle, and the sugar is still leaking | A half-full bottle broke, and the sugar inside is leaking through the crack.
+C08-0478 | GLOSS | a bottle about half full, not half a bottle | half-full bottle
+C08-0489 | MINOR | adds bowls and plates not in the sentence | Neat food was served in a formal tableware set on the table that was brought out.
+C09-0073 | GLOSS | the sense is purely harmful, not merely useless | nothing but harmful; all harm and no good
+C10-0018 | MAJOR | iron fire chopsticks, not tongs | With fire chopsticks, I raked the ashes in the brazier and picked out an ember.
+C10-0018 | GLOSS | iron chopsticks for a brazier, not tongs | brazier chopsticks; fire chopsticks
+C10-0202 | MINOR | division of labor, not specialization | Since all the work is divided up, we need only work hard at our assigned tasks.
+C10-0786 | MINOR | puffed snacks, not rice cakes | Jisu, who is on a diet, is eating puffed rice snacks instead of rice.
+C11-0727 | MINOR | 석학 is an eminent scholar, not merely famous | Professor Kim, a renowned great scholar, devoted almost a whole lifetime to research.
+C12-0246 | MINOR | 소송장 is a complaint, not a case file | A friend on the way to file a complaint got a threatening call from the defendant.
+C12-0246 | GLOSS | the document submitted to request judgment | complaint; written claim
+C12-0575 | MAJOR | rusty water soaked the rag, not stains | When I cleaned the basement after a long time, the rag was soaked with rusty water.
+C12-0575 | GLOSS | rust-leached water, not stains | rusty water
+C12-0704 | MINOR | 수북이 means heaped high, not merely piled | In the yard, fallen leaves Grandfather had swept together were heaped high.
+C12-0958 | MAJOR | 남겼다 is past, not a present habit | Our shop made an average net profit of more than two million won a day.
+C13-0481 | MAJOR | literal thread end; "clue" adds a figurative sense | The skein was so tangled that I could not find even a single loose end.
+C13-0853 | MINOR | bit the lip; "clenched my lips" is unnatural | I bit my lip hard.
+C14-0391 | MINOR | time "must have been" short, not a plain fact | Though time must have been short, Assistant Manager Kim somehow finished the work.
+C14-0470 | MINOR | no "I"; the knot would not come undone | The crisscross knot would not come undone, however hard one tried.
+C14-0470 | GLOSS | a tangled crisscross, not a winding path | in a tangled crisscross
+C14-0547 | MAJOR | 엉치뼈 is the sacrum, not the tailbone | I fell and struck my buttocks hard, and my sacrum cracked.
+C14-0637 | MINOR | unlike how it looked, not specifically the outside | The cheap inn room I rented was clean, unlike how it looked.
+C14-0984 | MAJOR | 예년 is an ordinary year, not previous years | The crime arrest rate stayed at a level similar to an ordinary year.
+C15-0120 | MAJOR | 오색 is five colors, not merely multicolored | Five-colored flags were waving, as always, in the sky over the elementary school playground on its autumn sports day.
+C15-0670 | MINOR | the children are only inferred, and it resounded | The ceiling kept thudding, as if children were romping upstairs.
+C15-0696 | MAJOR | "inspired awe" is not in the sentence | Jisu walked among the high buildings towering overhead.
+C15-0839 | GLOSS | not a surgical operating room | operator's cab; control room
+C15-0855 | MAJOR | she met a robber; it does not say she was robbed | After meeting a robber and being startled, Jisu barely calmed her pounding heart.
+C16-0449 | MAJOR | 신비하게 means mysteriously and modifies the depicting | He mysteriously depicted the movements of a woman moving rhythmically in the moonlight.
+C16-0500 | MINOR | "you" is not in the exclamation | Ha ha! How ridiculous!
+C16-0656 | MINOR | chose the furniture; did not set it up | I chose a table and chairs in order to put a reception set in the room for guests.
+C16-0657 | MAJOR | 응접실 is a reception room, not a living room | I first led the guest to the reception room and served tea.
+C16-0657 | GLOSS | a room for receiving guests, not a living room | reception room; parlor
+C17-0409 | MINOR | "each" is not stated | The advertising company held an idea contest and awarded one million won to the selected works.
+C18-0374 | MINOR | "From the debut" is ungrammatical | From her debut, Jisu drew attention as a promising actress with real acting skill.
+C18-0816 | MINOR | 전철 is the subway, not a train | Seung-gyu, finding it a hassle to buy a ticket for every subway ride, bought a prepaid pass.
+C18-0901 | MINOR | "her daughter," not "the daughter" | Jisu mixed formula in a baby bottle for her daughter.
+C19-0107 | MINOR | tree planting, not necessarily reforestation | Because the mountains lacked trees, an afforestation project was carried out.
+C19-0487 | GLOSS | a brief heavy pour, not merely "quickly" | in a sudden short downpour
+C20-0437 | MINOR | 출장 means business trips, not travel in general | Section Chief Kim and spouse often go abroad on business, so a nanny handles the childcare and housework.
+C21-0370 | MINOR | youth from age twenty, not childhood | I lived alone from age twenty, so I spent my youth lonely.
+C21-0374 | MINOR | seats for invited guests, not merely reserved | We were shown to the guest seats prepared right in front of the stage.
+C21-0374 | GLOSS | a seat set for an invited person | guest seat; invitee's seat
+C21-0764 | MINOR | 아주머니 is a middle-aged woman | A middle-aged woman missed her step, and the water in the bucket she was carrying sloshed out.
+C22-0735 | MINOR | a piercing realization, not mere insight | Gaining a piercing realization through training, he left the secular world and went into the mountains.
+C22-0900 | MAJOR | giving the drug, not specifically injections | Minjun, who had cancer surgery, is being given anticancer drugs.
+C23-0025 | MINOR | "criticized that" is ungrammatical | He criticized vested interests for enjoying all kinds of special favors.
+C23-0096 | GLOSS | fresh green, not blue | fresh and green
+C23-0409 | GLOSS | the headword is passive | be disparaged; be devalued
+C23-0570 | MINOR | "we are a relationship" is ungrammatical | Ours is a relationship in which we truly understand and embrace each other.
+C23-0583 | MINOR | came under suspicion, not formally accused | Recently, a large-company chairman came under suspicion of tax evasion.
+C23-0970 | MINOR | countries do not believe; Islamic countries | In Islamic countries, Christians suffer all kinds of abuse and persecution.
+C24-0127 | MINOR | 한가락 means quite skilled, not "some skill" | Since they applied to the dance club, everyone was quite good at dancing.
+C24-0919 | MINOR | 천진난만 is naive, not carefree | Ji-su, the only daughter of a rich family, grew up in comfort and is innocently naive.
+C25-0644 | MINOR | tall and graceful, not merely tall | Along the main street, tall, graceful ginkgo trees were planted in neat rows.
+C27-0012 | MINOR | 살짝 is lightly or on the sly, not quietly | Minjun lightly marked the book in which he had tucked the emergency cash.
+C27-0265 | MINOR | "informal" is not in the Korean | A man who had been suspected of a crime was released from confinement and was free after ten months.
+C27-0265 | GLOSS | confinement to a place; "informal" is not in the sense | confinement; house arrest
+C27-0449 | MAJOR | 정찰 is reconnaissance, not routine patrol | At night, our local police scouted the area, focusing on dangerous zones.
+C27-0449 | GLOSS | scouting a situation, not spying on someone | reconnaissance; scouting
+C27-0623 | MAJOR | why know that, not "what do you need it for" | Why do you keep asking? What do you mean to do by finding that out?
+C27-0773 | MINOR | the idiom means intimate closeness, not "illuminate" | We are old friends, close enough to see into each other's hearts.
+C27-0791 | MINOR | 화려하다 is splendid, not "bright" | This work caught the viewers' eyes with splendid, vivid sensory description.
+C27-0791 | GLOSS | sensory, not sexually sensual | sensory; stimulating the senses
+C27-0942 | MINOR | 지수 is she, not they | Jisu was so angry that she went on in a passionate tone.
+C29-0086 | MINOR | it fails to keep out the cold, not just insulation | This house is so big that it does not keep the cold out well in winter.
+C29-0144 | MAJOR | 붕어 is a crucian carp, not a goldfish | The crucian carp in the fishbowl was opening and closing its mouth.
+C30-0025 | MINOR | death was near; it does not say they died | The sick elderly person wrote a will for the family as death approached.
+C30-0310 | MINOR | they are movements continuing since the previous century | The new art forms that developed in the twentieth century are in fact movements that have existed since the previous century.
+C30-0574 | MINOR | 운동가 is an activist, not a leader | An activist who thinks progressively put action before words.
+C30-0965 | MAJOR | wild reckless driving, not ordinary speeding | Seung-gyu was caught driving recklessly fast in a car and was fined.
+C31-0096 | GLOSS | a coy little ho-ho laugh, not "winningly" | laugh coyly; give a soft ho-ho laugh
+C31-0161 | MINOR | 덧나다 means the wound festered | The wound festered, and in the end it left a scar.
+C32-0615 | MINOR | 분위기 is his aura; "gloomy" and "mood" are added | He went about in clothes as dark as his aura, so he always looked drab.
+C34-0705 | MINOR | 통역 is interpreting, not translating | Yumin works interpreting Korean into Japanese.
+END R02 (checked 500 rows)
