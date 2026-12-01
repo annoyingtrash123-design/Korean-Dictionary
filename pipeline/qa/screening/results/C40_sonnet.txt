@@ -1,0 +1,128 @@
+C40-0011 | GLOSS | 뜻 is front and back; "being immediate" unsupported | front and back
+C40-0012 | UNSURE | 전후하여 sense: "one after another" vs "around the same time as"
+C40-0022 | GLOSS | 절하다 = bow, not prostrate | bow
+C40-0032 | GLOSS | "complaint office" not in 뜻 | reception office; place where documents or money are received
+C40-0034 | UNSURE | 한 달째로 접어들다: "second month" vs "one-month mark"
+C40-0036 | MAJOR | 늦게서야 = only late, not "only recently" | I only learned late of Teacher Kim's death notice.
+C40-0041 | GLOSS | "be made" is not a sense of 정돈되다 | be tidied up; be put in order
+C40-0042 | GLOSS | "make" not in 뜻 | tidy; put in order
+C40-0043 | UNSURE | 먹이고 재우다 / 정들기 마련 rendering strength
+C40-0047 | GLOSS | 정보화 = informatization, not digitization | informatization
+C40-0048 | GLOSS | noun gloss "normality" for 것-type 정상적 | being normal
+C40-0050 | GLOSS | 정성 = sincere devotion, not "heart" | devotion; sincerity
+C40-0053 | UNSURE | 정장하다 = dress formally; "dress up" strength
+C40-0060 | GLOSS | 정치하다 = govern, not practice politics | govern; rule
+C40-0062 | MINOR | 제거된 is passive: dishes already drained, not removing water | Jisu used the dishes from which the water had been removed after washing up.
+C40-0072 | UNSURE | gloss "schedule; time" for 정한 시간
+C40-0089 | MINOR | "Eating" added; Korean is adding seasoning to food | Adding a lot of artificial seasoning to food is not good for health.
+C40-0089 | GLOSS | 조미료 = seasoning | seasoning
+C40-0092 | UNSURE | 조심조심했다 "step by step" added?
+C40-0152 | UNSURE | 피나는 연습 rendered "painful practice"; 스스로를 준비시키다 nuance
+C40-0153 | GLOSS | 뜻 is outstanding in talent and looks | outstanding; handsome
+C40-0157 | GLOSS | 중간중간 = here and there in between | at intervals; here and there
+C40-0163 | GLOSS | 중기 = middle period | mid-period; middle stage
+C40-0167 | UNSURE | 뜻 is poisonous property but sentence means addictive
+C40-0174 | MINOR | 언니 is the speaker's older sister; "the" wrong, "downtown" awkward | After a long time, I went out to the downtown area with my older sister and looked at pretty clothes.
+C40-0187 | MINOR | "instant dishes" misleading; 즉석요리 = food cooked on the spot | Min-jun enjoyed dishes that a chef cooks to order right in front of the diners at the restaurant.
+C40-0187 | GLOSS | not instant food; made on the spot | food cooked on the spot
+C40-0188 | GLOSS | "multiplied amount" is wrong | amount of increase
+C40-0194 | GLOSS | 증명되다 = be proved | be proved; be demonstrated
+C40-0208 | MINOR | 지도되다 passive misrendered "was instructed"; content was designed for self-study | The textbook content was designed so that students could study on their own.
+C40-0213 | GLOSS | "obstruent" wrong | antidiarrheal; antidiarrheal medicine
+C40-0214 | UNSURE | 지시된 숫자 "shown" vs "pointed out"
+C40-0217 | MAJOR | 지원되다 passive: sent in support, not "volunteered" | An officer of outstanding ability was sent to support the special operation.
+C40-0230 | GLOSS | stray "#" in gloss | leader; head; commander
+C40-0240 | GLOSS | 진단서 = medical certificate of diagnosis | medical certificate; diagnosis certificate
+C40-0243 | GLOSS | 진담 = serious words, not "truth" | serious remark; words meant seriously
+C40-0245 | UNSURE | 진로를 방해하며: whose path/driver's view reading
+C40-0258 | UNSURE | 손색이 없다 rendered "no shame"; 진출시키다 object sense
+C40-0265 | GLOSS | 짐작되다 = be guessed, not estimated | be guessed; be surmised
+C40-0266 | GLOSS | 짐작하다 = guess | guess; surmise
+C40-0285 | MINOR | 아저씨 = a man, not "uncle"; 주정을 부리다 = act drunk, not tantrum | The man who had drunk a lot and was making a drunken scene was kicked out of the shop.
+C40-0286 | GLOSS | 뜻 is come hurriedly to meet someone | come hurrying to
+C40-0292 | GLOSS | "hotpacking; coldpacking" is not natural English | compress; hot or cold pack
+C40-0300 | UNSURE | 뜻 vs sentence sense (distinctiveness) and "differentiation" rendering
+C40-0301 | MAJOR | 아들인 오빠: brother is the boy, not grandmother's son | Grandmother discriminated between my older brother, the boy, and me, the girl.
+C40-0306 | GLOSS | passive "be mistaken", not active "delude" | be mistaken for; be misperceived
+C40-0322 | MINOR | 찻길 is a rail track lying across the way, not "road crossed by" | On the way home from school, a railway lies across the path and trams pass along it.
+C40-0326 | GLOSS | 창가 = place by the window | the area by the window
+C40-0328 | GLOSS | 창문가 = place by the window | the area by the window
+C40-0330 | UNSURE | 창작 프로그램 "creative programs" vs original programs
+C40-0337 | GLOSS | 찾아뵈다 = visit an elder | visit (an elder or superior)
+C40-0338 | GLOSS | 찾아뵙다 = visit an elder | visit (an elder or superior)
+C40-0339 | UNSURE | "out of concern" added to 건강을 생각하여
+C40-0345 | MINOR | "plastic" not in 뜻; hard flat sheet put under paper | I put a hard backing sheet under the paper when writing, and my handwriting seemed to come out better.
+C40-0345 | GLOSS | "plastic" not in 뜻 | writing board; hard backing sheet
+C40-0355 | UNSURE | gloss "griddle" not in 뜻 (iron plate)
+C40-0360 | MINOR | 유독 = especially, not "uniquely" | This year's weather in early autumn was especially clear and bright.
+C40-0390 | GLOSS | 쳇 is an interjection of annoyance, "man" wrong | tch; humph
+C40-0401 | GLOSS | 초승달 = crescent moon, not new moon | crescent moon
+C40-0404 | UNSURE | 초장 gloss/translation chojang vs vinegared soy sauce
+C40-0425 | GLOSS | 추워하다 = feel cold, not complain | feel cold
+C40-0428 | MINOR | "the boat" added; Korean only says force pushing the sail | Because the wind blows strongly, the force that pushes the sail forward is strong.
+C40-0433 | UNSURE | 추측되다 rendered "estimated"; gloss "be guessed"
+C40-0435 | GLOSS | "corrupt" not in 뜻; 추하다 = unsightly, unseemly | ugly; unseemly; unsightly
+C40-0451 | UNSURE | 가장 먼저 배턴을 넘겨서: who passes first, order of runners
+C40-0452 | UNSURE | 안내원 rendered "clerk"; attendant/guide
+C40-0470 | GLOSS | ungrammatical passive gloss | collide; clash
+C40-0476 | MINOR | 합격 = accepted, "passed the exam" added | Yu-min was accepted by a large company today and is leaving job-seeker status behind.
+C40-0480 | UNSURE | 집중 치료실 = intensive care unit; "intensive treatment room" odd
+C40-0488 | MINOR | 아주머니 = a woman, not "auntie" | The woman looked after me warmly, even more than a biological mother would.
+C40-0494 | UNSURE | 유독 나를 예뻐하셨다: "favored me above all cousins" vs "especially among"
+C40-0496 | GLOSS | 친형제 = siblings born of same parents | biological siblings
+C40-0501 | GLOSS | "trump" wrong for 카드놀이 | card game; playing cards
+C40-0511 | GLOSS | 커피포트 = electric kettle for boiling water | electric kettle
+C40-0554 | UNSURE | 큰방 = main room of the eldest; "big room" loses sense
+C40-0564 | MINOR | 줄였다 = she altered it; "had ... taken in" adds a tailor | Jisu took in her school uniform skirt so it fit tightly.
+C40-0573 | GLOSS | 탈출시키다 = help escape, not extricate | let escape; set free
+C40-0596 | MINOR | 토픽 here = story title, not "topic" | After writing a story, choosing a title is not an easy task.
+C40-0597 | UNSURE | 통계 gloss "estimation" vs 뜻 rough calculation; 통계를 잡다 usage
+C40-0603 | GLOSS | 통신하다 = convey news per 뜻 | convey news; report
+C40-0608 | MINOR | "they" for 유민 (house: she) | Yu-min said her chubby body was a source of insecurity and that she wanted to lose weight.
+C40-0618 | UNSURE | 두 배 더 늘렸다: doubled vs tripled
+C40-0619 | MAJOR | 수십 억 원 = billions of won, not tens of billions; 씩 not "each time" | The company invested billions of won in advertising and actively promoted its new product.
+C40-0636 | GLOSS | gloss is a truncated sentence | tip; gratuity
+C40-0657 | GLOSS | gloss is a truncated English sentence | padding; padded clothing
+C40-0660 | GLOSS | "panties" wrong for men's 팬츠 | underpants; briefs
+C40-0663 | GLOSS | gloss is a truncated English sentence | pedal
+C40-0665 | GLOSS | PET should be capitalised, not "pet" | PET bottle
+C40-0678 | GLOSS | gloss is an English sentence, not a gloss | pyeong (unit of land area)
+C40-0679 | GLOSS | 평가되다 = be evaluated, not estimated | be evaluated; be appraised
+C40-0679 | MINOR | title 작가 dropped | The painting by the artist Kim this time was evaluated as a masterpiece.
+C40-0702 | GLOSS | 표준말 = standard language, not official language | standard language
+C40-0703 | GLOSS | 표준어 = standard language | standard language
+C40-0704 | MINOR | "his" invented; 작가 has no sex | The writer's worldview came through well in their works.
+C40-0709 | UNSURE | 프로그래머 as film-festival programmer judging; sense/title rendering
+C40-0714 | UNSURE | 플러스하였다 "added the perfection": contributed sense
+C40-0720 | GLOSS | 피서 = escaping summer heat | escaping the summer heat
+C40-0764 | UNSURE | "my glass" added; 따라 주었다 recipient not stated
+C40-0772 | MINOR | 훨씬 줄어든다 = far fewer than morning; English reads as bigger drop | At midday, there are far fewer passengers on the subway and buses than in the morning.
+C40-0806 | UNSURE | 뜻 says discuss/consult but English says "agreed on"
+C40-0811 | GLOSS | noun-like "complaint" for verb 항의하다 | protest; complain
+C40-0832 | MINOR | 까맣게 그을리다 = get tanned dark, not "scorched" | My face was tanned dark by the hot sun.
+C40-0840 | MINOR | 향초 here = incense and candles, not "incense candles" | The monk placed incense and candles in front of the Buddha statue.
+C40-0861 | UNSURE | 현실적인 이유 "practical reason" vs "realistic reason"
+C40-0870 | MINOR | "them" for 유민 (house: she) | Yu-min is kind and cheerful to everyone, so the more you see her, the more you like her.
+C40-0884 | GLOSS | brand name "Kleenex"; 화장지 here = soft tissue paper | tissue paper
+C40-0885 | UNSURE | 뜻 is story title but English says "topic"
+C40-0891 | GLOSS | "intermediate" is an adjective; verb means mediate | reconcile; mediate
+C40-0897 | GLOSS | causative 확인시키다 lost | make confirm; have verified
+C40-0912 | UNSURE | 활달한 기개 "lively and open spirit" vs 뜻 broad-minded
+C40-0923 | GLOSS | causative; not intransitive "recover" | restore; bring back
+C40-0937 | MINOR | "their" for 유민 (house: she) | Yu-min reflected on not having been dutiful to her parents.
+C40-0095 | GLOSS | 뜻 is made up as if true; "forged" is narrower | be fabricated; be manipulated
+C40-0098 | UNSURE | 조화된 모습 "blended in" vs got along; gloss "go with"
+C40-0109 | UNSURE | 마지막 시험이 끝나야 종강이었다 nuance
+C40-0111 | MINOR | 종량제 = volume-based fee system, "pay-as-you-go" misleads | The volume-based fee system is quite effective in reducing the amount of food waste.
+C40-0111 | GLOSS | 종량제 = system charging by weight or volume | volume-based fee system
+C40-0112 | GLOSS | 종류별 = by type | by type; by category
+C40-0132 | GLOSS | 주목되다 = attract attention | attract attention; be noted
+C40-0133 | GLOSS | 주문서 = order form | order form
+C40-0139 | GLOSS | 주인아주머니 = landlady/woman owner, not hostess | landlady; proprietress
+C40-0144 | MINOR | "the staff member" added; Korean has no agent | When the parking voucher was put into the machine at the parking lot, the gate opened.
+C40-0957 | GLOSS | noun gloss for verb 휴강하다 | cancel a class; cancel a lecture
+C40-0979 | UNSURE | 나무 as "tree" vs wood/lumber for furniture
+C40-0983 | MINOR | 약 here is a desiccant, not "medicine" | I put a moisture absorber in the closet.
+C40-0992 | GLOSS | 희생되다 is passive, "sacrifice" is active | be sacrificed; fall victim
+C40-1000 | MINOR | "her" hair missing; 마지막으로 = as the final step, not "at last" | Yu-min finished getting ready to go out by neatly combing her hair as the last step.
+END C40 (checked 1000 rows)
