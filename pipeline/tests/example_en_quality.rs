@@ -141,6 +141,29 @@ fn he_and_she_pronouns_are_kept() {
     report("pronoun 그/그녀 not rendered as he/she", bad);
 }
 
+/// The stock characters have a fixed sex in house style (승규/민준 he, 지수/유민 she); a random audit found them
+/// rendered as singular "they" (80 rows fixed). A row naming exactly one of them whose English still has a they-form
+/// must be listed in `pronoun_they_ok.tsv` (reviewed: the pronoun means something or someone else).
+#[test]
+fn named_people_are_not_they() {
+    const OK: &str = include_str!("../data/pronoun_they_ok.tsv");
+    const THEY: &[&str] = &["they", "them", "their", "theirs", "themselves", "themself"];
+    let ok: std::collections::HashSet<(&str, &str, &str)> = OK
+        .lines()
+        .filter(|l| !l.is_empty() && !l.starts_with('#'))
+        .map(|l| { let f: Vec<&str> = l.split('\t').collect(); (f[0], f[1], f[2]) })
+        .collect();
+    let mut bad = Vec::new();
+    for r in rows() {
+        let named = ["지수", "유민", "승규", "민준"].iter().filter(|n| r.ko.contains(*n)).count();
+        let en = r.en.replace("They say", "").replace("they say", "");
+        if named == 1 && words(&en).iter().any(|w| THEY.contains(&w.as_str())) && !ok.contains(&r.key) {
+            bad.push(format!("line {}: they-form for a named person? fix it, or list the row in pronoun_they_ok.tsv: {} | {}", r.line, r.ko, r.en));
+        }
+    }
+    report("승규/민준 = he, 지수/유민 = she, not they", bad);
+}
+
 #[test]
 fn the_checks_catch_known_mistakes() {
     // names

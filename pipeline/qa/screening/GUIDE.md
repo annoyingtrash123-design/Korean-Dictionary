@@ -231,3 +231,14 @@ trusting the English (C); (2) they compared each content word's exact action and
 (3) they treated body-part, weather and set phrases as units (B); (4) they read endings like -는지, -면, -게 되다
 (D); (5) they converted times and amounts and checked singular vs plural (F); (6) they checked every gloss item
 for spelling, voice and register (K).
+
+## Learnings from the random audits (R01 Gemini, R03 ChatGPT, 2026-12)
+500 rows the screen had passed, re-checked by an outside model: 5 (R01) and 8 (R03) wrong translations (1–1.6%),
+1 and 10 wrong glosses. What slipped through:
+- **they/them for a stock character** (승규/민준 = he, 지수/유민 = she): 80 rows fixed in bulk; now a build test
+  (`named_people_are_not_they`, exceptions reviewed in `pipeline/data/pronoun_they_ok.tsv`).
+- **Glosses read too lightly**: a gloss that is a noun for a verb (질색하다 "hatred"), not English ("sight of eyes"),
+  or another sense of the word (커피 "coffee fruit", 힝 "honk", 자르르하다 "greasy"). Check every gloss against ko_def.
+- **Pejorative or register lost**: 발호 "flourish" (→ run rampant), 후진 동네 "poor" (→ run-down), 얌체 "free rider".
+- **Numbers and small additions**: 오십 반생 "over fifty years"; added words like "outfit" for 행장.
+- **그 inside 그야말로/그야**: "그야말로" after a modifier is 그 + 야말로 = he, not "truly … the person".
