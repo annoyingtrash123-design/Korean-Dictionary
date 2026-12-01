@@ -1,0 +1,517 @@
+[
+ {
+  "ext_id": "14041",
+  "sense": "0",
+  "ex": "7",
+  "ko": "김 씨는 아내 몰래 다른 여성들과 성관계를 가져 오다 간음죄로 체포되었다.",
+  "decision": "fix",
+  "en_new": "Kim, who had been having sexual relations with other women behind his wife's back, was arrested for the crime of adultery.",
+  "note": "씨: drop Mr.; his kept (아내)"
+ },
+ {
+  "ext_id": "15283",
+  "sense": "0",
+  "ex": "6",
+  "ko": "김 과장은 이번 프로젝트의 성공에 자신의 역할이 컸다며 공치사를 하였다.",
+  "decision": "fix",
+  "en_new": "Section Chief Kim boasted about their own large role in the success of this project.",
+  "note": "과장 = section chief"
+ },
+ {
+  "ext_id": "16327",
+  "sense": "0",
+  "ex": "4",
+  "ko": "김 씨는 최근 고환에 통증을 느껴 병원을 찾았다.",
+  "decision": "fix",
+  "en_new": "Kim recently felt pain in his testicle and visited the hospital.",
+  "note": "씨: drop Mr.; his kept (testicle)"
+ },
+ {
+  "ext_id": "18703",
+  "sense": "0",
+  "ex": "4",
+  "ko": "김 씨는 돈을 내 놓으라고 나에게 공갈을 했다.",
+  "decision": "fix",
+  "en_new": "Kim threatened me to hand over money.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "19569",
+  "sense": "0",
+  "ex": "7",
+  "ko": "금실이 좋은 우리 사장님 내외분은 항상 같이 다니신다.",
+  "decision": "fix",
+  "en_new": "Our company president and spouse, whose marriage is harmonious, always go out together.",
+  "note": "사장 = company president"
+ },
+ {
+  "ext_id": "20827",
+  "sense": "0",
+  "ex": "4",
+  "ko": "유명 가수 이 씨가 일본을 방문해 콘서트를 열어 일본 열도를 뜨겁게 달구었다.",
+  "decision": "fix",
+  "en_new": "The famous singer Lee visited Japan and held a concert that set the Japanese archipelago ablaze.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "21989",
+  "sense": "0",
+  "ex": "6",
+  "ko": "김 씨는 미국인 아내와 결혼하여 미국 영주권을 취득하였다.",
+  "decision": "fix",
+  "en_new": "Kim obtained a U.S. permanent residency by marrying his American wife.",
+  "note": "씨: drop Mr.; his kept (아내)"
+ },
+ {
+  "ext_id": "23754",
+  "sense": "0",
+  "ex": "6",
+  "ko": "산을 거쳐온 아저씨의 신발은 흙투성이였다.",
+  "decision": "fix",
+  "en_new": "The man who had come through the mountains had shoes caked in mud.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "25574",
+  "sense": "0",
+  "ex": "5",
+  "ko": "아저씨는 마치 걸신들린 사람처럼 정신없이 밥을 먹었다.",
+  "decision": "fix",
+  "en_new": "The man ate his rice frantically, as if he were possessed by a ravenous hunger.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "26237",
+  "sense": "0",
+  "ex": "4",
+  "ko": "나는 얼마 전 큰아버지의 장례식에서 오촌 아저씨를 처음 뵈었다.",
+  "decision": "keep",
+  "note": "오촌 아저씨 is an actual relative; uncle correct"
+ },
+ {
+  "ext_id": "26745",
+  "sense": "0",
+  "ex": "5",
+  "ko": "힘센 아저씨는 무거운 박스를 거뜬하게 들어서 단번에 옮겼다.",
+  "decision": "fix",
+  "en_new": "The strong man lifted the heavy box with ease and moved it in one go.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "27891",
+  "sense": "0",
+  "ex": "5",
+  "ko": "옆집 아저씨는 사업이 실패한 후로 매일 곰방대만 뻑뻑 빨고 있다.",
+  "decision": "fix",
+  "en_new": "Since his business failed, the man next door has been puffing away at his short pipe every day.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "28100",
+  "sense": "0",
+  "ex": "5",
+  "ko": "얼마간의 땅덩이를 가지고 거들먹대는 아저씨의 모양이 우습다.",
+  "decision": "fix",
+  "en_new": "The man, with just a small plot of land, strutting about with airs, looks ridiculous.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "30395",
+  "sense": "0",
+  "ex": "7",
+  "ko": "수척한 모습의 옆집 아저씨는 결핵에 걸려 피가 섞인 기침을 자주 하셨다.",
+  "decision": "fix",
+  "en_new": "The gaunt man next door, who had tuberculosis, often coughed up blood-tinged phlegm.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "34931",
+  "sense": "0",
+  "ex": "7",
+  "ko": "아저씨는 과거 구금 생활 중에 당한 고문으로 다리를 절뚝이신다.",
+  "decision": "fix",
+  "en_new": "The man limps because of torture he suffered during his past detention.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "36986",
+  "sense": "0",
+  "ex": "5",
+  "ko": "시위를 하던 아저씨는 경찰들과의 몸싸움 중 구둣발에 밟혔다.",
+  "decision": "fix",
+  "en_new": "During a scuffle with police, the man who was protesting was trampled by a boot.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "37261",
+  "sense": "0",
+  "ex": "5",
+  "ko": "김 과장은 업무 능력이 뛰어나서 자신이 관여된 프로젝트는 모두 성공시킨다.",
+  "decision": "fix",
+  "en_new": "Section Chief Kim has outstanding work ability, so they make every project they are involved in succeed.",
+  "note": "과장 = section chief"
+ },
+ {
+  "ext_id": "38474",
+  "sense": "0",
+  "ex": "6",
+  "ko": "아주머니는 학비를 스스로 벌겠다는 지수의 기특한 생각을 듣고 매우 흐뭇해하셨다.",
+  "decision": "fix",
+  "en_new": "The woman was very pleased to hear Jisu's commendable idea of earning her own tuition.",
+  "note": "아주머니 = woman, no kinship shown"
+ },
+ {
+  "ext_id": "39544",
+  "sense": "0",
+  "ex": "3",
+  "ko": "술에 잔뜩 취한 아저씨가 깽판을 치는 바람에 잔치 분위기가 깨졌다.",
+  "decision": "fix",
+  "en_new": "A heavily drunk man made a mess of things, and the festive mood was ruined.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "39931",
+  "sense": "0",
+  "ex": "5",
+  "ko": "사장님은 우리 부서에 가장 많은 액수의 금일봉을 주셨다.",
+  "decision": "fix",
+  "en_new": "The company president gave our department the largest sum of money as a gift.",
+  "note": "사장 = company president"
+ },
+ {
+  "ext_id": "47212",
+  "sense": "0",
+  "ex": "3",
+  "ko": "애처가로 소문이 난 박 씨는 모임에 갈 때 항상 아내와 동석을 한다.",
+  "decision": "fix",
+  "en_new": "Park, who is known as a devoted husband, always sits with his wife when going to a gathering.",
+  "note": "씨: drop Mr.; his kept (아내)"
+ },
+ {
+  "ext_id": "48376",
+  "sense": "0",
+  "ex": "4",
+  "ko": "알고 보니 김 씨는 의사 면허가 없는 돌팔이였다.",
+  "decision": "fix",
+  "en_new": "As it turned out, Kim was a quack with no medical license.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "49491",
+  "sense": "0",
+  "ex": "5",
+  "ko": "어릴 때 당숙 아저씨가 집에 자주 오셔서 놀아 주시곤 한 기억이 있다.",
+  "decision": "keep",
+  "note": "당숙 아저씨 is an actual relative (father's cousin)"
+ },
+ {
+  "ext_id": "54409",
+  "sense": "0",
+  "ex": "6",
+  "ko": "김 씨가 이 서류를 복제한 것은 명백한 위법이다.",
+  "decision": "fix",
+  "en_new": "Kim's copying of this document is a clear violation of the law.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "55754",
+  "sense": "0",
+  "ex": "5",
+  "ko": "김 의원은 불법으로 정치 자금을 모금한 혐의로 기소되었다.",
+  "decision": "fix",
+  "en_new": "Lawmaker Kim was indicted on suspicion of illegally raising political funds.",
+  "note": "의원 = lawmaker"
+ },
+ {
+  "ext_id": "56308",
+  "sense": "0",
+  "ex": "3",
+  "ko": "서른도 안 된 나이에 미망인이 된 김 씨는 어린 아들만 보고 살게 되었다.",
+  "decision": "fix",
+  "en_new": "Kim, who became a widow before even reaching thirty, came to live caring only for her young son.",
+  "note": "씨: drop Mrs.; her kept (미망인)"
+ },
+ {
+  "ext_id": "57215",
+  "sense": "0",
+  "ex": "5",
+  "ko": "박 의원의 발의가 정식 안건으로 채택되었다.",
+  "decision": "fix",
+  "en_new": "Lawmaker Park's proposal was adopted as an official agenda item.",
+  "note": "의원 = lawmaker"
+ },
+ {
+  "ext_id": "57294",
+  "sense": "0",
+  "ex": "5",
+  "ko": "남편을 일찍 여의고 아이도 잃고 자신도 불치병에 걸린 김 씨는 박복한 사람이다.",
+  "decision": "fix",
+  "en_new": "Kim, who lost her husband early, lost her child, and herself contracted an incurable disease, is an unfortunate person.",
+  "note": "씨: drop Mrs.; her kept (남편)"
+ },
+ {
+  "ext_id": "57434",
+  "sense": "0",
+  "ex": "7",
+  "ko": "김 씨는 마약 밀반입 혐의로 경찰에 구속되었다.",
+  "decision": "fix",
+  "en_new": "Kim was arrested by the police on suspicion of smuggling drugs.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "58145",
+  "sense": "0",
+  "ex": "5",
+  "ko": "사무실로 찾아가 보았지만 김지수 씨는 자리에 없었다.",
+  "decision": "fix",
+  "en_new": "I went to the office to look for them, but Kim Jisu was not at their desk.",
+  "note": "씨: drop Ms.; sex unstated, singular they"
+ },
+ {
+  "ext_id": "59397",
+  "sense": "0",
+  "ex": "10",
+  "ko": "부검 결과 이 씨의 사인은 뇌출혈이었다.",
+  "decision": "fix",
+  "en_new": "According to the autopsy results, Lee's cause of death was a cerebral hemorrhage.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "59520",
+  "sense": "0",
+  "ex": "4",
+  "ko": "이 씨 아저씨의 본관은 전주이다.",
+  "decision": "keep",
+  "note": "Mr. renders 아저씨 (mister); male stated"
+ },
+ {
+  "ext_id": "59854",
+  "sense": "0",
+  "ex": "12",
+  "ko": "김 씨는 시골에 집을 지을 만한 부지를 물색하고 다녔다.",
+  "decision": "fix",
+  "en_new": "Kim went around looking for a site suitable for building a house in the countryside.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "61050",
+  "sense": "0",
+  "ex": "5",
+  "ko": "김 씨는 경제 능력이 없는 남편 때문에 시집에 붙어살 수밖에 없었다.",
+  "decision": "fix",
+  "en_new": "Because her husband had no earning ability, Kim had no choice but to live off her in-laws' house.",
+  "note": "씨: drop Ms.; her kept (남편)"
+ },
+ {
+  "ext_id": "61570",
+  "sense": "0",
+  "ex": "5",
+  "ko": "김 씨는 반역죄로 기소되어 사형되었다.",
+  "decision": "fix",
+  "en_new": "Kim was charged with treason and executed.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "61626",
+  "sense": "0",
+  "ex": "8",
+  "ko": "의사인 김 씨는 부인 살해 혐의로 긴급 체포되었다.",
+  "decision": "fix",
+  "en_new": "Kim, a doctor, was urgently arrested on suspicion of murdering his wife.",
+  "note": "씨: drop Mr.; his kept (부인)"
+ },
+ {
+  "ext_id": "63664",
+  "sense": "0",
+  "ex": "13",
+  "ko": "김 부장의 승진을 축하하는 의미로 모두 모여 술을 마셨다.",
+  "decision": "fix",
+  "en_new": "Everyone gathered and drank to celebrate Department Head Kim's promotion.",
+  "note": "부장 = department head"
+ },
+ {
+  "ext_id": "66058",
+  "sense": "0",
+  "ex": "6",
+  "ko": "사장은 몇 대의 냉장고 시제품을 만드는 데만 수억을 투자했다.",
+  "decision": "fix",
+  "en_new": "The company president invested hundreds of millions of won just to make a few prototype refrigerators.",
+  "note": "사장 = company president"
+ },
+ {
+  "ext_id": "66741",
+  "sense": "0",
+  "ex": "2",
+  "ko": "김 씨는 아내의 수술이 끝날 때까지 수술실 앞에서 안절부절 서성거렸다.",
+  "decision": "fix",
+  "en_new": "Kim paced restlessly in front of the operating room until his wife's surgery was over.",
+  "note": "씨: drop Mr.; his kept (아내)"
+ },
+ {
+  "ext_id": "67185",
+  "sense": "0",
+  "ex": "1",
+  "ko": "김 씨는 사업에 성공해서 억만장자가 되었다.",
+  "decision": "fix",
+  "en_new": "Kim succeeded in business and became a billionaire.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "69409",
+  "sense": "0",
+  "ex": "2",
+  "ko": "김 씨는 아내가 만들어 준 해장국을 먹고 용트림을 쏟아 놓았다.",
+  "decision": "fix",
+  "en_new": "Kim ate the hangover soup his wife made and let out a big belch.",
+  "note": "씨: drop Mr.; his kept (아내)"
+ },
+ {
+  "ext_id": "69956",
+  "sense": "0",
+  "ex": "5",
+  "ko": "사장은 자신의 사업을 망하게 한 동업자들과 원수졌다.",
+  "decision": "fix",
+  "en_new": "The company president became enemies with the partners who had ruined their business.",
+  "note": "사장 = company president"
+ },
+ {
+  "ext_id": "70757",
+  "sense": "0",
+  "ex": "5",
+  "ko": "젊었을 때 아저씨는 이후의 삶을 대비하지 않고 그저 흥청망청 살았다.",
+  "decision": "fix",
+  "en_new": "When he was young, the man lived recklessly, without preparing for the years to come.",
+  "note": "아저씨 = man, not kin"
+ },
+ {
+  "ext_id": "71418",
+  "sense": "0",
+  "ex": "7",
+  "ko": "김 씨는 의처증이 심해서 항상 아내를 의심하고 휴대 전화를 감시했다.",
+  "decision": "fix",
+  "en_new": "Kim had severe morbid jealousy, so he always suspected his wife and monitored her cell phone.",
+  "note": "씨: drop Mr.; he kept (아내, 의처증)"
+ },
+ {
+  "ext_id": "74713",
+  "sense": "0",
+  "ex": "4",
+  "ko": "김 씨는 이혼 후에도 전실과 자주 연락을 하며 지냈다.",
+  "decision": "fix",
+  "en_new": "Kim stayed in frequent contact with his ex-wife even after the divorce.",
+  "note": "씨: drop Mr.; his kept (전실)"
+ },
+ {
+  "ext_id": "75359",
+  "sense": "0",
+  "ex": "5",
+  "ko": "김 씨 아저씨는 원래 어렸을 때부터 아버지 집에서 종살이하던 노비였다.",
+  "decision": "keep",
+  "note": "Mr. renders 아저씨 (mister); male stated"
+ },
+ {
+  "ext_id": "75980",
+  "sense": "0",
+  "ex": "5",
+  "ko": "김 씨는 술 없이 못 사는 아무도 못 말리는 주당이다.",
+  "decision": "fix",
+  "en_new": "Kim is an incorrigible heavy drinker who cannot live without alcohol.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "76357",
+  "sense": "0",
+  "ex": "4",
+  "ko": "화가 김 씨는 과일이나 병을 소재로 한 정물화를 주로 그렸다.",
+  "decision": "fix",
+  "en_new": "The painter Kim mainly painted still lifes featuring fruit or bottles.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "77377",
+  "sense": "0",
+  "ex": "10",
+  "ko": "우리는 박 의원의 정책을 믿고 지지한다.",
+  "decision": "fix",
+  "en_new": "We trust Lawmaker Park's policies and support them.",
+  "note": "의원 = lawmaker"
+ },
+ {
+  "ext_id": "78879",
+  "sense": "0",
+  "ex": "6",
+  "ko": "술 취한 취객이 김 씨에게 시비를 걸었다.",
+  "decision": "fix",
+  "en_new": "A drunk person picked a fight with Kim.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "80095",
+  "sense": "0",
+  "ex": "2",
+  "ko": "어릴 적 몇 촌인지는 알 수 없는 친척 아저씨로부터 많은 도움을 받았었다.",
+  "decision": "keep",
+  "note": "친척 아저씨 is an actual relative; uncle correct"
+ },
+ {
+  "ext_id": "81780",
+  "sense": "0",
+  "ex": "3",
+  "ko": "벼랑에서 떨어진 김 씨는 그 자리에서 절명했다.",
+  "decision": "fix",
+  "en_new": "Kim, who fell from the cliff, died on the spot.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "81796",
+  "sense": "0",
+  "ex": "2",
+  "ko": "김 씨의 아내는 절세미인이라 모두 그를 부러워했다.",
+  "decision": "fix",
+  "en_new": "Kim's wife was an incomparable beauty, so everyone envied him.",
+  "note": "씨: drop Mr.; him kept (아내)"
+ },
+ {
+  "ext_id": "85284",
+  "sense": "0",
+  "ex": "5",
+  "ko": "김 씨는 지난달 입북하여 북한에 국가 기밀을 누설한 혐의를 받고 있다.",
+  "decision": "fix",
+  "en_new": "Kim is suspected of having entered North Korea last month and leaked state secrets to the North.",
+  "note": "씨: drop Mr."
+ },
+ {
+  "ext_id": "88387",
+  "sense": "0",
+  "ex": "5",
+  "ko": "사장님이 들어오자 직원들은 굽실 허리를 굽혔다.",
+  "decision": "fix",
+  "en_new": "When the company president came in, the employees bowed deeply and servilely.",
+  "note": "사장 = company president"
+ },
+ {
+  "ext_id": "89820",
+  "sense": "0",
+  "ex": "2",
+  "ko": "설날이면 친척 아주머니와 아저씨를 뵐 수 있다.",
+  "decision": "keep",
+  "note": "친척 아주머니/아저씨 are actual relatives"
+ },
+ {
+  "ext_id": "92515",
+  "sense": "0",
+  "ex": "10",
+  "ko": "사장은 경영 일선에 서서 해외 시장을 개척하기 시작했다.",
+  "decision": "fix",
+  "en_new": "The company president stood on the front lines of management and began to open up overseas markets.",
+  "note": "사장 = company president"
+ },
+ {
+  "ext_id": "601926",
+  "sense": "0",
+  "ex": "3",
+  "ko": "김 과장님은 탁월한 업무 능력으로 우리 부서의 사무장이 되었다.",
+  "decision": "keep",
+  "note": "Already Section Chief Kim; office manager renders 사무장"
+ }
+]

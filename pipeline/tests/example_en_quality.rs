@@ -164,6 +164,43 @@ fn named_people_are_not_they() {
     report("승규/민준 = he, 지수/유민 = she, not they", bad);
 }
 
+/// Titles and forms of address, a recurring screening finding (51 rows fixed in bulk, 2026-12): 사장 is the company
+/// president (not boss/CEO), 부장/과장 are department head/section chief (not manager), 의원 a lawmaker (not Congressman),
+/// 아저씨/아주머니 a man/woman (not uncle/aunt unless kin), and N 씨 is plain N (no Mr./Ms.). Reviewed exceptions:
+/// `titles_ok.tsv`.
+#[test]
+fn titles_follow_house_conventions() {
+    const OK: &str = include_str!("../data/titles_ok.tsv");
+    let ok: std::collections::HashSet<(&str, &str, &str)> = OK
+        .lines()
+        .filter(|l| !l.is_empty() && !l.starts_with('#'))
+        .map(|l| { let f: Vec<&str> = l.split('\t').collect(); (f[0], f[1], f[2]) })
+        .collect();
+    let rules: &[(&str, &[&str])] = &[
+        ("사장", &["boss", "bosses", "ceo", "ceos"]),
+        ("아저씨", &["uncle", "uncles"]),
+        ("아주머니", &["aunt", "aunts", "auntie"]),
+        ("의원", &["congressman", "congresswoman", "congressmen"]),
+        ("부장", &["manager"]),
+        ("과장", &["manager"]),
+        (" 씨", &["mr", "mrs", "ms", "miss"]),
+    ];
+    let mut bad = Vec::new();
+    for r in rows() {
+        if ok.contains(&r.key) {
+            continue;
+        }
+        let en = r.en.replace("Assistant Manager", "").replace("assistant manager", "");
+        let ws = words(&en);
+        for (ko, en_words) in rules {
+            if r.ko.contains(ko) && ws.iter().any(|w| en_words.contains(&w.as_str())) {
+                bad.push(format!("line {}: {} rendered as {:?}? fix it, or list the row in titles_ok.tsv: {} | {}", r.line, ko.trim(), en_words, r.ko, r.en));
+            }
+        }
+    }
+    report("title / form-of-address conventions", bad);
+}
+
 #[test]
 fn the_checks_catch_known_mistakes() {
     // names

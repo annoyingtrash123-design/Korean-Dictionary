@@ -1,0 +1,11 @@
+# Rows of example_en.tsv where a title/kinship word looks like a house-convention break but is right (reviewed 2026-12):
+# 사장 = company president (not boss/CEO), 부장 = department head, 과장 = section chief (not manager), 의원 = lawmaker,
+# 아저씨/아주머니 = man/woman (not uncle/aunt unless kin), N 씨 = N (no Mr./Ms.). Checked by tests/example_en_quality.rs.
+# ext_id	sense	ex	why it is fine
+26237	0	4	오촌 아저씨 is an actual relative; uncle correct
+49491	0	5	당숙 아저씨 is an actual relative (father's cousin)
+59520	0	4	Mr. renders 아저씨 (mister); male stated
+75359	0	5	Mr. renders 아저씨 (mister); male stated
+80095	0	2	친척 아저씨 is an actual relative; uncle correct
+89820	0	2	친척 아주머니/아저씨 are actual relatives
+601926	0	3	Already Section Chief Kim; office manager renders 사무장
