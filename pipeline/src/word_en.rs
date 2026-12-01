@@ -149,6 +149,50 @@ pub fn to_entry(w: &WordEn) -> Entry {
     }
 }
 
+/// An example sentence for a word_en meaning (`data/word_en_examples.tsv`): Korean and English both AI-written, shipped
+/// only once an independent review set `review` to `approved…`; shown on the entry with both labelled AI.
+#[derive(Debug, Clone, PartialEq)]
+pub struct WordEx {
+    pub src_id: String,
+    pub ko: String,
+    pub en: String,
+    pub review: String,
+}
+
+pub fn parse_examples(tsv: &str) -> Result<Vec<WordEx>> {
+    let mut out = Vec::new();
+    for (i, line) in tsv.lines().enumerate().filter(|(_, l)| !l.starts_with('#') && !l.trim().is_empty()) {
+        let f: Vec<&str> = line.split('\t').collect();
+        if f[0] == "src" {
+            continue;
+        }
+        if f.len() != 4 {
+            bail!("word_en_examples.tsv line {}: {} columns, expected 4", i + 1, f.len());
+        }
+        let src_id = f[0].strip_prefix("stdict:").with_context(|| format!("word_en_examples.tsv line {}: src {:?}", i + 1, f[0]))?;
+        out.push(WordEx { src_id: src_id.into(), ko: f[1].trim().into(), en: f[2].trim().into(), review: f[3].into() });
+    }
+    Ok(out)
+}
+
+pub fn builtin_examples() -> Vec<WordEx> {
+    parse_examples(include_str!("../data/word_en_examples.tsv")).expect("word_en_examples.tsv parses")
+}
+
+/// Approved examples of this meaning go on the entry's first sense (the meaning the gloss names).
+pub fn attach_examples(e: &mut Entry, w: &WordEn, exs: &[WordEx]) -> usize {
+    let list: Vec<_> = exs
+        .iter()
+        .filter(|x| x.src_id == w.src_id && x.review.starts_with("approved") && !x.ko.is_empty() && !x.en.is_empty())
+        .map(|x| json!({"ko": x.ko, "en": x.en, "type": "sentence", "en_ai": true, "ko_ai": true}))
+        .collect();
+    let n = list.len();
+    if n > 0 {
+        e.data["senses"][0]["examples"] = serde_json::Value::Array(list);
+    }
+    n
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -166,6 +210,17 @@ mod tests {
         assert_eq!(e.data["senses"][0]["gloss"], "futures (finance)");
         assert_eq!(e.data["senses"][0]["gloss_ai"], true);
         assert_eq!(e.data["senses"][0]["ko_def_source"], "stdict:12345");
+    }
+
+    #[test]
+    fn approved_examples_go_on_the_first_sense_labelled_ai() {
+        let w = &parse(ROW).unwrap()[0];
+        let exs = parse_examples("src\tko\ten\treview\nstdict:12345\t선물 거래가 크게 늘었다.\tFutures trading rose sharply.\tapproved (independent review)\nstdict:12345\t선물 시장이 열렸다.\tThe futures market opened.\tdraft\nstdict:999\t다른 말.\tOther.\tapproved\n").unwrap();
+        let mut e = to_entry(w);
+        assert_eq!(attach_examples(&mut e, w, &exs), 1);
+        let x = &e.data["senses"][0]["examples"][0];
+        assert_eq!(x["en"], "Futures trading rose sharply.");
+        assert_eq!((x["en_ai"].as_bool(), x["ko_ai"].as_bool()), (Some(true), Some(true)));
     }
 
     #[test]

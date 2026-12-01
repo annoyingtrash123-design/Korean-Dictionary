@@ -920,6 +920,8 @@ pub fn build_core(src: &Sources, ranker: &Ranker, out: &Path, version: &str, bui
         };
         let (mut added, mut drafts, mut absent, mut n_covered) = (0, 0, 0, 0);
         let mut covered = String::from("headword\thanja\tgloss\tcovered_by\n");
+        let examples = crate::word_en::builtin_examples();
+        let mut n_ex = 0usize;
         for w in crate::word_en::builtin() {
             if !crate::word_en::is_approved(&w) {
                 drafts += 1;
@@ -940,12 +942,13 @@ pub fn build_core(src: &Sources, ranker: &Ranker, out: &Path, version: &str, bui
                     continue;
                 }
             }
-            let e = crate::word_en::to_entry(&w);
+            let mut e = crate::word_en::to_entry(&w);
+            n_ex += crate::word_en::attach_examples(&mut e, &w, &examples);
             let rank = ranker.rank(&Entry { source: "krdict", ..e.clone() });
             insert_entry(&conn, &e, rank, true, &mut c)?;
             added += 1;
         }
-        log::info!("word English overlay (hanppuri, AI-written, reviewed): {added} entries added, {drafts} drafts left out, {absent} not in this stdict pack, {n_covered} already have English elsewhere (word_en_covered.tsv)");
+        log::info!("word English overlay (hanppuri, AI-written, reviewed): {added} entries added, {drafts} drafts left out, {absent} not in this stdict pack, {n_covered} already have English elsewhere (word_en_covered.tsv); {n_ex} example sentences (AI, reviewed)");
         fs::write(out.join("word_en_covered.tsv"), covered)?;
     }
 
