@@ -1,0 +1,83 @@
+C19-0968 | MAJOR | The object of “followed” is missing. | That squad leader had leadership skills, so the members respected him and followed his lead.
+C19-0983 | MAJOR | “Theory” misrepresents a long-held personal conviction. | Teacher Kim returned to his hometown after retiring, following a long-held personal conviction.
+C20-0351 | MAJOR | 질시하다 includes hatred as well as jealousy. | Min-jun looked upon Seung-gyu’s success with jealousy and hatred.
+C20-0497 | MAJOR | 징용 means forced labour, not military conscription. | When the enemy suddenly invaded, the government decided to forcibly recruit people for labour to build up the army.
+C20-0506 | MAJOR | The heavy rain had already fallen; the translation changes the tense. | Looking at the sky, I could see signs that heavy rain had already fallen in the western region.
+C20-0538 | MAJOR | 짤록 describes a distinctly indented or cinched shape. | Ji-su goes around with her long hair tied tightly into a cinched shape with a string.
+C20-0564 | GLOSS | “Clink” understates the loud metallic resonance. | with a loud metallic clang
+C20-0614 | GLOSS | 쫄랑쫄랑 describes water sloshing in small waves. | with a sloshing sound; sloshing gently
+C20-0728 | MAJOR | 차출 means selecting people for duties, not reassigning them. | The recent large-scale selection of personnel has left each department short-staffed.
+C21-0145 | MAJOR | The concession that the child is immature is inadequately conveyed. | The wrongdoing was too serious to overlook simply because the child was immature.
+C21-0730 | MAJOR | 춘삼월 specifically refers to the third lunar month. | Spring is already in full bloom across these fields in lunar March.
+C21-0947 | GLOSS | 치맛자락 means the trailing part or hem of a skirt, not a train. | skirt hem; trailing skirt fabric
+C22-0273 | MAJOR | 큰맘 먹고 means taking the plunge or making a major decision. | Despite the family's financial difficulties, she took the plunge and bought the children a piano.
+C22-0419 | MAJOR | 탄핵 here means denunciation or accusation, not formal impeachment. | The loyal minister was denounced by a treacherous courtier and sent into exile.
+C23-0320 | MAJOR | 퍼석거리다 describes a dry crunching sound, not rustling. | Yumin walked barefoot across the sand, making a dry crunching sound.
+C23-0526 | GLOSS | 포경 here means an uncircumcised penis or foreskin, not necessarily pathological phimosis. | foreskin; uncircumcised penis
+C23-0718 | MAJOR | The hands are rough and dry, not simply swollen. | Jisu's hands were rough and dry, so she applied cream to them.
+C23-0718 | GLOSS | “Swollen” omits the defining rough, dull appearance. | puffy-looking and rough; dry and dull
+C23-0853 | MAJOR | Soldiers are hit by a bomb, not shot by one. | More than ten soldiers were hit by a bomb launched by a terrorist organization.
+C23-0910 | GLOSS | 피의자 is a suspect before indictment, not necessarily an accused defendant. | suspect; person under criminal suspicion
+C24-0222 | GLOSS | 한풀 means somewhat or to a certain degree, not evidently. | somewhat; to some extent
+C25-0130 | MAJOR | The Korean definition specifies a red-skinned, white-fleshed radish, not a carrot. | The child picked a red-skinned radish from the salad and ate it.
+C25-0474 | MAJOR | 회항 here describes a multi-stop journey, not a return flight. | This flight is planned to stop in four cities along its route.
+C25-0474 | GLOSS | The gloss omits the defining feature of travel with multiple stops. | multi-stop voyage; journey with intermediate stops
+C25-0475 | MAJOR | 회항하다 describes travelling with stopovers, not necessarily sailing back. | While making stops at ports along the route, the crew carefully checked the ship each time.
+C25-0648 | MAJOR | 훼방 means maliciously speaking ill of someone, not merely interference. | When I was young, I was once ostracized in class because of a malicious friend's slander.
+C25-0649 | MAJOR | The translation changes malicious defamation into obstructing work. | When Assistant Manager Kim's abilities were recognized, jealous people emerged who wanted to bad-mouth him.
+C25-0893 | MAJOR | 흥행 means presenting performances to paying audiences, not box-office success. | After three years of preparation, this play has finally become a commercial stage production.
+C26-0103 | MAJOR | A fingerprint impression is not a fingerprint seal. | To obtain a resident registration card, you must provide a fingerprint impression on its back.
+C26-0103 | GLOSS | 날인 can mean making a fingerprint impression or stamping a seal. | fingerprint impression; affixing a seal
+C26-0292 | MAJOR | “Strange” reverses the intended sense of 이상하지: it is no surprise. | Come to think of it, it is no surprise that things aren't working out after all that time spent.
+C26-0448 | MAJOR | 대모 here means a surrogate mother or mother figure, not necessarily a godmother. | Ji-su often consulted her surrogate mother about troubles she could not tell her own mother.
+C26-0448 | GLOSS | The definition describes a woman who takes the place of a mother. | surrogate mother; mother figure
+C26-0573 | MAJOR | The Korean definition specifies a heated room, not a greenhouse. | When I lay down on the heated-room floor, the warmth soothed my body.
+C27-0533 | MAJOR | 고물 means an old object here, not necessarily worthless junk. | My older brother always carried the old pocket watch that Father had left as a keepsake.
+C27-0651 | MAJOR | 혼수 here means deep sleep, not a medical coma. | After sleeping soundly for a long time, I could no longer fall asleep.
+C27-0775 | MAJOR | 간사 involves deceptive flattery intended to curry favour. | Section Chief Lee obsequiously pretended he would do anything the director said.
+C27-0913 | MAJOR | The translation adds an assassination not specified by 거사. | An Jung-geun carried out the undertaking and strengthened his resolve to liberate his homeland.
+C27-0919 | MAJOR | 건건이 means every time, not help with everything. | Whenever I was in trouble, Minjun helped me every single time.
+C28-0047 | MAJOR | 곡절 means a musical phrase or passage, not an entire song. | At the karaoke room, my friends and I took turns enthusiastically singing a phrase each.
+C28-0146 | GLOSS | 관대하다 means treating someone kindly and attentively, not necessarily generously. | treat someone kindly and attentively
+C28-0267 | GLOSS | 귀항 specifically means travelling back to the departure point. | return voyage; return journey
+C28-0331 | MAJOR | 기미 refers to pigmentation or age spots, not ordinary freckles. | Dark age spots gradually appeared beneath Grandmother's eyes.
+C28-0331 | GLOSS | 기미 usually refers to pigmentation or age spots. | age spot; pigmentation spot
+C28-0486 | GLOSS | 냉대 refers to the subarctic climate zone. | subarctic climate
+C28-0643 | MAJOR | 대판 conveys a furious or large-scale attack, not a big scene. | After I made the child cry for no reason, I couldn't escape my wife's furious attack.
+C28-0874 | MAJOR | 맹탕 here means nothing but or entirely, not recklessly. | There's no way he could have told nothing but lies.
+C30-0043 | GLOSS | 유형적 means belonging to or forming a particular type, not categorical. | typological; characteristic of a particular type
+C30-0276 | MAJOR | 집안 살림 means household management or affairs, not household chores. | My mother handed over the management of the household to her daughter-in-law.
+C30-0282 | MAJOR | 전격적으로 conveys sudden, decisive implementation, not merely speed. | The criminal's death sentence was carried out suddenly.
+C31-0033 | MAJOR | 항시 means always, not usually. | Mother always prayed for the well-being of her son living away from home.
+C31-0033 | GLOSS | 항시 means at all times or always, not ordinary times. | always; at all times
+C31-0122 | MAJOR | 환성 means a loud shout here, not positive cheering. | At the opposing player's foul, people shouted loudly and jeered.
+C31-0174 | GLOSS | 희끗하다 describes a whitish patch or streak, not something appearing briefly. | whitish in places; flecked with white
+C31-0205 | MAJOR | 조리 means in that direction, not necessarily farther away. | Go that way, and you'll find a post office.
+C32-0072 | MAJOR | 강하다 means hard or solid in this sentence, not strong. | The blacksmith kept hammering the iron heated in the fire to make it hard.
+C32-0152 | GLOSS | 어울리다 here includes socialising or spending time together. | mingle; socialise; spend time together
+C32-0543 | MAJOR | The supplied definition specifies good fortune rather than happiness. | Every New Year, Mother offers a hundred-day prayer for good fortune.
+C33-0101 | GLOSS | 작은방 means a small or secondary room, not specifically a second room. | small room; smaller room
+C33-0561 | MAJOR | “Stuffy” is misleading for the uncomfortable, heavy feeling in the stomach. | Jisu had eaten lunch too quickly, and the indigestion left her stomach feeling heavy and uncomfortable.
+C34-0699 | MAJOR | 철이 이른 겨울 means early in winter, not before winter. | I bought thick clothes early in winter.
+C35-0855 | MAJOR | The definition specifies the boarding gate, not the immigration gate. | At the boarding gate, people waiting to get on the plane were lined up.
+C31-0205 | GLOSS | 조리 means in that direction or towards that place. | that way; in that direction
+C36-0942 | MAJOR | 낼모레 specifically means the day after tomorrow, not merely soon. | Lately there have been many difficulties, so even though Chuseok is the day after tomorrow, it doesn't feel like a holiday.
+C36-0796 | MAJOR | 꽂혀 있었다 means arranged or placed upright, not stuck forcibly. | Several roses were arranged in the vase.
+C37-0371 | MAJOR | 두서너 explicitly includes four as well as two or three. | If I get married, I would like to have two, three, or four children.
+C37-0555 | MAJOR | 말굽 means the horse's hoof, not its horseshoe. | The horse handler carefully bathed the horse and trimmed its hooves.
+C37-0555 | GLOSS | 말굽 means a horse's hoof, not the metal shoe. | horse's hoof
+C38-0104 | MAJOR | 보상되다 here means repaid, not compensated. | The total amount repaid to the person who lent the money over three years was 10 million won.
+C38-0104 | GLOSS | The definition specifically describes repayment of debts or returned goods. | be repaid; be reimbursed
+C38-0392 | MAJOR | 사업자 등록 means business registration, not a business licence. | My wife registered our newly opened shop in her own name.
+C38-0488 | MAJOR | 이틀째 means the second consecutive night, not two complete days. | Seung-gyu is staying up for the second night in a row to study for exams.
+C38-0945 | MAJOR | 시중 here means among the public, not in a physical marketplace. | A rumour circulating among the public reached my ears too.
+C38-0955 | MAJOR | 시행되다 means to be implemented or put into effect, not simply carried out. | The work being implemented from today is very important, so we must concentrate on it.
+C39-0438 | MAJOR | “Film person” is a misleading literal rendering of a film professional. | Jisu made her debut at eight and has worked in the film industry all her life.
+C39-0517 | MAJOR | 외숙모 specifically means the wife of one's maternal uncle. | My maternal uncle's wife married him at a young age and suffered a great deal.
+C39-0522 | MAJOR | The English invents the mother as the speaker; Korean leaves the speaker unspecified. | I was told that my maternal grandmother died when my mother was in high school.
+C39-0659 | MAJOR | A ship docks at shore or a mainland port, not on land. | When a heavily loaded cargo ship docked at the mainland, people began unloading its cargo.
+C39-0742 | MAJOR | 인간적 도리 means basic human decency or moral duty, not a human obligation. | Forsaking one's parents goes against basic human decency.
+C21-0330 | MAJOR | The Korean does not specify unpaid wages; 체불 refers generally to overdue payments. | As deficits piled up, the company's arrears also increased, and its debts continued to grow.
+C21-0330 | GLOSS | 체불 means delayed payment of an obligation, not simply default or delinquency. | arrears; overdue payment
+C24-0599 | MAJOR | 허리춤에 끼다 means tucked into the waistband, not held at the waist. | The girl had a basket tucked into her waistband.
+END O02 (checked 500 rows)
