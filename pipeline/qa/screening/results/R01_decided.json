@@ -1,0 +1,68 @@
+[
+ {
+  "id": "C08-0493",
+  "ext_id": "57139",
+  "sense": "0",
+  "ex": "0",
+  "ko": "김 선생은 오십 반생을 의료 봉사를 하며 아픈 이들을 돌보아 왔다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "오십 반생 = fifty years; \"over\" added; no invented their",
+  "en_new": "Teacher Kim has spent fifty years, half a lifetime, doing medical volunteer work and caring for the sick."
+ },
+ {
+  "id": "C09-0061",
+  "ext_id": "58440",
+  "sense": "0",
+  "ex": "6",
+  "ko": "동양화를 그리는 화가는 물감이 잘 스며드는 백지를 사용한다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "sense is white paper",
+  "en_new": "Painters who create Oriental-style paintings use white paper on which paint soaks in well."
+ },
+ {
+  "id": "C13-0974",
+  "ext_id": "91375",
+  "sense": "0",
+  "ex": "5",
+  "ko": "그 직원은 직장 상사에게 알짱알짱하며 호감을 사려고 애썼다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "def: flatter to please; not hang around",
+  "en_new": "That employee kept fawning over their superior at work, trying hard to win favor."
+ },
+ {
+  "id": "C18-0306",
+  "ext_id": "84448",
+  "sense": "0",
+  "ex": "6",
+  "ko": "외국어에 능통한 그야말로 통역 업무에 적임자였다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "그야말로 here = 그 + 야말로: he",
+  "en_new": "Fluent in foreign languages, he was truly the right person for interpretation work."
+ },
+ {
+  "id": "C29-0697",
+  "ext_id": "65585",
+  "sense": "0",
+  "ex": "5",
+  "ko": "그는 모든 사람들에게 친절하고 예의 바른 신사적 태도를 지녔다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "def: cultured and polite",
+  "gloss_new": "gentlemanly; courteous"
+ },
+ {
+  "id": "C29-0877",
+  "ext_id": "21869",
+  "sense": "0",
+  "ex": "4",
+  "ko": "천주교 집안에서 태어난 그는 갓난아이일 때 부모님에 의해 영세를 받았다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "부모님에 의해 = his parents had him baptized",
+  "en_new": "He was born into a Catholic family, and his parents had him baptized when he was a newborn."
+ }
+]

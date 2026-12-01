@@ -1,0 +1,7 @@
+C08-0493 | MAJOR | Added "over" to the number fifty in "오십 반생" | Teacher Kim has spent half of their life, fifty years, doing medical volunteer work and caring for the sick.
+C09-0061 | MAJOR | Translated "백지" as "blank paper" instead of "white paper" per the definition | Painters who create Oriental-style paintings use white paper on which paint soaks in well.
+C13-0974 | MAJOR | Translated "알짱알짱하다" as "hang around" instead of flattering/deceiving per the definition | That employee flattered and deceived their superior at work, trying hard to win their favor.
+C18-0306 | MAJOR | Translated "그" as "the person" instead of "he" | Fluent in foreign languages, he was truly the right fit for interpretation work.
+C29-0697 | GLOSS | "gentle" means mild/soft, not cultured and polite ("신사적") | gentlemanly; courteous
+C29-0877 | MAJOR | "부모님에 의해" means through his parents, not administered "from his parents" | Born into a Catholic family, he was baptized as a newborn baby through his parents.
+END R01 (checked 500 rows)
