@@ -1,0 +1,84 @@
+C32-0081 | MINOR | 키가 컸는지 = a guess; English states it as fact | Perhaps because I had grown taller, the hems of the pants I wore last year came up to my calves.
+C32-0043 | GLOSS | 뜻 is "mainly/centrally"; "usually" is a different sense | mainly; mostly
+C32-0091 | UNSURE | gloss "code; sign" vs 뜻 signal; 신호 = signal
+C32-0035 | UNSURE | 이기고 지는 것 phrasing: win-or-lose idiom nuance
+C32-0072 | UNSURE | 강하다 sense 굳고 단단하다 vs "strong"
+C32-0126 | MINOR | 나누어 꼈다: "shared and wore rings" garbled; each wore a matching ring | As a token of our friendship, we each wore a ring of the same design.
+C32-0132 | GLOSS | "movement behavior" garbled run-together item | action; behavior; deed
+C32-0134 | GLOSS | gloss is a truncated definition, not a gloss | radio; radio broadcast
+C32-0155 | MINOR | 이 씨 = surname+ssi, sex not given; "Mr." invented | Lee, the new employee who overslept, ended up making the mistake of going to work without a tie.
+C32-0191 | MINOR | 모셔다 드리고 = escorted/took; "drove" added | Minjun took his parents to the airport early in the morning and then went to work.
+C32-0125 | UNSURE | 귀가 먹먹하다 rendered "stuffed up"; muffled vs blocked
+C32-0152 | UNSURE | gloss "harmonize" vs sentence sense "hung out"
+C32-0188 | UNSURE | 끼다 sense 벌어진 사이에 넣다; "pressed" vs gloss
+C32-0229 | MAJOR | 부장 = department head, 회장 = chairman; English gives "Department Manager", "chair" | Department Head Kim said he intended to follow the chairman's decision.
+C32-0276 | MAJOR | 부장님 = department head, not "Department Manager" | Department Head Kim, who guided me, is both a senior colleague and a mentor to me.
+C32-0278 | MINOR | 아기 has no sex given; "him" invented | The crying baby drank the milk Mom gave and soon fell asleep.
+C32-0274 | MINOR | 난치병 = hard-to-cure disease, not "incurable" | Dr. Kim overcame countless failures and succeeded in developing a treatment for a hard-to-cure disease.
+C32-0257 | GLOSS | gloss is garbled definition; 강 here = top N (stage) | top eight; quarterfinal
+C32-0262 | GLOSS | 닭 is chicken in general, not only a hen | chicken
+C32-0273 | UNSURE | 모시다 = live with/attend parents; "look after" may miss living together
+C32-0222 | UNSURE | 아이를 둘째 낳았다: "second child" vs second-time birth sense
+C32-0258 | UNSURE | "heard outside the phone" odd rendering of 전화기 밖으로 들렸다
+C32-0302 | MINOR | 조카 sex not given; "nephew" invented | The young niece or nephew threw a tantrum, begging for a toy train that makes noise and moves quickly.
+C32-0392 | MINOR | 아이 sex not given; "him" invented | My wife wrapped the child in a baby blanket and carried them on her back.
+C32-0326 | GLOSS | gloss is a truncated definition, not a gloss | district (gu); ward
+C32-0336 | GLOSS | gloss is a truncated definition; sense is a pen | pen
+C32-0366 | GLOSS | gloss is a truncated definition | yoga
+C32-0307 | UNSURE | 다음날 gloss "someday" vs 뜻; "another day" sense
+C32-0324 | UNSURE | 큰아버지 rendered "my uncle"; father's elder brother nuance
+C32-0344 | UNSURE | 애인 gloss "lover" vs sentence; "their lover" register
+C32-0485 | MINOR | 김 씨 = surname+ssi; "Mr." invents sex | Kim called in as many as five people to load the moving boxes onto the truck.
+C32-0402 | GLOSS | gloss is a truncated definition | raw fish or meat (hoe); sliced raw fish
+C32-0405 | GLOSS | gloss is a truncated definition | ticket
+C32-0445 | GLOSS | gloss is a truncated definition | piano
+C32-0464 | GLOSS | gloss is a truncated definition | building; high-rise office building
+C32-0468 | UNSURE | 인사를 드렸다: "bowed" added; Korean may not say bowing
+C32-0476 | UNSURE | 소개하다 gloss "mediate" vs sense introduce/recommend
+C32-0448 | UNSURE | 깨다 gloss "sober up" vs anesthesia wearing off
+C32-0535 | MINOR | 악몽을 꾸었는지 = a guess; English states it as fact | The child, who seemed to have had a nightmare, jumped up in their sleep and was crying.
+C32-0583 | MINOR | "our" underwear added; Korean has only 속옷 | Mother gathers the underwear separately and hand-washes it.
+C32-0509 | GLOSS | gloss is a truncated definition | banana
+C32-0579 | GLOSS | gloss is a truncated definition | lemon
+C32-0591 | GLOSS | gloss is a truncated definition | frying pan; pan
+C32-0557 | GLOSS | 가져가다 = take away, not "bring" | take; carry away
+C32-0537 | GLOSS | 뜻 is "being next to/near" as adjective, not person "neighbor" | neighboring; next door
+C32-0590 | UNSURE | 예술 sense "학문과 기술" vs "art"; 기예 rendered artistic skills
+C32-0543 | UNSURE | 행복 gloss "blessing; luck" vs sentence "happiness"
+C32-0684 | MAJOR | 사장 = company president; "Mr. Kim" drops the title | President Kim took over a shop in Seoul and started doing business.
+C32-0679 | MINOR | 친구 sex not given; "him" invented | My husband brought a friend home and drank with them until late at night.
+C32-0609 | GLOSS | 생선 is fresh fish (food), not "raw fish" | fish (as food); fresh fish
+C32-0640 | GLOSS | gloss is a truncated definition | shopping
+C32-0659 | UNSURE | 천만 가지 hyperbole "ten million things" vs "countless"
+C32-0602 | UNSURE | gloss "trained; experienced" vs 익숙하다 familiar/skilled
+C32-0699 | GLOSS | gloss is a truncated definition | galbi; ribs and the meat on them
+C32-0731 | GLOSS | "agonize; writhe" overstated for 고민되다 (be worried) | be worried; be troubled
+C32-0750 | GLOSS | "be changed" loses the swap sense of 교환되다 | be exchanged; be swapped
+C32-0780 | GLOSS | "next time" is not in 뜻 (일정한 시간이 지난 뒤) | later; afterward
+C32-0782 | GLOSS | "son" not in 뜻 남자인 아이 | boy
+C32-0783 | GLOSS | 내과 is internal medicine, not "internal department" | internal medicine
+C32-0757 | UNSURE | 그녀의 조카: whose niece? "her" may be another woman; 조카 sex added
+C32-0788 | UNSURE | 네발 자전거 "four-wheeled bicycle" vs gloss "four feet"
+C32-0784 | UNSURE | 내일모레로 사 년: "soon four years" vs gloss day after tomorrow
+C32-0802 | MINOR | 오 형제 = five siblings; "brothers" assumed | I was born the fifth of five siblings, the youngest.
+C32-0805 | GLOSS | "lexical notebook" is unnatural | vocabulary notebook; word book
+C32-0817 | GLOSS | gloss is a truncated definition | first birthday party
+C32-0825 | GLOSS | gloss is a truncated definition | hair conditioner; rinse
+C32-0838 | GLOSS | gloss is a truncated definition | melon
+C32-0843 | GLOSS | 목감기 is a cold centred in the throat, not just "sore throat" | throat cold; cold with a sore throat
+C32-0852 | GLOSS | gloss is a truncated definition | rose of Sharon; Korean hibiscus
+C32-0871 | UNSURE | 그 말 = the president's words; "their words" ambiguous with the officials
+C32-0808 | UNSURE | gloss "tinged autumnal leaf" odd vs autumn-coloured leaf
+C32-0944 | MINOR | 노인 sex not given; "old man" invented | The mountain lodge owner was a very kind elderly person who even drew guests' washing water and bathwater.
+C32-0952 | MINOR | "for me" added; recipient of 따라 주었다 not stated | Minjun poured soju into a soju glass.
+C32-0936 | GLOSS | "sorry" misleads; 섭섭하다 = feeling wistful/disappointed | disappointed; wistful; regretful
+C32-0938 | GLOSS | gloss is a truncated definition | New Year's bow (sebae)
+C32-0940 | GLOSS | gloss is romanisation, not English | New Year's gift money
+C32-0950 | GLOSS | "mediate" does not fit 소개되다 (be introduced) | be introduced; be recommended
+C32-0974 | GLOSS | "cramming" is narrower than 시험공부 | studying for an exam
+C32-0978 | GLOSS | "be applied" ambiguous; sense is be applied for/requested | be applied for; be requested
+C32-0981 | GLOSS | "disgusted; sick of" too strong for 마음에 들지 않게 되다 | come to dislike; become averse
+C32-0985 | GLOSS | 쌀가루 is rice flour, not "powder" | rice flour
+C32-0957 | UNSURE | 원두막 "garden hut": field platform hut nuance
+C32-0924 | UNSURE | 샴푸하다 gloss "wash one's hair" vs sentence shampooed every corner
+END C32 (checked 1000 rows)

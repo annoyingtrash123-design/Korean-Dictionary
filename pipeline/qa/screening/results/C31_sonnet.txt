@@ -1,0 +1,55 @@
+C31-0047 | GLOSS | "entertaining" means amusing, not 놀고 즐기는 (pleasure-seeking) | pleasure-seeking; hedonistic; self-indulgent
+C31-0050 | GLOSS | 허무적 = nihilistic/empty, "futile" is wrong sense | being nihilistic; being fatalistic
+C31-0050 | MINOR | "futile days" misses 허무적 (nihilistic, empty) sense | President Kim lived nihilistic, empty days with no will to live after his business failed.
+C31-0051 | MINOR | "futile attitude" misses 허무적 (nihilistic) | He showed a nihilistic attitude, asking whether the world would change even if people voted.
+C31-0054 | UNSURE | "inflamed" vs 허물다 = skin broken/sore; soles blistered?
+C31-0056 | MINOR | 지수 is she; "their heart" wrong; 마음을 허하다 = give one's heart | Jisu gave her heart to only one man all her life and loved him.
+C31-0067 | UNSURE | 헤벌쭉한 소매: "gone loose" vs gaping/wide sleeves
+C31-0093 | UNSURE | 굴을 따다 "dug up oysters" vs harvested oysters
+C31-0094 | MINOR | 유민 is she by convention; "their mouth" wrong | Yumin covered her mouth with the back of her hand and giggled.
+C31-0095 | MINOR | 유민 is she; "blowing on their mouth" garbled; 입을 호호거리다 = puff breath through the mouth | Yumin kept puffing air out of her mouth, saying the tteokbokki was spicy.
+C31-0099 | MINOR | 지수 is she by convention; "their mind" wrong | Jisu could not concentrate on studying because the loud music disturbed her mind.
+C31-0103 | MAJOR | 화기 = heat of fire, not "agitated atmosphere" | When heat hung in the classroom, the students began to doze off.
+C31-0104 | MINOR | 화기 = warm, pleasant temperature, not "warm atmosphere" | When May came, the warm weather continued.
+C31-0111 | MINOR | 화보 here is a book of paintings, not a "photo book" | A book of art composed of the painter's works was published.
+C31-0126 | UNSURE | 이불을 홱 걷어 올리다: "pulled up the blanket" vs pulled/flung it back
+C31-0166 | MINOR | 흐지부지해서 = did work sloppily/half-heartedly, not "let it fizzle out" | Because the employees did their work sloppily, the superior had more to do.
+C31-0166 | GLOSS | 뜻 = gloss over, leave vague; "fizzle out" is intransitive/different | do sloppily; gloss over; leave vague
+C31-0167 | GLOSS | adjective sense is vague/sloppy, not "incompletely; coming to nothing" | vague; noncommittal; sloppy
+C31-0168 | MINOR | 흑으로 된 영상 = black images, English says "black and white" | I saw that many of the images were black.
+C31-0181 | GLOSS | gloss is a truncated definition, not a gloss | hee (a silly, satisfied giggle); giggling insipidly
+C31-0174 | UNSURE | 희끗한 머리: "whitish hair" vs greying hair
+C31-0196 | MINOR | 부자 is unsexed; "rich man" invents sex | The rich person spent money freely and generously, without holding back.
+C31-0215 | UNSURE | who was the president's son: 아이 or the 친구 it fought with?
+C31-0217 | MINOR | 여정 = loneliness/melancholy of travel, not "weariness of the journey" | To forget the loneliness of traveling, I talked with a friend all night long.
+C31-0247 | MAJOR | 착 앉다 = sit calmly/composedly, not "heavily" | Jisu was sitting calmly in the chair, listening to music.
+C31-0305 | UNSURE | 경찰의 저지 "swift blockade" for stopping; unclear what was stopped
+C31-0308 | MINOR | 난치병 = hard-to-cure diseases; "incurable" too strong | The development of a new drug that can treat hard-to-cure diseases was successful.
+C31-0341 | GLOSS | "such" is wrong for 어떻다 (how is it / what is it like) | be how; be in what state
+C31-0385 | UNSURE | "Your skills" adds a possessive the Korean does not give
+C31-0417 | GLOSS | 어디 here = "well/let's see" (interjection), not "all right; fine" | well; let's see
+C31-0494 | MINOR | "let alone" reverses 시험공부는 물론 과제도 (neither done, exam study included) | I was so busy that I could not study for the exam or do the assignments.
+C31-0499 | GLOSS | gloss "days to come; future" does not match 뜻 (the day after today) | tomorrow
+C31-0501 | GLOSS | 뜻 = not to one's liking; "disgusting" is too strong | disliked; unpleasant; unwanted
+C31-0521 | MINOR | "someone as lacking as me" garbled; 부족한 저를 = me, inadequate as I am | I am grateful to my teacher, who always guides me, inadequate as I am, down the right path.
+C31-0592 | MINOR | 아이 unsexed; "his mother ... him" invents sex | The child pestered their mother to buy them ice cream.
+C31-0603 | UNSURE | Korean has odd "팔에 누워" (typo?); English says in bed
+C31-0669 | MINOR | "let's eat together with us" garbled; Korean = you come over and eat with us | You come closer too and eat with us.
+C31-0706 | MINOR | 아이 unsexed; "he" invented | The child ran at full speed toward their mother, whom they had been longing to see.
+C31-0710 | MINOR | 아이 unsexed; "his room" invented | Mom told the child to clean up their room.
+C31-0805 | UNSURE | English adds "my" to both 동생 and 언니; narrator relation not given
+C31-0814 | MINOR | 아기 unsexed; "his head" invented | The baby is sleeping soundly with their head resting on Mom's arm.
+C31-0868 | MINOR | 아이 unsexed; "calling him" invented | The child pretended not to hear Mom calling.
+C31-0899 | UNSURE | 아저씨 may be "a man/mister" not kin "uncle"; context absent
+C31-0932 | MINOR | 아이 unsexed; "him" invented | Mom had the crying child on her back, trying to soothe them.
+C31-0943 | MINOR | 부장 = department head, not "Department Manager" | Section Chief Kim and Department Head Kim have the same surname.
+C31-0033 | UNSURE | 항시로 "usually" vs 뜻 보통 때 (ordinary times); sense of 항시로
+C31-0064 | UNSURE | 헤벌어진 옷깃 "loose collar" vs gaping/open collar
+C31-0117 | UNSURE | "live in harmony" for 화합할 수 있는 계기 after company dinner
+C31-0122 | UNSURE | 환성 for jeering at a foul: "shouted in cheers and jeered" odd sense
+C31-0205 | UNSURE | 조리 가면 "a little farther" vs "over there"
+C31-0300 | UNSURE | 빙 돌았다 "swooped around" vs spun around once
+C31-0192 | UNSURE | 장롱 rendered "chest of drawers" vs wardrobe
+C31-0265 | UNSURE | "ten hop-measures": 홉 unit rendering unclear to learner
+C31-0102 | UNSURE | "add a little red": 홍을 더해 — "a little" added?
+END C31 (checked 1000 rows)
