@@ -1,0 +1,169 @@
+C39-0010 | UNSURE | 실감되다 rendering "feels real" for 실감된다 sense of coming; fine but unsure
+C39-0018 | GLOSS | 실습 is practical training/exercise; "on-the-job training" too narrow | practical training; practical exercise
+C39-0029 | MINOR | 실장 is head of an office (실), not "section chief" (과장) | Father was promoted to head of the company's planning office.
+C39-0029 | GLOSS | 실장 = head of an office, not section chief | head of an office; office chief
+C39-0033 | UNSURE | "a life of practice" for 실천하는 삶 may be unclear; meaning acted-on life
+C39-0045 | GLOSS | 십상 here means very likely, "almost" misleading | very likely; nearly always
+C39-0053 | GLOSS | 쌀보리 is hulless (naked) barley, not rye | naked barley; hulless barley
+C39-0059 | GLOSS | 쌍받침 = double final consonants, not "duplicate" | double final consonant
+C39-0062 | UNSURE | 얼 만큼 = enough to freeze; English "might freeze" weaker
+C39-0078 | UNSURE | 아담하다 here likely small and neat; "petite and graceful" rendering uncertain
+C39-0088 | UNSURE | 저 산 너머에서 아랫길로: attachment of 'over that mountain' ambiguous
+C39-0092 | GLOSS | 아랫배 = lower abdomen; "underbelly" misleading | lower abdomen; lower belly
+C39-0094 | GLOSS | 아랫사람 = junior in age or position; "younger" too narrow | subordinate; junior
+C39-0084 | UNSURE | 변변한 = decent; singular "garment" for 아래옷 fine but unsure
+C39-0057 | UNSURE | 강된장 rendered only "doenjang"; thick doenjang stew dropped
+C39-0065 | UNSURE | 술이 덜 깼는지 guess rendered "Perhaps because"; check
+C39-0014 | UNSURE | 실력자 plural 'influential figures' fine; sense power-holders unsure
+C39-0182 | GLOSS | 앞머리 = front part of the head/hair, not forehead | front of the head; front hair; bangs
+C39-0183 | MINOR | "one's own" for Yu-min's 자신의 awkward; should be her | After finishing her makeup, Yu-min looked at her own reflection in the mirror.
+C39-0159 | UNSURE | 수입이 안정하게 되었다 rendered tense "has become"; fine? 
+C39-0164 | UNSURE | 알림장 "notice notebook" is a school communication notebook; gloss/translation clarity
+C39-0199 | UNSURE | 애견 sense (loved dog) and "pet" generic in translation
+C39-0203 | UNSURE | 언니 possessive: whose older sister; "her outerwear" added
+C39-0227 | UNSURE | 곱게 자라다 rendered "raised tenderly"; idiom nuance
+C39-0233 | UNSURE | 해를 보러 = to see sunrise; "sunrise" interpretation
+C39-0248 | UNSURE | 얘 as exclamation of surprise/delight; "Hey" tone may be off
+C39-0245 | UNSURE | passive "were put into" for unstated subject; fine but unsure
+C39-0177 | UNSURE | 앞날이 얼마 남아 있지 않다 idiom: little time left to live; English vague
+C39-0196 | UNSURE | 앞집 sense "house in front" vs "across the way" 
+C39-0102 | MAJOR | 정을 아쉬워하다 = long for affection; English says sad to part with it | At the orphanage, many children are starved for affection.
+C39-0102 | GLOSS | 아쉬워하다 = feel the lack of/long for, not "want" | feel the lack of; feel regret; long for
+C39-0130 | MINOR | 얼굴에 맞아 subject (me) lost; garbled "hit the face" | I was hit in the face by a basketball, and the temple of my glasses broke.
+C39-0146 | MINOR | 안색이 어둡다 = looks gloomy; "complexion looks dark" misleading | Jisu looks gloomy, as if worried about something.
+C39-0150 | GLOSS | 안약 = eye drops, not eyewash/eyewater | eye drops; eye medicine
+C39-0098 | UNSURE | "the father's shop" possessive: Min-jun's father; check
+C39-0132 | UNSURE | 안경잡이 derogatory (낮잡아); "bespectacled person" loses insult; 하나 = one
+C39-0115 | UNSURE | 아침상을 차려 드리다 rendered "prepare a breakfast table"; nuance
+C39-0125 | UNSURE | 악담 gloss "criticism"; 퍼붓다 "poured out curses" fine?
+C39-0138 | UNSURE | 안내서 "handbook" vs guidebook; sense
+C39-0096 | UNSURE | 아랫집 gloss "house next door" vs below; translation fine
+C39-0149 | UNSURE | singular they for 그 배우; 그 = that actor, sex unstated
+C39-0105 | UNSURE | 지워질 정도로 = enough to wear off; "smudged" strength
+C39-0120 | UNSURE | 가슴 아파했다 rendered "heartbroken"; strength
+C39-0262 | GLOSS | 어찌하다 means do what/how; "show why" is garbled | do what; do how; (어찌하여) why
+C39-0270 | GLOSS | 억울하다 = feel wronged/unfairly treated, not mortified or chagrined | feel wronged; feel unjustly treated
+C39-0305 | GLOSS | 여간 with negative means very; "normally" misleading | very (with a negative); not ordinarily
+C39-0320 | MINOR | 사장 = company president; "CEO" is not the fixed rendering | The newly appointed woman president had outstanding business skill.
+C39-0322 | UNSURE | 여섯째 읽고 있다: sixth work vs "sixth time"; ambiguous
+C39-0253 | UNSURE | 어려워하지 않고 버릇없이: "showed no respect" vs not feeling awkward around
+C39-0276 | UNSURE | 얼굴색 gloss "complexion; condition" vs 뜻 expression/mood
+C39-0293 | UNSURE | 엊저녁 "the evening before" vs last evening; 생신 nuance
+C39-0313 | UNSURE | 노래를 여덟째 불렀다 "for the eighth song" awkward; sense
+C39-0343 | UNSURE | 역방향 sentence redundancy "faced the opposite direction" check
+C39-0348 | UNSURE | 연구된 김 교수의 업적: achievements studied vs produced by research
+C39-0275 | UNSURE | 얻어먹다 tense/"freeloader" for 주제 sense and 찬밥/더운밥 idiom
+C39-0255 | UNSURE | 어버이로 모시다 = treat as parent; "regarded as" ok? 
+C39-0281 | UNSURE | 갈아 주다 rendered "changing"; ok but unsure
+C39-0331 | UNSURE | 체육 시간인지 guess "perhaps because" fine; 삼삼오오 
+C39-0339 | UNSURE | 여행객 gloss "travelers; tourists" 뜻 guests coming to travel
+C39-0376 | GLOSS | 연속되다 = continue without a break, not "to be continued" | be continuous; continue; be consecutive
+C39-0377 | GLOSS | 연속하다 = continue without a break, not "be continued" | continue; do consecutively
+C39-0381 | MINOR | 아내 in first person is "my wife", not "the wife" | After retiring, I built a house by the seaside coast to live in with my wife.
+C39-0385 | MINOR | 아내 in first person is "my wife", not "the wife" | I dated my wife from my first year of university, and we married.
+C39-0441 | MINOR | 이마가 둥글고 예쁜 = round, pretty forehead; "features" added | My older sister, whose forehead is round and pretty, has a beautiful, three-dimensional face in profile.
+C39-0438 | UNSURE | 영화인 "film person" garbled; should be person working in film
+C39-0384 | UNSURE | "The boyfriend" for my boyfriend; possessive dropped
+C39-0382 | UNSURE | "the girlfriend dated since high school" possessive/grammar
+C39-0423 | UNSURE | 아무것도 모른다 = oblivious to everything else; "does not know anything"
+C39-0395 | UNSURE | 연차가 쌓여도 ... 시대는 지났다: "came just from" adds 'just'; check
+C39-0357 | UNSURE | 믿고 봐도 될 만큼 = enough to trust watching; "excellent enough to trust"
+C39-0435 | UNSURE | 슈퍼 주인 "store owner"; 영업하러 나오다 
+C39-0391 | UNSURE | 연줄 kite string; sentence "snapped" fine? 
+C39-0352 | UNSURE | 이 선생님 "Teacher Lee": sex/title; 이 = surname vs this
+C39-0420 | UNSURE | 열애 끝에 결혼에 성공 "succeeded in marriage"; 동기 classmate
+C39-0449 | UNSURE | 적금 부은 "savings installment" gloss for 예금액; fine?
+C39-0468 | GLOSS | 예약제 = reservation system, not "subscription basis" | reservation system; reservation-only basis
+C39-0485 | MINOR | "beside me" invented; Korean says 옆 사람, Seung-gyu is third person | The person next to him spilled coffee, so the sleeve of Seung-gyu's right arm got wet.
+C39-0537 | GLOSS | 요청되다 = become necessary/called for, not "demanded" | be called for; be required
+C39-0540 | GLOSS | "gape after" is garbled; 욕심나다 = feel covetous | feel greedy for; covet; want badly
+C39-0541 | GLOSS | "gape after" garbled; 욕심내다 = covet | covet; be greedy for
+C39-0543 | MINOR | 욕탕 here is a bathtub in the home, not a bathhouse | Before washing, I filled the bathtub with warm water.
+C39-0543 | GLOSS | 욕탕 = bath/bathtub, bathhouse is too narrow | bathtub; bath; bathing room
+C39-0452 | UNSURE | 예능인 "entertainer" vs arts worker/artist per 뜻 for piano talent
+C39-0530 | UNSURE | 미터당 요금표 "rate table per meter" garbled; taxi meter fare chart
+C39-0469 | UNSURE | 예절 바른 모습 rendered "courteous manners"; fine?
+C39-0532 | UNSURE | 기사 요약을 통해: summarizing vs reading summaries
+C39-0522 | UNSURE | 외할머니 whose grandmother; "the mother said" possessives
+C39-0517 | UNSURE | 외숙모 rendered "maternal aunt" vs uncle's wife; 고생 strength
+C39-0511 | UNSURE | 외면 gloss "outer surface"; "exterior" fine?
+C39-0475 | UNSURE | 옛날이야기 "old stories" vs folktales
+C39-0545 | UNSURE | 용서되다 gloss vs 뜻 not scolded; "forgiven" ok?
+C39-0562 | UNSURE | 걸음으로 왕복했다 "walked lightly" fine?
+C39-0551 | GLOSS | 우리글 = Hangul, the Korean script; "our language" wrong | Hangul; the Korean script
+C39-0634 | MINOR | 유아복 = clothes for a nursing infant; "toddlers'" too old | I gave cute baby clothes as a gift to a friend who had given birth.
+C39-0634 | GLOSS | 유아복 = clothes for a nursing infant, not toddlers | baby clothes; infant clothes
+C39-0602 | UNSURE | 웬 돈이 있다고: rebuke "what money do you have"; English softer
+C39-0620 | UNSURE | 유도된 실험 "induced experiment" meaning rigged/led to result
+C39-0555 | UNSURE | 우선적 투자 "priority investment" vs preferential
+C39-0589 | UNSURE | 원리에 중력이 있음 "gravity lies behind the principle" check
+C39-0644 | UNSURE | 유쾌를 표현했다 "uncontainable gaiety" 참을 수 없는 strength
+C39-0585 | UNSURE | 웃어른 gloss "elders; senior"; 세배 "bowed" fine?
+C39-0632 | UNSURE | 유선으로 "by telephone line" vs by wire/landline
+C39-0577 | UNSURE | 포도 상자 singular "a box" vs boxes
+C39-0643 | UNSURE | 유치원생 "kindergartener" awkward English; fine
+C39-0576 | UNSURE | 운반되다 sentence: items "mixed in" 섞여 있었다 dropped
+C39-0640 | UNSURE | 악습 "bad customs" vs bad habits
+C39-0648 | UNSURE | 유통 gloss "circulation; ventilation" ok but "qi" idiom 병이 된다
+C39-0658 | GLOSS | "grave" is an unrelated homograph; 육수 = meat broth | meat stock; meat broth
+C39-0670 | GLOSS | 응시 = taking an exam, not "application" | taking an exam; sitting for a test
+C39-0670 | MINOR | 응시를 했다 = sat for the test, not merely applied | A total of two thousand people took the exam for the single teaching position.
+C39-0671 | MINOR | 응시자 = test takers; "applicants" misleading for exam-day crowd | Because more than ten thousand test takers came, traffic around the exam site was controlled.
+C39-0672 | GLOSS | 응시하다 = take/sit for a test, not "apply for" | take an exam; sit for a test
+C39-0710 | MINOR | "keep the hair ... oneself" garbled for Seung-gyu | Seung-gyu can trim his hair well even when he cuts it himself.
+C39-0659 | UNSURE | 육지에 정박 "docked on land" odd; port/shore
+C39-0653 | UNSURE | 유행병 gloss epidemic vs translation "infectious disease"
+C39-0680 | UNSURE | 의도한 계획을 실패했다 attachment: failed plan to take company money
+C39-0691 | UNSURE | "they were going to move" subject added; 이곳저곳 "every corner"
+C39-0742 | UNSURE | 인간적 도리 "human obligation" awkward; moral duty as a human
+C39-0744 | UNSURE | 큰절로 인사시키다 "deep bow" ok; whose grandfather
+C39-0696 | UNSURE | 단군의 이념 속에 "ideology of Dangun" fine? 
+C39-0709 | UNSURE | 이민하다 gloss emigrate vs immigrate to husband's country
+C39-0721 | UNSURE | 이외는 "besides the girlfriend" possessive; sense
+C39-0729 | UNSURE | 용돈 이체해 드렸다 "meant for my parents" nuance (allowance given to parents)
+C39-0654 | UNSURE | 예고했다 "foreshadowing the birth" strength
+C39-0758 | MINOR | 아주머니 = a (middle-aged) woman, not "aunt" | Neighbors cannot even speak to the woman who is famous for her meanness.
+C39-0774 | MINOR | 같은 건수로 = of the same kind; "with the same count" garbled | Complaints started coming in as soon as I got to work, and a seventh one of the same kind has already been received.
+C39-0779 | MAJOR | 일박 이 일 = one night, two days, not two-night three-day | Jisu went on a camp for one night and two days and came back.
+C39-0787 | MINOR | 일손 = labor/help; "hands become busy" garbled | In the countryside, labor is in demand and everyone is busy at rice-transplanting time.
+C39-0810 | MINOR | 추가 입금자 = additional person who deposited; "additional payer" garbled | I checked at the bank for any further depositors and then shipped the product.
+C39-0815 | GLOSS | 입맛 = taste/palate or appetite; "taste bud" is wrong | taste; palate; appetite
+C39-0846 | GLOSS | spelling: "grape fruit" should be one word | grapefruit
+C39-0777 | UNSURE | 일교차 sentence: dawn vs previous day comparison; English plausible but odd
+C39-0796 | UNSURE | 제안을 일체 거절 "all of my suggestions" vs flatly refused
+C39-0753 | UNSURE | 인스턴트 만남 "instant encounters"; 낯설음 sense
+C39-0820 | UNSURE | 입속에 ... 집어넣었다 "shoveled rice into the mouth" 허겁지겁 strength
+C39-0841 | UNSURE | 자동적 설비 "automatic facilities" fine?
+C39-0825 | UNSURE | 입장객 gloss "audience" is wrong-ish vs 뜻 guests who entered
+C39-0805 | UNSURE | 임신되다 gloss "be impregnated" vs became pregnant
+C39-0831 | UNSURE | 전공 설명회 "major briefing session" awkward
+C39-0832 | UNSURE | 입학시키려니 뿌듯 "enrolling fills me with pride" nuance
+C39-0778 | UNSURE | 일대 gloss "party; band; crowd; flock" vs pride of lions
+C39-0903 | MINOR | 백 세까지 = until age 100; "into his hundreds" overstates | Our grandfather lived a long, healthy life until he was a hundred.
+C39-0919 | MINOR | 지금의 박 교수 = Park, now a professor; "now my teacher" invented | During my university days I first met Professor Park, as he is now.
+C39-0941 | MINOR | 저 = that, English says "this fruit" | Why does that fruit look like that in shape?
+C39-0875 | GLOSS | 잔소리 = nag/grumble; "talk idle; tittle-tattle" misleading | grumble; nag; carp
+C39-0875 | UNSURE | 잔소리하지 않고 translated "nitpick"; sense grumbling or nagging
+C39-0873 | UNSURE | 작전하다 here likely scheme/manipulate stock; "planned together" vague
+C39-0887 | UNSURE | 맏사위 (eldest son-in-law) dropped; "no sons" inferred
+C39-0866 | UNSURE | 정화 작용 능력 "purifying function that clears air"; fine?
+C39-0889 | UNSURE | 보다 장기적인 계획 "longer-term plan" comparison fine?
+C39-0904 | UNSURE | 장식되다 gloss "be adorned" ; fine
+C39-0915 | UNSURE | 재생되다 gloss "be resurrected" vs 'revived' figurative
+C39-0940 | UNSURE | 저렇듯이 rendered "this sincere"; deictic shift
+C39-0943 | UNSURE | 저만치 gloss "that much" vs distance sense in sentence
+C39-0920 | UNSURE | 공과 대학 "college of engineering" ratio phrasing
+C39-0937 | UNSURE | 어르신 "respected elder" and 저러자 "behaved so rudely"
+C39-0856 | UNSURE | 식단은 부실할 때가 많다 "often poor" ok
+C39-0865 | UNSURE | 작성되다 "Most bills were drawn up" tense
+C39-0982 | GLOSS | 전복 (vehicle) = overturning/capsizing; "flipping" imprecise | overturning; capsizing
+C39-0999 | GLOSS | "fight war" ungrammatical; 전쟁하다 = wage/go to war | wage war; go to war
+C39-0976 | UNSURE | 전문적으로 파고들수록 "delve into its professional side" awkward
+C39-0959 | UNSURE | 기업은 ... "The companies" plural added for generic 기업
+C39-0967 | UNSURE | passive "was purchased" drops speaker; 피부가 좋지 않은 편 "not in good condition"
+C39-0987 | UNSURE | 유적들 "relics" vs ruins; 영국의 박물관 
+C39-0957 | UNSURE | 적응된 듯 "seemed to have adapted" fine; 전학간 "where he had transferred"
+C39-0974 | UNSURE | 가슴이 탁 트였다 "heart opened wide" idiom: felt refreshed
+C39-0962 | UNSURE | 신제품 개발 사업을 전개하다 "developing new product businesses"
+C39-0983 | UNSURE | 주택 수가 많은 편이라 "the number of houses is high" ok
+END C39 (checked 1000 rows)

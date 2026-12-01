@@ -1,0 +1,135 @@
+C38-0017 | GLOSS | 배불리 = eating until full; "heartily" is not the sense | until full; to one's fill
+C38-0036 | MINOR | 우리 부부 = my spouse and I; "husband" invented | My spouse and I take turns doing housework every day.
+C38-0040 | GLOSS | 번쩍거리다 = flash (big light); "sparkle" is small glitter | flash; glare
+C38-0041 | GLOSS | 번쩍대다 = flash; "sparkle" wrong strength | flash; glare
+C38-0042 | GLOSS | 번쩍이다 = flash; "sparkle" wrong strength | flash; glare
+C38-0042 | UNSURE | 번쩍이는 headlights rendered "sparkling"; probably glaring/flashing
+C38-0046 | UNSURE | 꿀을 넣은 식초와 고추장: does honey attach to both vinegar and gochujang?
+C38-0048 | GLOSS | 범띠 = tiger year, gloss says snake | zodiac sign of a person born in the year of the tiger
+C38-0056 | UNSURE | 벼 = rice plant/paddy; "harvested rice" may be misleading
+C38-0058 | MAJOR | 사장님 = company president, not "boss" | The president made a fortune through business and became an overnight millionaire.
+C38-0059 | MINOR | "cramped" is wrong word for 벼락치기 | ...I always crammed for them in a rush.
+C38-0061 | GLOSS | 벽걸이 = item hung on a wall; "hooked object" is garbled | wall-hanging; wall mount
+C38-0033 | UNSURE | 뱃살 gloss "abdominal skin" vs fat; translation "belly fat" for 뱃살
+C38-0035 | UNSURE | 겉절이 rendered "seasoned fresh kimchi"; 버무리다 tossed
+C38-0034 | UNSURE | 뱃속 slang for mind; "since he has so many secrets" attachment
+C38-0076 | UNSURE | 열정적으로 변화시켰다 rendered "passionately transformed"; adverb attachment
+C38-0094 | MINOR | 의원 = lawmaker, not "Congressman" | The reporter reported that lawmaker Park's remarks were not credible.
+C38-0071 | UNSURE | 변동하다 gloss "change; fluctuate" vs 뜻 only change
+C38-0089 | UNSURE | 보급되다 gloss "be diffused" odd; sense spread/become widespread
+C38-0095 | GLOSS | 보람 = sense of reward/satisfaction; "fruit; benefit; effect" misses it | reward; sense of fulfillment
+C38-0096 | UNSURE | gloss "fruitful; effective; paying" vs 뜻 satisfying/worthwhile
+C38-0104 | UNSURE | awkward sentence; 보상된 금액 "compensated" vs repaid debt
+C38-0125 | UNSURE | 복덩어리 "bundle of luck" for chickens; valuable treasure sense; gloss "lump of luck"
+C38-0126 | GLOSS | 복덩이 = lucky treasure (person/thing); "man of luck" wrong | lucky charm; treasure
+C38-0131 | UNSURE | 엄살을 부렸다 = exaggerated/made a fuss; "complained" loses this
+C38-0140 | UNSURE | 완연한 봄기운 rendered "full air of spring"; awkward
+C38-0146 | MINOR | 봄빛 under warm light; "spring scenery" garbled | Under the warm spring light, flowers of many colors bloomed fully.
+C38-0169 | GLOSS | 부반장 = vice class president, not vice president | vice class president
+C38-0178 | MINOR | 김 모 씨 = a certain Kim, not "Kim Mo" | A fire broke out in the home of a certain Kim due to careless use of a stove, and part of the building was burned.
+C38-0190 | UNSURE | 앞문 rendered "front door" for apartment gate; sentence phrasing odd
+C38-0195 | MINOR | 펄쩍펄쩍 뛰며 = jumping about in rage, not stamping feet | Furious at having lost first place, he jumped up and down in rage.
+C38-0198 | MINOR | 개봉한 = released; "screened" wrong | He classified the movies released so far by era.
+C38-0161 | UNSURE | 부담스러운 상대 "toughest opponent" vs daunting
+C38-0137 | UNSURE | gloss "body" for 본론; main part
+C38-0170 | UNSURE | 부분적인 시행 "partially implemented"; fine but check
+C38-0105 | UNSURE | 철통같이 보안하다 rendered "tightly guarding safety"; 신변
+C38-0211 | MINOR | 애인 = sweetheart/partner; "lover" implies affair | That woman wearing pink lipstick is my girlfriend.
+C38-0213 | UNSURE | 불가하다 gloss "wrong" vs "not acceptable"; sense of impermissible
+C38-0230 | GLOSS | 불만족스럽다 = dissatisfied; "rather unsatisfied" is awkward | dissatisfied; discontented
+C38-0249 | UNSURE | 무성의 rendered "careless"; means insincere/lack of effort
+C38-0286 | MINOR | 손이 시린지 = guess (seemed cold); stated as fact | Her hands seemed cold, so she kept rubbing them together.
+C38-0288 | GLOSS | 비상식 = non-common-sense knowledge/absurdity not same; "absurd" is adjective | lack of common sense; non-common knowledge
+C38-0288 | UNSURE | "Absurdity is opposite of common sense" vs 비상식 knowledge contrary to common sense
+C38-0302 | UNSURE | 비주얼 like 만화 주인공 rendered "cartoon hero"; looks
+C38-0266 | UNSURE | 붙잡히다 gloss "held/grasped" with patient being led in
+C38-0216 | UNSURE | 혼란스러웠다 "chaotic" with gawkers; fine but check
+C38-0219 | UNSURE | 못 가거나 지각하는 날이 많아 nuance
+C38-0227 | UNSURE | 눈이 안 보이는 "unable to see"; fine, 합격 admitted
+C38-0306 | MINOR | 데굴데굴 = rolling round and round; "bouncing" is wrong | The ball rolled down the slope.
+C38-0341 | UNSURE | 빤짝대다 "sparkling unusually"; awkward adverb, gloss sparkle OK
+C38-0362 | UNSURE | 자리에서 뛰쳐나오다 rendered "bolted out of my seat"
+C38-0374 | UNSURE | 원화의 환율이 올라가자 won rate rose; buying dollars logic
+C38-0378 | UNSURE | 사리 gloss "roll; ball; bundle" vs portion of noodles
+C38-0392 | UNSURE | 사업자 등록 rendered "business license"; registration
+C38-0394 | UNSURE | 통화 사용량 "phone usage" = call time
+C38-0402 | UNSURE | 부모님을 모시고 rendered "Taking the parents"; possessive/phrasing
+C38-0308 | UNSURE | 잘못 뱉은 말 rendered "careless remark"
+C38-0357 | UNSURE | 뻥한 얼굴 dumbfounded; gloss versus 뜻 spaced out
+C38-0359 | UNSURE | 뽀얗다 gloss "murky" vs white hazy; "thick white fog"
+C38-0409 | MINOR | 사회생활 = life in society/working life; "working in society" garbled | I began my working life right after graduating from university.
+C38-0425 | GLOSS | 살림살이 here = housekeeping, gloss "living" misleading | housekeeping; household affairs; livelihood
+C38-0427 | UNSURE | 살림하다 gloss "live as a family" vs housekeeping sense in sentence
+C38-0433 | MINOR | 살쾡이 = wildcat/leopard cat, not lynx (스라소니) | The dogs barked noisily at the wildcat that had come down from a nearby mountain.
+C38-0447 | MINOR | 며칠 전부터 modifies symptoms; consultation date unknown | He consulted a doctor about symptoms that had appeared several days earlier.
+C38-0448 | MAJOR | 상당한 = comparable to expected; English says high amount vs expectations | This trip cost an amount about equal to what was originally expected.
+C38-0455 | GLOSS | 상승되다 passive; "be risen" ungrammatical | rise; be raised
+C38-0456 | GLOSS | 상승시키다 is causative; "rise" intransitive wrong | raise; increase
+C38-0471 | MINOR | 팔을 = arms; "an arm" invents singular | The little child walked off briskly, swinging their arms up and down.
+C38-0478 | GLOSS | 새사람 = newly arrived bride (뜻); "bridegroom" wrong | new bride; newly married woman who has joined the family
+C38-0478 | UNSURE | 남편 who? "The husband dotes" may be father-in-law
+C38-0484 | UNSURE | 새아빠 is child's word; "stepfather" loses baby-talk register
+C38-0487 | UNSURE | 새엄마 is child's word; "stepmother" loses register
+C38-0488 | UNSURE | 이틀째 밤을 새우고 = second night; "all night for two days" differs
+C38-0492 | UNSURE | 구관조 rendered "Korean hill myna"
+C38-0493 | MINOR | 새집 here = nest; birds build nests, not birdhouses | Birds diligently carried twigs to build a nest.
+C38-0480 | UNSURE | "suddenly realized anew" 새삼; 'suddenly' maybe added
+C38-0439 | UNSURE | 상가 gloss shopping mall vs 건물 of shops
+C38-0506 | UNSURE | 양말을 신지 않고 샌들 = sandals without socks; "rarely wear socks" differs slightly
+C38-0507 | UNSURE | 고지식한 rendered "rigid"; means honest but inflexible
+C38-0509 | UNSURE | 안 그래도 좁은 샛길에 자전거까지 nuance of "Even"
+C38-0527 | GLOSS | 생크림 = fresh cream, not whipped cream | fresh cream
+C38-0538 | UNSURE | 서럽다 gloss "sad" misses resentful/wronged sense
+C38-0548 | GLOSS | 서운하다 = disappointed/regretful; "sorry; remorseful" wrong | disappointed; wistful; sad
+C38-0563 | MINOR | 협회 회장 = association chairman, not president | The chairman of the soccer association stated a position on the controversy over selecting the World Cup host.
+C38-0568 | UNSURE | 기호품 rendered "luxury items" / "optional goods"
+C38-0570 | MAJOR | 잘 얘기하니 = when spoken to well (by interviewer), not she talking well | At first she refused the interview, but when we talked to her properly she was unexpectedly persuaded quickly.
+C38-0580 | GLOSS | 섬마을 = island village, not city | island village
+C38-0587 | GLOSS | 성립 = establishment/formation; "validation" wrong | establishment; formation
+C38-0588 | GLOSS | 성립되다 = be formed/established; "validated" wrong | be established; come into being
+C38-0589 | GLOSS | 성립하다 = be established; "validate" wrong | be established; come into being
+C38-0586 | UNSURE | 성년이 되기 전부터 "adulthood"; fine
+C38-0599 | UNSURE | 성악을 전공 "majored in vocal music"; fine
+C38-0620 | UNSURE | 눈을 세모꼴로 치켜떴다 rendered "glared with triangular-shaped eyes"
+C38-0638 | UNSURE | 셀프 gloss "DIY" and "self-photo package"
+C38-0643 | UNSURE | 딸아이 rendered "My daughter"; possessive added
+C38-0649 | UNSURE | 소개소 gloss "broker" vs place that introduces; "agency"
+C38-0672 | UNSURE | 소독약과 연고를 발라야지 rendered oddly; fine?
+C38-0681 | UNSURE | 소매통 = sleeve width; "sleeve openings" may differ
+C38-0686 | GLOSS | 소방대원 = firefighter (member), not "fire department" | firefighter; fire brigade member
+C38-0669 | UNSURE | 소년기 gloss adolescence vs 뜻 age 12-20
+C38-0702 | UNSURE | 소재 gloss "material" for 첨단 소재 fine; check
+C38-0729 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The man parked a handcart beside the plastic greenhouse and hauled manure.
+C38-0795 | MINOR | 아저씨 = a man/mister, not kin "uncle" | The man had shoes with worn-down heels repaired at the shoe repair shop and wore them again.
+C38-0739 | GLOSS | 손해되다 = become a loss/detrimental; "be damaged" wrong | be a loss; be detrimental
+C38-0762 | GLOSS | 수강증 = course attendance/enrollment certificate, not student ID | course enrollment certificate
+C38-0772 | GLOSS | 수납하다 = put away/store; "store something up" misleading | store away; put away
+C38-0784 | UNSURE | 1등으로 수료한 rendered "first with the top score"; garbled
+C38-0790 | MINOR | 수삼 = two to four; "several" overstates | Korean food uses two to four kinds of seasoning in one dish to bring out its flavor.
+C38-0804 | MINOR | 수시 = at any time/as needed; "regular" wrong | Inspection at any time is essential to prevent gas leaks.
+C38-0717 | UNSURE | 매운 손길 rendered "harsh hand"; spanking
+C38-0766 | UNSURE | 수고비 "fee for his trouble"; fine
+C38-0754 | UNSURE | 쇠꼬리 gloss "cow tail"; sentence cow's tail fine
+C38-0758 | UNSURE | 소는... singular/plural horn(s) rendered inconsistently
+C38-0827 | MINOR | 수집상을 벌이다 = start a collecting/dealing business, not "held a sale" | Father started an antiques dealing business with the inkstones, ceramics, and needlework he had collected over many years.
+C38-0830 | GLOSS | 수천수만 = several thousand to tens of thousands, not millions | thousands or tens of thousands
+C38-0839 | UNSURE | 숙녀복 = women's formal wear; "ladies' suits" and gloss
+C38-0858 | UNSURE | 두 형제 rendered "Both brothers"; siblings per table, sex not shown
+C38-0861 | UNSURE | 주정을 부리다 = drunken rant; "throws a severe tantrum"
+C38-0887 | MAJOR | 몸을 움직일 수 없을 만큼 = students could not move; bus did not | The school bus was so packed with students going to school that no one could move.
+C38-0809 | UNSURE | 수업하다 gloss "take courses/lessons" vs studied under grandfather
+C38-0807 | UNSURE | 수억 원을 넘게 벌었다 awkward "over hundreds of millions"
+C38-0875 | UNSURE | 스마트하다 gloss "smart" vs 뜻 neat and tidy appearance
+C38-0852 | UNSURE | 망을 봤다 = kept watch; context of lookout
+C38-0900 | UNSURE | 스팀 gloss "steam heater" fine
+C38-0943 | MINOR | 시원히 마시다 = drank refreshingly/gulped; "without hesitation" is a different sense | The younger sibling drank the cold ice water down refreshingly.
+C38-0943 | GLOSS | gloss describes 서늘하게 (cool), not drinking sense; confusing | refreshingly; pleasantly cool
+C38-0945 | UNSURE | 시중에 떠도는 소문 rendered "in the market"; sense is among the public
+C38-0955 | UNSURE | 오늘부터 시행된 업무 rendered "has been carried out since today"; tense/aspect
+C38-0983 | GLOSS | 신기다 = make someone put shoes on; "put on" lacks causative | make (someone) put on shoes
+C38-0971 | UNSURE | 식장 gloss "ceremonial hall"; wedding hall
+C38-0982 | UNSURE | 무척 깨끗할 뿐더러 rendered "far cleaner"; comparison added
+C38-0936 | UNSURE | 시부모에게 "the parents-in-law"; Jisu's, possessive
+C38-0939 | UNSURE | typo 음식적 in Korean; "crowded" for 문전성시
+C38-0916 | UNSURE | 어깨에 힘을 주고 다니다 rendered "putting on airs"
+END C38 (checked 1000 rows)
