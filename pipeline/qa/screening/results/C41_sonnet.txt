@@ -1,0 +1,163 @@
+C41-0004 | GLOSS | 드라이 = blow-drying/styling hair, not "drying" | blow-dry; hair drying
+C41-0007 | GLOSS | 대중 = the masses/general public; "party" wrong | the public; the masses; crowd
+C41-0015 | MINOR | 아저씨 = a man/mister, not an uncle | The man next door paid the landlord the three months of back rent he owed.
+C41-0017 | MINOR | 순경 아저씨 = the police officer; "Constable Uncle" garbled | The lost child got help from a police officer and arrived home safely.
+C41-0032 | MINOR | 정신없이 = absentmindedly/without paying attention, not "frantically" | Ji-su was walking absentmindedly and bumped into a sign set up by the roadside.
+C41-0032 | GLOSS | 정신없이 = in a daze, absorbed; not frantically | in a daze; without thinking; absentmindedly
+C41-0039 | GLOSS | 동 here = the said/aforementioned; "the" too bare | the said; the aforementioned
+C41-0045 | GLOSS | 엊그제 = a few days ago, not "some time ago" | a few days ago
+C41-0051 | MINOR | "sense in my body was paralyzed" garbled | Because of the accident, my body went numb and I could not feel pain.
+C41-0054 | MINOR | 좀처럼 + negative = just would not stop; "hardly stopped" misleading | The rain just would not stop.
+C41-0054 | GLOSS | 좀처럼 with negative = hardly; rarely; not "easily" | hardly; rarely (with negative)
+C41-0056 | UNSURE | odd Korean order; English adds "after passing thirty" ambiguity
+C41-0058 | GLOSS | 개비 = thin short stick-shaped piece, not just split wood | stick; thin short piece (as of a match, cigarette)
+C41-0064 | MINOR | 접수 = registration/check-in, "Reception" misleading | Registration has started, so I took a number ticket and am waiting.
+C41-0073 | GLOSS | 버림받다 = be abandoned; disowned/estranged are other senses | be abandoned; be dumped; be cast off
+C41-0037 | UNSURE | 동 rendered "neighborhood", is it fine for administrative district
+C41-0079 | UNSURE | 기대되다 sense: expected vs looked forward to; translation uses "expected"
+C41-0087 | UNSURE | 여러 대 = several units; "several places" slightly different
+C41-0112 | GLOSS | "wary crab" and "queen crab" are not 대게 | snow crab; Korean snow crab
+C41-0133 | GLOSS | 반기다 = welcome gladly; gloss lacks "welcome/greet" | welcome; greet gladly
+C41-0147 | GLOSS | 살림 = running a household/housekeeping; "living" vague | housekeeping; household affairs; living
+C41-0157 | MINOR | 상품 = high-quality goods; "products" drops quality | Shuttlecocks made of goose feathers are classified as top-grade goods.
+C41-0159 | MAJOR | 에이스 = ace card; 내다 = play a card, not serve | If Min-jun plays just the ace, the game is over.
+C41-0166 | MAJOR | 사장 = company president, not "boss" | The employees keep insisting that the president raise their salaries.
+C41-0185 | GLOSS | 정신없다 here = absorbed, no time to think; gloss suggests insanity | be in a daze; be absorbed; have no time to think
+C41-0189 | MINOR | 비교적 here = comparative; "relatively comparative" garbled | It is interesting to analyze Eastern and Western classics from a comparative perspective.
+C41-0102 | UNSURE | 기술자 rendered "craftsmen"; unsure vs technician/skilled worker
+C41-0128 | UNSURE | gloss "be illuminated; lightened" for 밝혀지다 lit sense; wording odd
+C41-0138 | UNSURE | "VIP customer" for 우수 고객 (excellent customer) maybe overstated
+C41-0141 | UNSURE | "driver's" added to 면허증; "ran a traffic signal" for 위반한
+C41-0178 | UNSURE | 건강이 의심되었다 rendered "concerns about their health"; sense of 의심되다
+C41-0168 | UNSURE | 충전하다 gloss "fill in" vs sentence use; ok?
+C41-0172 | UNSURE | gloss "be defiant" for 도전하다 doubtful
+C41-0119 | UNSURE | gloss "follow" vs sentence chasing; both within range?
+C41-0198 | GLOSS | 점심때 = lunchtime/noon, not afternoon | lunchtime; noon
+C41-0240 | MINOR | 추측 = speculation/guesses, not "rumors" | Many different speculations are circulating about why the famous entertainer suddenly left the country.
+C41-0242 | MINOR | 직장 = workplace; "the office" invented | I worked all day at work, so my body is very tired.
+C41-0248 | GLOSS | 베 = hemp-thread cloth; cotton not in 뜻 | hemp cloth; coarse cloth
+C41-0256 | GLOSS | 부정하다 = improper/unjust; "illegal" too strong | improper; unjust; dishonest
+C41-0269 | MINOR | 약점을 잡다 = get something on someone; "grabbed my weakness" garbled | The man had something on me and demanded money.
+C41-0292 | UNSURE | 무시를 받다 = slighted/looked down on vs "ignored"
+C41-0245 | UNSURE | gloss "reward; repay" for 보수 (return of favor) imprecise
+C41-0206 | UNSURE | gloss "being aggregate" and sense for 종합
+C41-0210 | UNSURE | gloss item "revitalize" for 회복하다 doubtful
+C41-0251 | UNSURE | 반장 as "head"; "dedicated team" for 전담반
+C41-0283 | UNSURE | gloss item "filmmaker" for 영화사 (a company)
+C41-0281 | UNSURE | 단단한 유리 "hard glass" vs tough/sturdy glass
+C41-0241 | UNSURE | English restructures 장한 학생이었다; "truly admirable" tense/sense
+C41-0305 | GLOSS | 유난히 = especially/unusually; "fastidiously" wrong | unusually; exceptionally; especially
+C41-0356 | GLOSS | "daeya" is a romanisation, not a gloss | basin; washbowl
+C41-0360 | GLOSS | gloss has stray explanation; headword is a dipper/bowl | gourd dipper; bowl
+C41-0364 | GLOSS | gloss is a long definition, not an English word | dam
+C41-0385 | MAJOR | subject omitted in Korean; "doctor thinks of themselves" changes who thinks | I think a doctor is someone who serves patients.
+C41-0387 | GLOSS | 관계자 = person concerned/relevant people, not "interested party" | person concerned; relevant person; official
+C41-0389 | MAJOR | 민준이 담에 = after Min-jun; Min-jun is not the examiner | Whoever is to be examined after Min-jun, come up to the front.
+C41-0393 | MINOR | 다리가 불편하신 = has trouble with her leg; "inconvenient" garbled | My mother, who has trouble with her leg, walked slowly leaning on a cane.
+C41-0303 | UNSURE | gloss "leave behind" vs 뒤로하다 here "with at one's back"
+C41-0345 | UNSURE | 반짝 gloss "in a flash" vs sparkle/brightly in sentence
+C41-0349 | UNSURE | gloss "being strong" for 적극; sense check
+C41-0333 | UNSURE | "worth half the price" for 절반 값의 (at half the price)
+C41-0340 | UNSURE | gloss "being unpublished" for 비공개; "confidential" for 비공개로 하여
+C41-0366 | UNSURE | gloss "garbage man" vs sanitation workers; male-only 뜻
+C41-0386 | UNSURE | "When the statement was made" tense/structure for 진술에 찬성하는
+C41-0372 | UNSURE | gloss "delude oneself" for 착각하다
+C41-0333 | UNSURE | duplicate check of price phrasing
+C41-0414 | MINOR | 그새 = in the meantime/by now; "in a moment" misleading | The fierce wind had stopped in the meantime.
+C41-0417 | GLOSS | 단골 = regular store or regular customer; sentence uses regular customer | regular customer; regular (store)
+C41-0423 | MINOR | "baring teeth" reads as snarling; 치아를 드러내며 웃다 = smile showing teeth | Ji-su heard what I said and smiled, showing her teeth.
+C41-0436 | MINOR | 우리 부부 = my spouse and I; "wife" invents sex | My spouse and I reported our child's birth to the community service center.
+C41-0472 | MINOR | 기후 상황 = weather conditions, not climate | The weather conditions were bad this year, so the harvest was poor.
+C41-0402 | UNSURE | 새로 볼 며느리 rendered "about to meet for the first time"
+C41-0403 | UNSURE | gloss "conduct" for 전개; "rollout" and 차질을 빚다 sense
+C41-0428 | UNSURE | 제정신을 잃고 = lost his head; "lost composure" strength
+C41-0433 | UNSURE | 분수 sense: discernment per 뜻 vs "sense of own place"
+C41-0470 | UNSURE | odd Korean 실려 (passive/causative); "I was made to load" direction
+C41-0410 | UNSURE | 문장 = great writer; "prose" rendering and gloss "good writer"
+C41-0404 | UNSURE | 답지 answer sheet vs "answer key"
+C41-0400 | UNSURE | gloss "be bumped into; be run against" odd for 부딪히다
+C41-0465 | UNSURE | 보급 rendered "spread" next to disease spreading; gloss "diffusion"
+C41-0449 | UNSURE | 제대 말년 "final stretch of military service" and gloss "discharge"
+C41-0508 | GLOSS | 아깝다 = too good to lose, a pity; "regrettable" off | precious; a pity to lose; too good to waste
+C41-0524 | MINOR | 출입구 = entrance/doorway, "exit" picks one side | We agreed to meet at the entrance in time for the flight.
+C41-0539 | MINOR | 우리 부부 = my spouse and I; "Our couple" garbled | My spouse and I get along well, so even if we fight, we make up quickly.
+C41-0570 | MINOR | 아저씨 = a man/mister, not an uncle | The man, an alcoholic, has been bedridden with a drinking-related illness for a long time.
+C41-0570 | GLOSS | 술병 here = illness from heavy drinking | illness from heavy drinking
+C41-0511 | UNSURE | 이러나 = 이리하나 (do thus); "say this" may be added
+C41-0562 | UNSURE | 저러면 gloss is an explanation; "act like that" sense fine?
+C41-0561 | UNSURE | "chatters like parrots" for 앵무새처럼 조잘거릴 뿐 plural/sense
+C41-0592 | UNSURE | 한순간에 풀렸다 "resolved"; passive "story was heard"
+C41-0536 | UNSURE | gloss "student" for 제자 (disciple of a teacher)
+C41-0498 | UNSURE | 신분에 맞게 = befits their station; "status" fine?
+C41-0496 | UNSURE | tense mix "is so thin ... was painful"; 안쓰러울 정도 sense
+C41-0584 | UNSURE | 보지 못하여 = could not stand seeing; "fought" once; ok?
+C41-0516 | UNSURE | 자연히 외우게 되었다 rendering "naturally memorized"
+C41-0619 | GLOSS | 간혹 is an adverb; gloss is a noun phrase | occasionally; now and then
+C41-0622 | MINOR | 마루 = wood-floored hall of a hanok, not "living room" | He took off his shoes, stepped up onto the wooden-floored maru, and opened the door of the room.
+C41-0625 | GLOSS | 무리하다 = excessive/overdoing, not "impractical" | excessive; overdoing; unreasonable
+C41-0627 | GLOSS | 부끄러워하다 per 뜻 = act shy/bashful, not "ashamed of" | be shy; be bashful; be embarrassed
+C41-0643 | MINOR | 못쓰다 = waste away/lose weight; "unfit for use" literal; 허리 = lower back | I hurt my back and just lay in bed, and my body has become badly worn down and thin.
+C41-0646 | GLOSS | 고전 here = classical/conventional, not "convenience" | classical; conventional
+C41-0665 | GLOSS | 봉 is a counter for bags/packets; gloss is a long definition | bag (counter); packet
+C41-0668 | GLOSS | 이름표 = name tag, not "name card" | name tag
+C41-0686 | MINOR | 가게 = shop; "restaurant" invented; 저녁 = this evening | This evening, unlike last evening, the shop is bustling with customers.
+C41-0605 | UNSURE | 세계적인 건축 대회 rendered "international"; worldwide vs international
+C41-0636 | UNSURE | 손에 익다 rendered "comfortable with the work"; sense is skilled
+C41-0674 | UNSURE | "relatively classified as higher animals" for 상대적으로 고등 동물에 속한다
+C41-0680 | UNSURE | gloss is a definition; 에피소드 "interesting episodes"
+C41-0621 | UNSURE | 직장인 rendered "office workers"
+C41-0626 | UNSURE | 강아지 = puppy; cat bitten on neck by puppy; ok?
+C41-0632 | UNSURE | gloss "handle; grip" for 핸들, refrigerator door handle
+C41-0675 | UNSURE | 저승길을 배웅하다 "saw off on the road to the afterlife"
+C41-0714 | GLOSS | 말뜻 = the meaning of words; "definition" narrower | meaning of words; what one means
+C41-0768 | GLOSS | 금빛 = golden color, not "golden light" | golden color; gold
+C41-0715 | UNSURE | gloss "uniqueness" for 고유 (inherent/native); "unique sentiment"
+C41-0706 | UNSURE | 밥맛 rendered "flavor of the rice" vs taste
+C41-0707 | UNSURE | gloss "sing; speak" for 들려주다 (let someone hear)
+C41-0710 | UNSURE | gloss "tantamount to" and "corresponds to a serious felony"
+C41-0725 | UNSURE | 아픈 몸을 이끌고 = dragging oneself while ill; "with a sick body"
+C41-0738 | UNSURE | 앞면 rendered "front page"; front side vs page
+C41-0784 | UNSURE | 일찍이 = earlier than usual; "early" vs gloss
+C41-0788 | UNSURE | 보상하다 "made up for the tab" vs paid back; gloss
+C41-0726 | UNSURE | 송이 gloss "bunch; cluster" vs single wilted blossom
+C41-0721 | UNSURE | "sacrificed themselves" for 희생한 인물들 plural they
+C41-0731 | UNSURE | 손가락이 잘리는 사고 "a finger was cut off" vs fingers
+C41-0793 | UNSURE | 창문이 남서쪽으로 나 있어서; sun warm ok?
+C41-0799 | GLOSS | 착각 = mistaken impression/misjudgment; "delusion" too strong | mistake; misperception; illusion
+C41-0818 | GLOSS | 가정 교육 = upbringing/teaching at home; "discipline" off | upbringing at home; family education
+C41-0837 | MINOR | 세계 사 대 고대 문명 = the world's four great ancient civilizations; "four" dropped | All four of the world's great ancient civilizations arose along rivers.
+C41-0842 | MINOR | 고정 관념 = fixed preconceptions; "had stereotypes" misleading | He was so set in his fixed ideas that he could not accept anything new.
+C41-0844 | MINOR | 공개 방송 = broadcast before an audience; "live broadcast" and "from outside" off | A public broadcast was more stressful because the studio audience was watching from outside.
+C41-0844 | GLOSS | 공개 방송 = show broadcast with a studio audience | public broadcast; show with a studio audience
+C41-0872 | MAJOR | 국제 대회 per 뜻 = conference; 통역 context; "competition" wrong | My older sister, who speaks English well, interpreted at an international conference held in our country.
+C41-0848 | UNSURE | gloss "apartment building" narrower than 공동 주택; "shared housing complex"
+C41-0817 | UNSURE | "teaching the student" singular vs 학생들; live-in tutor
+C41-0829 | UNSURE | gloss "person with experience" for 경력 사원 (one-year-plus staff)
+C41-0885 | UNSURE | "went to farm for volunteer work" sense of 농촌 활동
+C41-0807 | UNSURE | 가로막다 "mountain blocks the two villages" vs separates
+C41-0847 | UNSURE | gloss "communal society" fine for 공동 사회?
+C41-0835 | UNSURE | 경찰 간부 rendered "senior police officer"
+C41-0802 | UNSURE | 오가다 gloss "exchange"; "seemed to be exchanging" -ㄴ 듯
+C41-0904 | GLOSS | 딸 바보 = parent doting on a daughter; "daughter fool" wrong | doting parent of a daughter
+C41-0914 | MINOR | 허리 = lower back, not "waist" | I hurt my lower back carrying a load, so I am receiving physical therapy.
+C41-0924 | MINOR | 몸이 불편한 = physically impaired; "bodies are inconvenient" garbled | Ji-su does volunteer work at a facility for the disabled, helping people with physical disabilities.
+C41-0902 | UNSURE | 두고 보다 = wait and see (threat tone); "keep an eye on"
+C41-0948 | UNSURE | 스킨 스쿠버 rendered "skin diving"; gloss "skin and scuba diving"
+C41-0942 | UNSURE | gloss capitalised "Social Network Service" vs sentence
+C41-0905 | UNSURE | 랩톱 컴퓨터 ok; low risk
+C41-0941 | UNSURE | gloss "consumer price index" vs "consumer prices" in sentence
+C41-0909 | UNSURE | 머리를 끄덕이는 행동 "nodding" meaning yes in Korea
+C41-0898 | UNSURE | gloss "book coupon; token"; 도서 상품권 sense
+C41-0904 | MINOR | 유민 is she by house rule; "their daughter" uses they | Yu-min is a doting parent who loves her daughter far too much.
+C41-0942 | MINOR | 유민 is she by house rule; "their daily life" | Yu-min shares her daily life using social networking services.
+C41-0958 | MINOR | 유민 is she by house rule; "their body age" | Yu-min heard that her body age is ten years younger than her actual age.
+C41-0957 | GLOSS | 신문 방송학 = media/communication studies, wider than journalism | journalism and broadcasting studies; media studies
+C41-0977 | MINOR | 용돈 = pocket money; dropped | Ji-su sent her parents pocket money through internet banking.
+C41-0979 | MINOR | 부재중인지 = apparently away; stated as fact | When I called Seung-gyu, the call went to the answering machine, apparently because he was away.
+C41-0991 | MINOR | 종합 경기장 = multi-sport stadium; "general stadium" garbled | Ji-su is learning volleyball at the multi-sport stadium in this area.
+C41-0993 | GLOSS | 좌석 버스 = bus with more seats, limited stops; "seat-only" misleading | limited-stop seated bus; express seat bus
+C41-0971 | UNSURE | 운동 감각 gloss "motor sensation"; "motor sense" rendering
+C41-0981 | UNSURE | 폐쇄하기로 했다 for national park closure; fine?
+C41-0962 | UNSURE | 언어 능력 gloss vs 뜻 (generative ability)
+C41-0966 | UNSURE | "used even more importantly than the content" for 내용보다 더 중요하게
+END C41 (checked 1000 rows)
