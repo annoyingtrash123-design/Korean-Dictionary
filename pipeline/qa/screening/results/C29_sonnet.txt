@@ -1,0 +1,58 @@
+C29-0015 | UNSURE | "anti-national" for 반민족적 may mislead; 'against own people' intended
+C29-0016 | MINOR | 선생 has no sex; "Mr." invented | Kim made an anti-democratic statement supporting dictatorship.
+C29-0018 | MINOR | 선생 has no sex; "Mr." invented | Choi had a grandson at fifty.
+C29-0030 | UNSURE | "half-bow" for 반절 (women's kneeling bow) uncertain
+C29-0048 | MINOR | 발병 = sore feet from walking, not specifically a blister | So you went out to play and left me alone? I hope your feet go sore on the way.
+C29-0050 | MINOR | 발상 = origin; "cradle arose" garbled | Human civilizations mostly originated around rivers.
+C29-0058 | MINOR | "developmental attitude" unnatural for 발전적 자세 | That man had the ambition to succeed and approached everything with a constructive, forward-looking attitude.
+C29-0058 | GLOSS | "expansive" wrong for 더 좋은 단계로 나아가는 | progressive; constructive; developmental
+C29-0060 | GLOSS | verb 발진하다 glossed as noun "rash" | break out in a rash
+C29-0080 | MAJOR | 방긋 열다 = open softly/slightly, not "with a smile" | Yumin, who was late for class, carefully eased the classroom door open and came in.
+C29-0084 | MINOR | 방울 = ornament balls here, not "drops" | Looking at the ornaments on the Christmas tree, each ball had a pretty, cute picture painted on it.
+C29-0087 | MAJOR | 방화 here = fire prevention, not arson | With this fire as an occasion, fire-prevention measures for wooden cultural heritage have become urgent.
+C29-0090 | GLOSS | "be hard on" does not fit 뜻 (body aches from pressing on hard surface) | feel sore from pressure on a hard surface
+C29-0095 | MAJOR | 배수 here = water supply distribution, not drainage | In high mountain regions, water-supply facilities are inadequate, so water sometimes does not flow well.
+C29-0098 | MAJOR | 뜻 = pipe that distributes water, not drain | The city is pursuing a project to upgrade the water distribution pipes.
+C29-0098 | GLOSS | 뜻 is pipe sending water out, not drain | water distribution pipe
+C29-0110 | MINOR | 배타적 = hostile/exclusionary; "mutually exclusive" misleads | As had been feared, war broke out between the two countries that had been in a mutually hostile relationship.
+C29-0135 | GLOSS | "pan-national" wrong for 시민 (citizens) | citywide; involving all citizens
+C29-0169 | GLOSS | "compensation" wrong for 뜻 (money given as reward for effort) | reward money; prize money
+C29-0199 | UNSURE | "looking bloated" for 부른 배를 볼록해 보이며 may misstate showing full belly
+C29-0247 | UNSURE | 분절적 체계 rendered "segmented systems"; sense unclear
+C29-0256 | MINOR | 아저씨 = middle-aged man, not kin "uncle" | Breathing heavily, the man's chest heaved in and out.
+C29-0300 | GLOSS | "unprofessional" is pejorative; 뜻 = not specialized in the field | non-specialist; non-professional
+C29-0301 | GLOSS | "unprofessional" is pejorative; 뜻 = not specialized | non-specialist; non-technical
+C29-0320 | GLOSS | "freely" wrong; 뜻 = busily going around here and there | bustling about; hurriedly
+C29-0364 | GLOSS | "death throe" is dying agony; 뜻 = brush with death | brush with death; life-or-death crisis
+C29-0384 | GLOSS | 산업 재해 = industrial accident, "hazards" is wrong | industrial accident
+C29-0440 | GLOSS | "coy" (flirtatiously shy) wrong for 뜻 (slightly cold, aloof) | be prim; be aloof
+C29-0440 | MINOR | 새침하다 = prim/aloof, "coy" misleads | That friend's first impression was prim, haughty, and cold.
+C29-0441 | GLOSS | "coy" wrong for 뜻 (cool, as if uninterested in others) | prim; aloof
+C29-0441 | MINOR | 새침한 표정 = prim, aloof look, not "coy" | She put on a prim, aloof expression and turned down my request for a date.
+C29-0466 | UNSURE | 서사적 (factual per 뜻) rendered "narrative way"; sense uncertain
+C29-0520 | GLOSS | "toss and turn" does not fit 뜻 (do incompletely); 잠을 설치다 = sleep poorly | do poorly or incompletely; get too little (sleep)
+C29-0521 | MINOR | 설화를 입다 = suffer trouble over a slip of the tongue; "stirs up gaffes" off | He is a public figure who often gets into trouble over his impulsive remarks on air.
+C29-0527 | MAJOR | -게 되었다 = came to fight, not "were about to" | We came to wage a holy war staking the mission of unification.
+C29-0530 | MAJOR | 한나절 modifies the sun-drying, not the carrying | I carried brushwood dried thoroughly by half a day of sun to the market and sold it as firewood.
+C29-0532 | MAJOR | 유학 here = Confucianism (儒學), not study abroad | In the twenty-first century, Confucianism is drawing attention for its universal value in world history.
+C29-0547 | UNSURE | 조강지처 rendered "lifelong wife"; nuance of wife from hard times
+C29-0572 | MINOR | 속행하다 sense 1 = do promptly; "continued" is the other sense | The employees promptly got to work right after eating lunch.
+C29-0638 | GLOSS | "thoroughbred" is for horses; 뜻 = genetically pure breed | purebred; pure breed
+C29-0692 | MAJOR | 시험적 here = testing/examining; "tentative" is wrong | The interviewer hurled questions at me that were meant to test me.
+C29-0692 | GLOSS | gloss is a definition sentence and a noun, not an adjective gloss | testing; evaluative
+C29-0693 | GLOSS | gloss "evaluating" vague for adjectival 시험적; ok-ish | testing; evaluative
+C29-0695 | MAJOR | 사장 = company president, not "boss" | The staff, startled by the president who suddenly appeared and berated them, were startled and became very tense at his irritable attitude.
+C29-0707 | MAJOR | 실기 = missing a chance (per 뜻), not practical test | Because I once failed to submit my work after a contest deadline had passed, this time I was especially careful not to miss my chance.
+C29-0719 | GLOSS | "existent" wrong; sentence sense is existential | existential
+C29-0720 | GLOSS | "existent" wrong; sentence sense is existential | existential
+C29-0775 | MINOR | 아저씨 = a man, not kin "uncle" | In summer, the sweaty man next door gives off a body odor.
+C29-0801 | MINOR | 기업인 has no sex; "businessman" invented | President Kim was a conscientious business owner who managed the company sincerely and honestly.
+C29-0828 | GLOSS | 역학 in physics = mechanics, "dynamics" is narrower | mechanics
+C29-0863 | GLOSS | 열중쉬어 = parade rest / stand at ease, not "attention" | parade rest; stand at ease
+C29-0884 | UNSURE | "spirit tablet" for 영전 (in front of coffin/portrait) uncertain
+C29-0888 | GLOSS | 예단 = bride's gifts to in-laws, not a dowry | gifts from the bride to her in-laws
+C29-0888 | MINOR | 예단 is not a dowry | The couple about to be married decided to skip the bride's gifts to the in-laws and only exchange rings.
+C29-0896 | MAJOR | 오매불망 describes the pestering daughter's longing, not the mother keeping her in mind | Mother bought toys for her daughter, who kept pestering her, longing for them day and night.
+C29-0910 | GLOSS | "Mr." misses 옹 = honorific for a respected elderly man | venerable elder (honorific title)
+C29-0987 | UNSURE | "disk" for 원판 as a schedule circle; sense uncertain
+END C29 (checked 1000 rows)
