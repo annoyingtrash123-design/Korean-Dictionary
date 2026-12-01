@@ -296,16 +296,28 @@ test('home: iPad two-pane and dark mode screenshots', async ({ page }) => {
   await page.getByRole('link', { name: 'Settings' }).click();
   await page.getByRole('radio', { name: 'Light' }).click();
   await page.getByRole('link', { name: 'Home' }).click();
-  await expect(page.locator('.pane-left').getByRole('heading', { level: 1 })).toHaveText(dateRe);
-  await expect(page.locator('.pane-left .today-card[data-kind=proverb]')).toBeVisible();
-  if (HAS_CURRICULUM) await expect(page.locator('.pane-left .today-card .card-n').first()).toHaveText('1 / 7');
-  expect(await headsFit(page, '.pane-left')).toEqual([]);   // the narrow side pane: short labels, star inside
-  await page.waitForTimeout(500);
-  if (HAS_CURRICULUM) await goPage(page, 1);
-  await page.waitForTimeout(500);
+  // Home fills the screen beside the tab rail (no side pane, no empty "Pick a card" panel): one card per screen, full width
+  await expect(page.locator('.pane-left')).toHaveCount(0);
+  await expect(page.locator('.pane-right.home-full').getByRole('heading', { level: 1 })).toHaveText(dateRe);
+  await expect(page.locator('.today-card[data-kind=proverb]')).toBeVisible();
+  const [c1, c2] = await page.locator('.today-card').evaluateAll((els) => els.slice(0, 2).map((e) => e.getBoundingClientRect().toJSON()));
+  expect(c1.width).toBeGreaterThan(900);
+  if (HAS_CURRICULUM) {
+    expect(c2.left).toBeGreaterThanOrEqual(1180);             // the next card is off screen
+    await expect(page.locator('.today-card .card-n').first()).toHaveText('1 / 7');
+  }
+  expect(await headsFit(page, '.pane-right')).toEqual([]);
+  await page.waitForTimeout(800);
   await shot(page, 'home-ipad');
-  // a card opens its entry in the right pane; the left pane stays on Home
-  await page.locator('.pane-left .today-card .card-link').first().click();
+  await page.setViewportSize({ width: 820, height: 1180 });   // portrait: one card, full width
+  await page.waitForTimeout(500);
+  const p1 = await page.locator('.today-card').first().evaluate((e) => e.getBoundingClientRect().width);
+  expect(p1).toBeGreaterThan(560);
+  await shot(page, 'home-ipad-portrait');
+  await page.setViewportSize({ width: 1180, height: 820 });
+  await page.waitForTimeout(300);
+  // a card opens its entry in the right pane; Home then sits in the left pane beside it
+  await page.locator('.today-card .card-link').first().click();
   await expect(page.locator('.pane-right h1')).toBeVisible();
   await expect(page.locator('.pane-left .today-card').first()).toBeVisible();
   await expect(page.getByRole('link', { name: 'Home' })).toHaveAttribute('aria-current', 'page');

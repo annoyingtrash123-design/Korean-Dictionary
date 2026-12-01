@@ -94,7 +94,8 @@ export function App() {
   if (status && !status.packs.core?.installed) return <FirstRun />;
 
   if (wide) {
-    const single = route.name === 'settings' || route.name === 'games';
+    // Home gets the whole screen (one card at a time, full width) instead of a narrow left pane next to an empty one.
+    const single = route.name === 'settings' || route.name === 'games' || homeRoute;
     return (
       <div class="app wide">
         <TabBar />
@@ -106,8 +107,8 @@ export function App() {
             </main>
           </section>
         )}
-        <main key="main" ref={main} id="main" tabIndex={-1} class={single ? `pane-right single${route.name === 'games' ? ' flush' : ''}` : readerRoute && route.parts[0] ? 'pane-right reader-host' : 'pane-right'}>
-          {readerRoute ? (route.parts[0] ? <TextView key={route.parts[0]} id={route.parts[0]} /> : <ReaderEmpty />) : entryRoute || single ? view(route) : <PaneEmpty kind={leftKind} />}
+        <main key="main" ref={main} id="main" tabIndex={-1} class={single ? `pane-right single${route.name === 'games' ? ' flush' : homeRoute ? ' flush home-full' : ''}` : readerRoute && route.parts[0] ? 'pane-right reader-host' : 'pane-right'}>
+          {readerRoute ? (route.parts[0] ? <TextView key={route.parts[0]} id={route.parts[0]} /> : <ReaderEmpty />) : homeRoute ? <><HomeHeader /><Home /></> : entryRoute || single ? view(route) : <PaneEmpty kind={leftKind} />}
         </main>
         <UpdateToast />
         <Toast />

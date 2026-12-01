@@ -510,10 +510,26 @@ function ChainGame({ onDone }: { onQuit: () => void; onDone: (a: Answer[], score
 
 // ---- results --------------------------------------------------------------------------------
 
+/** One group of the round's items on the results screen (Missed / Correct), each a link to its entry. */
+function ResultList({ title, answers }: { title: 'Missed' | 'Correct'; answers: Answer[] }) {
+  const ok = title === 'Correct';
+  return (
+    <section class={`gm-res ${ok ? 'ok' : 'bad'}`} aria-label={`${title}: ${answers.length}`}>
+      <h2 class="gm-res-h">{title} <span class="gm-res-n">{answers.length}</span></h2>
+      <ul class="gm-missed">
+        {answers.map((a, i) => (
+          <li key={i}><a href={href(wordPath(a.word.headword))}><span class="gm-mark" aria-hidden="true">{ok ? '✓' : '✗'}</span><span class="hangul" lang="ko">{a.word.headword.replace(/\d+$/, '')}</span>{a.word.hanja ? <> <span class="hanja" lang="zh-Hant">{hanjaKey(a.word.hanja)}</span></> : null}<span class="muted"> · {a.word.gloss}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 function Results({ result, onAgain, onBack }: { result: { game: GameId; answers: Answer[]; score?: string }; onAgain: () => void; onBack: () => void }) {
   const g = GAMES.find((x) => x.id === result.game)!;
   const right = result.answers.filter((a) => a.correct).length;
   const missed = result.answers.filter((a) => !a.correct);
+  const got = result.answers.filter((a) => a.correct);
   return (
     <div class="gm">
       <header class="gm-head gm-head-play">
@@ -523,14 +539,10 @@ function Results({ result, onAgain, onBack }: { result: { game: GameId; answers:
       </header>
       <div class="gm-play">
         <div class="gm-score">{result.score ?? `${right} / ${result.answers.length}`}</div>
-        {result.game !== 'chain' && <p class="muted small gm-center">{missed.length ? 'These come back in your next rounds:' : result.answers.length ? 'All correct. These words will come back later to keep them fresh.' : 'No answers this time.'}</p>}
-        {missed.length > 0 && (
-          <ul class="gm-missed">
-            {missed.map((a, i) => (
-              <li key={i}><a href={href(wordPath(a.word.headword))}><span class="hangul" lang="ko">{a.word.headword.replace(/\d+$/, '')}</span>{a.word.hanja ? <> <span class="hanja" lang="zh-Hant">{hanjaKey(a.word.hanja)}</span></> : null}<span class="muted"> · {a.word.gloss}</span></a></li>
-            ))}
-          </ul>
-        )}
+        {result.game !== 'chain' && <p class="muted small gm-center">{missed.length ? 'The ones you missed come back in your next rounds.' : result.answers.length ? 'All correct. These words will come back later to keep them fresh.' : 'No answers this time.'}</p>}
+        {/* every item of the round: the missed ones first, then the ones you got right */}
+        {missed.length > 0 && <ResultList title="Missed" answers={missed} />}
+        {got.length > 0 && <ResultList title="Correct" answers={got} />}
         <button type="button" class="btn primary gm-next" onClick={onAgain}>Play again</button>
         <button type="button" class="btn gm-back" onClick={onBack}>Back to games</button>
       </div>

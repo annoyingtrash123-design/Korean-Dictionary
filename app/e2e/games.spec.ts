@@ -35,6 +35,11 @@ test('games: tab order, six games, smart review, word chain', async ({ page }) =
     if (await score.isVisible()) break;
   }
   await expect(page.locator('.gm-score')).toHaveText(/\d+ \/ 10/);
+  // the results list every item of the round: missed ones (✗) and correct ones (✓), ten in all, matching the score
+  const right = Number(((await page.locator('.gm-score').textContent()) ?? '').split('/')[0].trim());
+  await expect(page.locator('.gm-res li')).toHaveCount(10);
+  await expect(page.locator('.gm-res.ok li')).toHaveCount(right);
+  await expect(page.locator('.gm-res.bad li')).toHaveCount(10 - right);
   await shot(page, 'games-results');
   await page.getByRole('button', { name: 'Back to games', exact: true }).click();
   // the misses are now due for review
@@ -109,4 +114,16 @@ test('games on iPad', async ({ page }) => {
   await card(page, 'Meaning quiz').click();
   await expect(page.locator('.gm-choice')).toHaveCount(4);
   await shot(page, 'games-meaning-ipad');
+  // finish the round: the results list every item (missed and correct)
+  const score = page.locator('.gm-score');
+  for (let i = 0; i < 10; i++) {
+    const before = (await page.locator('.gm-progress').textContent()) ?? '';
+    await page.locator('.gm-choice:not([disabled])').first().click();
+    const next = page.getByRole('button', { name: 'Next', exact: true });
+    await expect(next.or(score).or(page.locator('.gm-progress', { hasNotText: before }))).toBeVisible();
+    if (await next.isVisible()) await next.click();
+    if (await score.isVisible()) break;
+  }
+  await expect(page.locator('.gm-res li')).toHaveCount(10);
+  await shot(page, 'games-results-ipad');
 });
