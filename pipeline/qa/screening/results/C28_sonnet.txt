@@ -1,0 +1,97 @@
+C28-0001 | GLOSS | 뜻: ties on both front sides to keep garment closed; "collar" not stated | Ties attached to the front of a hanbok jeogori or durumagi, tied to keep the garment from opening.
+C28-0001 | MINOR | 줄줄 흘러내렸다 = came undone/slipped loose; "slip down steadily" is odd | The jeogori's ties were loose, so even a slight movement made them slip undone.
+C28-0014 | UNSURE | 고사 as story/allusion: "ancient story" vs ancient event
+C28-0018 | GLOSS | 고소 = file a complaint; "indict" is by a prosecutor | file a complaint against; sue
+C28-0027 | MAJOR | 부장 rendered as Section Chief | New employee Kim was intimidated by Department Head Kim's high-handed tone.
+C28-0047 | UNSURE | 곡절 as bar/phrase; "one song each" may be loose
+C28-0049 | GLOSS | gloss "Boo-boo; cutie, cutie" is wrong for gonji-gonji | gonji-gonji (baby-talk cue to touch the right index finger to the left palm)
+C28-0050 | MINOR | 곱이나 많다 = twice as much, not "more than double" | Jisu's allowance is twice as much as mine.
+C28-0053 | MAJOR | 부장 rendered as director | Assistant Manager Kim's face burned at the department head's public criticism.
+C28-0056 | MINOR | "audition" added; Korean only says applicants flocked | Seeing a notice recruiting new actors, over a hundred applicants flocked in.
+C28-0058 | UNSURE | 공구 bare noun may be plural tools
+C28-0061 | UNSURE | 방송에 내보냈다 = broadcast; "television" may be added
+C28-0093 | MAJOR | "air raid" added; Korean says sneaked in to make a sudden attack | They sneaked into the enemy camp at midnight to launch a surprise attack.
+C28-0103 | UNSURE | 공언 as empty boast; "declared ... as if" may miss boasting sense
+C28-0109 | MINOR | 선수 = player/athlete, not "master"; 사범님 = instructor | The instructor is a proven taekwondo athlete with officially recognized fourth-dan certification.
+C28-0115 | GLOSS | 공전 = orbiting revolution around another body, not rotation | revolution; orbiting (of one celestial body around another)
+C28-0127 | UNSURE | 공통적으로 "uniformly" vs "in common"
+C28-0146 | UNSURE | 관대하다 sense here is hospitality (款待); gloss and usage unclear
+C28-0152 | UNSURE | 총장 rendered "university president"; "university" not in Korean
+C28-0163 | MINOR | 광 = light; "gloss" is wrong word | The light of the desk lamp was so bright that it dazzled my eyes.
+C28-0178 | GLOSS | 교목 = tall tree (arbor), not "forest tree" | tall tree
+C28-0178 | MINOR | "forest trees" misleads; 교목 = tall trees | Among tall trees, pine is widely used as timber.
+C28-0191 | MINOR | 큰 감동을 주었다 = moved me; "audiences" invented | The movie I watched today, an instructive story about love, moved me deeply.
+C28-0197 | MINOR | 구구절절 옳은 말 = right in every word; "word for word" garbled | I could not talk back to my older brother, who was right in everything he said.
+C28-0200 | MINOR | 노인 is unsexed; "Old man" invents gender | The elderly Hong went deep into the mountains to seek the truth.
+C28-0204 | GLOSS | 뜻 = be clarified by deep study; "be studied" misses the result | be elucidated; be clarified
+C28-0206 | GLOSS | 뜻 = clarify through deep study; "look into" misses result | elucidate; clarify
+C28-0225 | MAJOR | "job-wanted" reverses 구인 (seeking workers) | That small company placed a help-wanted advertisement in the newspaper to hire employees.
+C28-0226 | MAJOR | "Koo" invented from 구인; 피고인 구인 = forced appearance of defendant | Compelling a defendant to appear is carried out with a judge's warrant only if the person ignores a summons.
+C28-0226 | GLOSS | 뜻 = forcibly bring someone to court for questioning; "arrest" misleading | compulsory appearance; forcible summons
+C28-0240 | GLOSS | 뜻 = set by the state; "government authorization" misleading | being set by the state
+C28-0255 | GLOSS | 굽이굽이 = every bend/curve; "ins and outs" wrong | every bend; winding
+C28-0259 | MINOR | 김 씨 = Kim; "Mr." invents gender | Kim, who is authoritarian, considers courtesy toward superiors very important.
+C28-0267 | UNSURE | 귀항 중 "returning" drops port sense; gloss "inward voyage" unclear
+C28-0273 | GLOSS | 균 = germ/bacteria, not virus | germ; bacterium
+C28-0283 | MINOR | 노인 is unsexed; "old man" invents gender | The elderly person singed a board over the fire to create a pattern.
+C28-0284 | GLOSS | typo "be sunburn" | be sunburned; be scorched; be blackened
+C28-0286 | MINOR | -ㄴ지 guess stated as fact | Perhaps because his grief had reached its peak, he no longer even cried.
+C28-0314 | MINOR | 김 씨 = Kim; "Mr." invents gender | The cause of death of Kim, who died suddenly at a young age, has still not been revealed.
+C28-0320 | MINOR | 급진적 here = rapid, not "radical" | The rapid development of the economy also brought side effects such as environmental pollution.
+C28-0320 | GLOSS | 뜻 = change/development done fast, not radical | being rapid; being fast-paced
+C28-0326 | UNSURE | 기교적 "overly technical" vs skillful/showy; gloss "sophistication" fit unclear
+C28-0327 | MINOR | 기교적 글쓰기 = ornate/showy writing, not "technical writing" | This writer's essays focus only on showy technique in writing and have lost sincerity.
+C28-0330 | MINOR | "first national team appearance" added; Korean only says competed as national team member young | He competed on the national team at a young age and took first place by a record-breaking margin.
+C28-0331 | UNSURE | 기미 = melasma-type dark spots; "freckle" may be wrong
+C28-0362 | MINOR | 기류 이상으로 = due to abnormal air currents; English garbled | The aircraft, in flight, began to shake violently because of abnormal air currents.
+C28-0365 | GLOSS | 뜻 = innate temperament and character, not dignity | innate temperament and character; bearing
+C28-0380 | GLOSS | gloss text is truncated mid-word | The front lapel parts of a hanbok jeogori or durumagi that overlap and are fastened neatly.
+C28-0383 | UNSURE | 깐에 ... 선배랍시고 sarcastic "in his own mind"; gloss and rendering unclear
+C28-0384 | MINOR | 깔깔 = shrill peals of laughter, not guffaw | My friends suddenly burst into peals of laughter.
+C28-0394 | MINOR | 꼬꼬 is baby-talk for chicken; register lost | The child said they would feed the chickie and headed toward the henhouse.
+C28-0395 | MINOR | 꼬꼬 = hen clucking; "crowing" is a rooster sound | The child woke to the sound of a hen clucking "kkokko".
+C28-0403 | MINOR | 김 노인 is unsexed; "Mr." and "man" invent gender | Elder Kim, sullen and narrow-minded, often fought with the villagers at the slightest provocation.
+C28-0433 | MINOR | "I" added; Korean does not say mother is criticising the speaker | My mom hates most of all when someone picks at side dishes with chopsticks while eating.
+C28-0440 | MAJOR | 그 (he) rendered "They"; 나불나불 = blabbing carelessly, not chatting | He blabbed to his father about how his older brother had deceived their father.
+C28-0470 | GLOSS | 내실 = inner substance/soundness, not "internal stability" | substance; inner soundness
+C28-0477 | MAJOR | 부장 rendered Director | Department Head Kim, who had been with the company for twenty years, knew its internal affairs well.
+C28-0478 | MAJOR | 내항 = domestic service; "coastal routes" wrong | Our airline is Korea's top airline centered on domestic routes.
+C28-0478 | GLOSS | 뜻 = ships/planes traveling domestically; "coastwise" too narrow | domestic service; domestic route
+C28-0481 | GLOSS | 안쪽으로 향하는 = inward-facing; "introvert" is wrong | inward-facing; inward-oriented
+C28-0486 | UNSURE | 냉대 gloss "subpolar zone" vs cool-temperate climate; "warm summers" check
+C28-0500 | MAJOR | 아저씨 = middle-aged man/mister, not "uncle" | A drunk man was caught by police for urinating in the street.
+C28-0506 | MAJOR | 아주머니들 = middle-aged women, not "aunties" | The women gathered at the village hall, exchanging light jokes and laughing.
+C28-0508 | UNSURE | gloss "leave out" odd for 누적하다; 이 과장 = Lee or "this"?
+C28-0555 | MAJOR | 기사 here = professional Go player, not "Driver" | Go player Park's dan rank is low, so they are no match for me.
+C28-0597 | MAJOR | 대대로 = to the battalion; "for generations" invented (대대 = battalion here) | I was put in charge of supplying ammunition to the battalion.
+C28-0643 | UNSURE | 대판 sense "big scene" and garbled English "the wife's attack"
+C28-0652 | MINOR | garden "of about five large trees" garbled; garden has about five large trees | Our house has a spacious garden with about five large trees.
+C28-0661 | MINOR | 강도를 만난 = ran into a robber, not "having been robbed" | Having run into a robber, his heart pounded so badly he could not think at all.
+C28-0685 | GLOSS | "Boo-boo; cutie, cutie" wrong for 도리도리 (baby-talk cue to shake head) | doridori (baby-talk cue to shake the head side to side)
+C28-0710 | MAJOR | 김 위원 = committee member Kim, not "Representative" | Committee member Kim said the party should field its own independent candidate rather than ally with the ruling party.
+C28-0711 | MINOR | "its parents" garbled; restaurant has no parents | The newly opening restaurant will be run independently, without help from parents.
+C28-0716 | UNSURE | 독주 대회 "solo race" and "boys' division" for 소년부
+C28-0726 | MAJOR | 다리 likely bridge (bombardment); "My leg" invented | The bridge was cut in two by the enemy bombardment.
+C28-0735 | MINOR | romanisations wrong: 젊다 is jeolmda, 늙다 is neukda | In Korean, 'jeolmda' (to be young) expresses a state, so it is an adjective, and 'neukda' (to grow old) is a verb.
+C28-0759 | MINOR | -ㄴ지 guess ("seemingly coming back from the market") stated as fact | My wife was carrying a string of croaker and a shopping bag, as if coming back from the market.
+C28-0772 | MINOR | 들썩한 = lifted up, not "rumpled" | The child's navel could be seen under the lifted hem of the clothes.
+C28-0793 | UNSURE | 딸린 식구 "dependents, including aunts and uncles" kin terms and sense
+C28-0797 | MAJOR | 땡 = hwatu pair; "three/five of a kind" is wrong | I got a pair of threes but lost to someone who got a pair of fives.
+C28-0822 | GLOSS | 뜯기다 here is causative: make animals graze, not "be bitten" | let graze; make (animals) graze
+C28-0830 | MINOR | 장사를 다 망쳤지 = ruined the day's business, not "lost everything" | Ugh, I got into a fight with my first customer of the day and ruined the whole day's business.
+C28-0851 | GLOSS | 망극하다 = overwhelmed with grief at misfortune; "inscrutable" wrong | be overwhelmed with grief; be grief-stricken
+C28-0852 | GLOSS | 망극하다 = boundless (favor); "inscrutable" wrong | boundless; immeasurable
+C28-0863 | MINOR | 동네 노인 is unsexed; "old man" invents gender | ...accused of killing an elderly person in the neighborhood and burying the body on the hill behind.
+C28-0874 | UNSURE | 맹탕 거짓말만 "reckless lies" vs "nothing but pointless lies"
+C28-0879 | MAJOR | 명문가 here = fine writer (名文家), not noble family | A piece of writing by a distinguished writer of the past was displayed in a museum.
+C28-0883 | UNSURE | 사회 명사 "social celebrities" vs prominent public figures
+C28-0884 | MINOR | 명사들 = nouns; "words" loses noun sense | He handed me a note with nouns I could not understand.
+C28-0906 | MINOR | 목초 = trees and grasses (per 뜻); "pasture grasses" is the other sense | It was beautiful to see the trees and grasses in the fields all moving in unison with the wind.
+C28-0921 | GLOSS | 뜻 = having no official post; "uncrowned" is wrong | being without an official post
+C28-0921 | MINOR | "uncrowned scholar" garbled; 무관 선비 = scholar without office | He lived his whole life as a scholar without office, so he had no notable property.
+C28-0927 | UNSURE | 무리수를 두다 = make an overreaching move; "irrational step" may mislead
+C28-0951 | UNSURE | 김 대감 rendered "Lord Kim"; title rendering
+C28-0971 | MINOR | 김 작가 unsexed; "Mr." invents gender | Kim, famous as a master of elegant prose, first debuted as a poet.
+C28-0974 | MAJOR | 두 남녀 = one man and one woman, not two men and women | The man and woman looked at each other's faces and smiled brightly.
+C28-0996 | MINOR | 이 선생 = teacher Lee; "Professor" title invented | Dr. Kim condemned Teacher Lee's outward achievements as all the result of excessive embellishment.
+END C28 (checked 1000 rows)
