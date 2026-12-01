@@ -1,0 +1,66 @@
+C36-0013 | MINOR | 화분 갈이 = replacing the pot; "repotted the plant" adds a plant | To welcome spring, I threw out an old flowerpot and replaced it with a new one.
+C36-0018 | GLOSS | "be shut-eyed" is garbled | (eyes) close; droop shut
+C36-0019 | MINOR | 눈을 감기다 = make her close her eyes, not cover them | I had my girlfriend close her eyes and secretly took out the gift I had prepared.
+C36-0024 | MINOR | 감동적으로 (movingly) rendered as "vividly" | The movie portrayed the life of an artist so movingly that audiences laughed and cried.
+C36-0033 | GLOSS | 감상문 is a written impression, not a review | written impressions; reflection essay
+C36-0036 | GLOSS | "art fan club" wrong; 감상회 is an appreciation gathering | appreciation gathering
+C36-0045 | MINOR | 감전하다 = get shocked; "electrocuted" implies death | The electrician got an electric shock from a wire during the replacement work.
+C36-0076 | MINOR | 단정한 복장 = neat attire, not "uniforms" | Students were forced to dress neatly and keep their hair short.
+C36-0084 | GLOSS | "forcibleness" is unnatural | compulsion; coerciveness
+C36-0085 | MAJOR | 사장 = company president, not "boss" | The president forced all the company's employees to work overtime.
+C36-0011 | UNSURE | 갈빗대가 나가다: broken vs dislocated/cracked ribs
+C36-0037 | UNSURE | 뜻 gives orange but 감색 normally navy; evening glow colour
+C36-0115 | MAJOR | 사장님 = company president, not "boss" | After being criticized by the president, the employees' work attitude improved greatly.
+C36-0128 | GLOSS | 개인전 as athletic contest is an individual event, not "sport" | individual event; singles competition
+C36-0146 | MINOR | "the parents' work" garbled; 부모님 are Yumin's parents | When Yumin had time, she went to the shop and helped out with her parents' work.
+C36-0175 | MINOR | 건설되는 데만 이 년 = the building alone took two years; "only" reverses nuance | It took two years just to build the new factory.
+C36-0191 | MINOR | "Worried about" a headache adds feeling; 두통 때문에 = because of a headache | Having gone to the hospital because of a headache, I was examined with an EEG machine.
+C36-0192 | GLOSS | 검사대 is an inspection table, not laboratory | inspection table; examination stand
+C36-0157 | UNSURE | 거쳐 is a misspelling of 걸려; headword sense differs from sentence
+C36-0187 | UNSURE | 걸레 = rag; "mop" may be wrong tool
+C36-0226 | MINOR | 감상문 = written impressions, not a "review" | This summer vacation homework was to visit a museum or an old palace and write about my impressions.
+C36-0230 | MINOR | 눈치가 보이다 = feel uneasy about boss's reaction, not "stares" | Yumin felt uneasy in front of her superior for being absent because of her child when the company was at its busiest.
+C36-0234 | MAJOR | 무단으로 가지 않았다 = skipped school without permission; English negates it wrongly | Ji-su skipped school without permission, without even submitting an absence notice.
+C36-0282 | MINOR | "as is seasonal" garbled; 계절적으로 = by season | Cherry blossoms bloom in early spring, according to the season.
+C36-0310 | GLOSS | 고들빼기 is oriental hawksbeard, not lettuce | godeulppaegi; Korean hawksbeard (bitter wild green)
+C36-0232 | UNSURE | 결론적 평가로는 rendered "as a conclusion"; awkward, sense unclear
+C36-0224 | UNSURE | 두 척이 각각 격일제 운행: each ship alternate days vs rendering
+C36-0345 | GLOSS | 고추냉이 is wasabi (Japanese horseradish), not plain horseradish | wasabi; Japanese horseradish
+C36-0360 | GLOSS | "cock of the walk" does not match 뜻 (child leading neighborhood kids) | neighborhood kids' ringleader; alley boss
+C36-0364 | GLOSS | 골뱅이 is whelk/sea snail; "bay top shell" misleading | whelk; sea snail
+C36-0407 | MAJOR | 의원 = lawmaker, not "Congressman" | Lawmaker Kim used an official car for personal purposes and was criticized by the press.
+C36-0415 | MAJOR | 사장님 = company president, not "boss" | The president notified the employees that the afternoon meeting had been canceled.
+C36-0327 | UNSURE | "the expression on the face" garbled possessive; minor flaw?
+C36-0526 | MINOR | 아저씨 = a man / mister, not kin "uncle" | His bushy sideburns made the man's appearance even more fierce.
+C36-0453 | UNSURE | 앙코르 무대가 이어질 때까지: English word order ambiguous about what was watched
+C36-0528 | UNSURE | 구름다리 over a gorge is a footbridge; "overpass" gloss/sentence fit
+C36-0588 | GLOSS | 권유하다 = recommend/urge; "invite; ask" is wrong | recommend; urge; advise
+C36-0591 | MINOR | 김 씨 sex not given; "his" invented | Kim moved up the return home because their health got worse during the trip.
+C36-0627 | MAJOR | 들은 나는: I heard the salary; English makes Seung-gyu the hearer | After hearing how much Seung-gyu's salary was, I thought that if I earned just that much, I would have nothing more to wish for.
+C36-0636 | GLOSS | 극복 = overcoming; "conquest; subjugation" wrong | overcoming; surmounting
+C36-0628 | UNSURE | 열흘 남짓 지나면 그믐달: timing and which moon phase
+C36-0697 | MINOR | "very commemorated day" is garbled English | For me, who has worked at the company since its founding, the founding anniversary is a very memorable day.
+C36-0721 | GLOSS | 기사문 is a news-article text; "descriptive writing" is vague | news article; report writing
+C36-0751 | MAJOR | 사장 = company president, not "boss" | The secretaries are working very busily following the president's urgent instructions.
+C36-0735 | UNSURE | 기원 년 "year of origin": epoch of the era (year 1) rendering unclear
+C36-0759 | MINOR | 아주머니 = middle-aged women/ma'am, not kin "aunties" | The neighborhood women trimmed the kimchi ingredients and helped with our kimchi making.
+C36-0803 | GLOSS | "flowering viewing" is garbled | flower viewing; blossom-viewing outing
+C36-0814 | MINOR | 꽃사슴 = spotted deer; "dotted deer" is garbled | A herd of spotted deer was grazing on grass in the field.
+C36-0814 | GLOSS | "dotted deer" is not English | spotted deer; sika deer
+C36-0821 | MINOR | 꾀돌이가 따로 없다 = a real little schemer; "no one cleverer" shifts meaning | My niece or nephew is so full of schemes, a real little schemer.
+C36-0854 | GLOSS | 끼어들기 is cutting in on traffic lanes, not queue | cutting in (in traffic); merging abruptly
+C36-0796 | UNSURE | 꽂히다 rendered "stuck in" for flowers in a vase; sense fit
+C36-0874 | UNSURE | 나무통 "wooden pail" for a long tube used as pencil holder
+C36-0912 | GLOSS | 남아돌다 = be in surplus; "be enough" misses the excess | be in surplus; be left over in excess
+C36-0924 | MAJOR | 눈이 온다고 = it is snowing; English says "was going to snow" | My younger sibling looked out the window for a long time because it was snowing.
+C36-0935 | GLOSS | 내세우다 here = put forward; "stand out" is wrong | put forward; have stand at the front
+C36-0936 | MAJOR | 사장 = company president, not "Chairman" | President Choi's management ability is widely known both inside and outside the company.
+C36-0941 | MAJOR | 내후년 = three years from now, not "year after next" | Min-jun definitely wants to get a job in three years, when he graduates from university.
+C36-0943 | MINOR | 낼모레 = day after tomorrow, rendered vaguely "soon" | Ji-su, who is getting married the day after tomorrow, is very busy preparing for the wedding.
+C36-0960 | MINOR | 노인/청년 have no stated sex; "old man", "young man" invented | The elderly person generously forgave the young person's rudeness.
+C36-0966 | GLOSS | 넓이 = area (extent), not "width" | area; extent
+C36-0974 | GLOSS | 네모지다 is a verb "be square", not noun "quadrilateral" | be square; be rectangular
+C36-0997 | GLOSS | 녹말가루 is starch powder; "farina" is wheat meal | starch powder
+C36-0942 | UNSURE | 낼모레 as "soon" vs day after tomorrow; awkward English ending
+C36-0902 | UNSURE | 남매 = brother and sister; "siblings" loses sex pairing
+END C36 (checked 1000 rows)

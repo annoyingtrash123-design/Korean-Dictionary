@@ -1,0 +1,84 @@
+C37-0030 | UNSURE | 한 시기당 (per round/height?) vs English "each athlete"
+C37-0044 | MINOR | 옷을 버리다 = ruin clothes; "thrown away" added | In winter, bad weather with snow and rain often ruins my clothes.
+C37-0049 | MINOR | 뒷산 = the hill/mountain behind the house, not "behind the mountain" | Yu-min and I made a sled to ride on the slope of the hill behind our house.
+C37-0050 | GLOSS | "snow sled site" is awkward | sledding slope; sledding area
+C37-0050 | MINOR | "sled site" garbled | Young children are enjoying sledding at the sledding area.
+C37-0052 | GLOSS | "close place" misleading for 눈앞 | in front of one's eyes; right before one
+C37-0053 | GLOSS | eyewash is a different product; 눈약 is medicine put into eyes | eye drops; eye medicine
+C37-0057 | MINOR | -는지 guess lost: stated as fact | The students' movements gradually slowed, as if worn out by the heat.
+C37-0065 | MINOR | "paddy floor" garbled; 쓸쓸 = desolate | In late autumn, the bare ground of the paddies, empty after the harvest, looked desolate.
+C37-0079 | GLOSS | "mend" is wrong for 다듬다 (trim off unneeded parts) | trim; prepare; tidy up
+C37-0082 | MINOR | "the husband's" for 남편; her husband | Ji-su ironed her husband's shirt and pants neatly and hung them on hangers.
+C37-0085 | GLOSS | "tired of; fed up" wrong; 다운되다 = lose spirit | be down; be dispirited
+C37-0093 | MINOR | 다짐 = pledge/assurance given to me, not just "resolved" | My friend clearly pledged to me that they would repay the money they borrowed without fail.
+C37-0095 | UNSURE | subject of 다치지 않아서 unstated; "no one" may widen
+C37-0111 | MINOR | 단속되다 = secured/fastened; "under supervision" misleading | The shop was closed, with the door locked and tightly secured.
+C37-0124 | GLOSS | 단화 = low shoes (below the ankle); not specifically slip-ons | low shoes; flats
+C37-0125 | UNSURE | "opened for people to get in" vs 사람들이 타자 (once they boarded)
+C37-0132 | MINOR | 달려왔는지 is a guess; stated as fact | Seung-gyu seemed to have run all the way to the house; his whole body was soaked with sweat.
+C37-0140 | MINOR | 닭살 here is chicken-skin condition treated at dermatology, not goose bumps | Ji-su visited a dermatology clinic to ease the chicken skin on her forearm.
+C37-0143 | GLOSS | "similar figures" is geometry; 뜻 is similar looking shape | lookalike; similar appearance
+C37-0151 | MINOR | 울상이 되었다 = looked about to cry, not "was in tears" | Min-jun, who smoked every day, looked ready to cry because cigarette prices had gone up.
+C37-0162 | GLOSS | 당면 = starch noodles, not generic Chinese noodles | glass noodles; cellophane noodles
+C37-0171 | MINOR | 우리 부부 = my spouse and I; "husband" invents sex | Before we got married, my spouse and I often went on dates walking the paths of the large public park.
+C37-0174 | MINOR | 회장님 = chairman; "The chair" misleading | The chairman had Driver Kim wait, saying they would be going out soon.
+C37-0179 | GLOSS | 대리운전 = hired driver service, not a designated driver | chauffeur service; hired-driver service
+C37-0215 | UNSURE | whose house/who cleaned: 친구가 부산을 떨며 modifies house clause
+C37-0252 | UNSURE | 덧신 in classroom: overshoes vs indoor slipper-socks
+C37-0256 | GLOSS | 데생 is drawing/sketching, not "design" | drawing; sketch
+C37-0263 | MINOR | 도둑고양이처럼 = stealthily like a sneaking cat; stealth lost | Seung-gyu crept out of the room as stealthily as a sneaking cat, afraid of waking the child.
+C37-0268 | MAJOR | 치고 도망하다 = hit and flee; English says tried to hit | He hit a pedestrian crossing the road and tried to flee, but was caught by the police.
+C37-0294 | GLOSS | 독뱀 = venomous snake; viper is only one kind | venomous snake
+C37-0294 | MINOR | "viper" narrower than 독뱀 | The venomous snake lay coiled, full of venom, waiting for its prey.
+C37-0340 | UNSURE | "Oriental" dated/offensive for 동양 in gloss and translation
+C37-0342 | MINOR | "moving their gestures" garbled | Stage actors tend to move in a somewhat exaggerated way.
+C37-0344 | GLOSS | "alumna" is female only; 동창생 unsexed | alumnus or alumna; schoolmate
+C37-0350 | MINOR | "lard fat" garbled; 돼지기름 = thick pork fat | I ate pork belly with a lot of thick fat on it, and it was greasy.
+C37-0353 | GLOSS | lard is rendered fat; 돼지비계 = fat layer | pork fat; fatback
+C37-0357 | MINOR | 아주 되돌아오다 = come back for good, not "all the way" | My older sister, who had gone to a regional university, came back to Seoul for good because of homesickness.
+C37-0371 | UNSURE | 두서너 includes four; gloss and "two or three" may be narrow
+C37-0391 | MINOR | 우리 부부 = my spouse and I; "husband" invents sex | My spouse and I decided to pay into a savings plan to prepare for the future.
+C37-0431 | MINOR | 우리 부부 = my spouse and I; "husband" invents sex | The apartment we live in now is registered in my spouse's and my joint names.
+C37-0468 | MINOR | 아저씨 = a man/mister, not "uncle" | A man who had been swindled struck the ground and wailed.
+C37-0485 | UNSURE | "their boyfriend" for 유민 (house convention she/her) odd
+C37-0522 | MAJOR | 솔로 = with a brush; English "single eyelashes" is wrong | I watched my older sister apply mascara to her eyelashes with a brush.
+C37-0527 | GLOSS | "temper" misleading for 마음씨 (disposition of heart) | disposition; heart; nature
+C37-0534 | MINOR | 막연하다 here = at a loss; "vague" wrong sense | I felt at a loss when I thought about living without my parents.
+C37-0534 | GLOSS | "hazy" misses the 뜻 (not knowing what to do) | vague; at a loss
+C37-0555 | GLOSS | 말굽 = hoof (뜻 말의 발톱), not horseshoe | hoof
+C37-0555 | UNSURE | "replaced its horseshoes" for 말굽도 갈아 주다
+C37-0566 | GLOSS | 말벌 = hornet, not generic wasp | hornet
+C37-0572 | MINOR | 사고를 치다 = cause trouble, not "got into accidents" | That child was a troublemaker who caused trouble at every chance.
+C37-0576 | GLOSS | "temper" misleading for 맘씨 (disposition of heart) | disposition; heart; nature
+C37-0581 | GLOSS | "couple working together" wrong; both spouses earn income | dual-income (couple)
+C37-0581 | MINOR | "there are often only one child" garbled; 많아졌다 = became more common | As dual-income households increase, having only one child has become more common.
+C37-0582 | GLOSS | "work together/double harness" misleading; both spouses have jobs | (couple) both work; have a dual income
+C37-0600 | GLOSS | 뜻 is buying a ticket; "ticketing" is vague | buying tickets
+C37-0613 | MINOR | speaker not given; "Mother" invented | (An elder) said that sitting on the cold bare floor is not good for your health.
+C37-0623 | GLOSS | 머리통 = the head (skull), not circumference | head
+C37-0639 | MINOR | "whenever riding only in a car" garbled; 자동차만 타면 = whenever he gets in a car | Assistant Manager Kim gets carsick whenever he/she gets in a car, so takes the train on regional business trips.
+C37-0655 | GLOSS | 멜로디언 is melodica | melodica
+C37-0660 | UNSURE | 날을 갈다: sharpened vs replaced the blade
+C37-0661 | GLOSS | 면도칼 is a razor, not just the blade | razor
+C37-0665 | MINOR | "his face" invents the boss's sex | Min-jun was skilled at flattering the boss to the boss's face.
+C37-0674 | GLOSS | 명절날 = traditional holiday (Seollal, Chuseok), not "national holiday" | traditional holiday; festival day
+C37-0689 | GLOSS | "sand field" unnatural | sandy ground; sand flat
+C37-0689 | MINOR | "sandy fields of the beach" garbled | The children were playing on the sand at the beach.
+C37-0706 | MINOR | 아주머니 = a woman, not "auntie" | The woman who thirsted for learning started studying again at a late age.
+C37-0716 | GLOSS | "be steered" is wrong; 몰리다 = be driven/pushed | be driven; be pushed; be crowded
+C37-0722 | GLOSS | 몸통 = torso (body minus head and limbs) | torso; trunk
+C37-0781 | GLOSS | "wet cleaning" is a laundry-industry term; 물세탁 = washing in water | washing in water
+C37-0802 | MINOR | 생수 = fresh/spring water, not "mineral water" | Fresh water is water in which oxygen and minerals are dissolved, so fish can live in it.
+C37-0827 | MINOR | 입이 무겁다 = discreet; 속이 깊다 = thoughtful; word-for-word | Yu-min, who is discreet and thoughtful, looks reliable despite being young.
+C37-0833 | GLOSS | "upsetting" wrong for 밉다 (dislikeable, hateful) | hateful; disagreeable; detestable
+C37-0849 | MINOR | 형제들 = siblings by default; "brothers" not given | The siblings sit on either side of the go board and play go amicably.
+C37-0863 | GLOSS | 바지락 = Manila (short-necked) clam, not little neck clam | Manila clam; short-necked clam
+C37-0863 | MINOR | "little neck clams" is a different clam | Mother made kalguksu with plenty of Manila clams and served it generously.
+C37-0879 | GLOSS | "talk down" implies condescension; 반말하다 = speak informally | speak informally; use casual speech
+C37-0900 | MINOR | 반짝대는 = flickering; "glared" loses the flicker | I could not open my eyes properly because of the fluorescent light flickering so close by.
+C37-0901 | GLOSS | "in a flash" is wrong for 반짝반짝 (sparkling) | sparklingly; twinklingly
+C37-0915 | MINOR | 십일 자로 걷다 = walk with feet parallel, not "in a straight line" | For walking exercise, it is healthy to let the heel touch the ground first and walk with your feet parallel.
+C37-0941 | MINOR | 오늘 오전 modifies the reading, not the investigation | This morning the prosecution read out a statement on the results of the investigation.
+C37-0949 | GLOSS | "be stepped" incomplete | be stepped on; be trodden
+C37-0986 | UNSURE | 보온 밥통 rendered "warm rice container"; insulated jar?
+END C37 (checked 1000 rows)
