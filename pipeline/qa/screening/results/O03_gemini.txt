@@ -1,0 +1,25 @@
+C39-0805 | GLOSS | "be impregnated" implies external fertilization rather than becoming pregnant or conceiving | become pregnant; conceive
+C39-0875 | GLOSS | "talk idle" is ungrammatical and "tittle-tattle" means gossip rather than nagging | nag; grumble; harp on
+C39-0887 | MAJOR | Omitted "as the eldest son-in-law" ("맏사위로") | He married into a family with three daughters as the eldest son-in-law and played the role of a son.
+C39-0940 | MINOR | Translated "저렇듯이" ("like that") as "this" | That person is always sincere like that, anywhere and anytime.
+C39-0962 | MAJOR | Omitted headword "전개하다" ("carry out") and distorted "신제품 개발 사업" | Our company is pouring all its energy into carrying out its new product development business these days.
+C40-0034 | MAJOR | Translated "한 달째" ("its first month") as "its second month" | Our company's union strike has entered its first month.
+C40-0043 | MAJOR | Misread causative "재우다" ("put to sleep / shelter") as "sleep with" | Even an animal that cannot speak becomes attached once you feed and shelter it.
+C40-0258 | MINOR | Awkward literal rendering "expand it into the world market" for "진출시키다" | This product is so excellent that it would be no shame to launch it into the world market.
+C40-0330 | MAJOR | Used "creative" instead of "original" ("창작") per the definition | The broadcasting station decided to increase original programs in the spring reshuffle.
+C40-0714 | MAJOR | Omitted "to", turning "added to the perfection" into "added the perfection" | Poet Park added to the perfection of lyric poetry with the poem 'The Wanderer'.
+C40-0764 | MAJOR | Translated "넘칠 만큼" ("almost overflowing") as "and overflowing", plus added "my" | Ji-su poured the drink into the glass until it was full to the brim, almost overflowing.
+C40-0979 | MAJOR | Used "tree" instead of "wood" ("나무") for furniture material | This wood has a flaw, so it can no longer be used as furniture material.
+C41-0056 | MAJOR | Reversed syntax: says she married in her late twenties after passing thirty | Now past thirty, I got married in my late twenties and am now a mother.
+C41-0178 | GLOSS | Used active transitive glosses ("doubt") for passive verb "의심되다" | be doubted; be suspected
+C41-0210 | MAJOR | Translated "그" as "The man" instead of "He" | He, who had suffered from leukemia, miraculously recovered his health.
+C41-0333 | MINOR | Added "worth", shifting "bought at half the price" to valuation | Considering their financial situation, the newlywed couple bought a used car for half the price of a new one.
+C41-0410 | MAJOR | Used "prose" instead of "great writer" ("문장") per the definition | Besides being a poet, he became famous as a fluent, outstanding writer.
+C41-0470 | MAJOR | Misread causative "실려" ("had loaded") as passive "I was made to load" | I had the baggage loaded onto a cart and moved it.
+C41-0516 | MAJOR | Omitted the opening clause "노래가 너무 좋아" ("Because I liked the song so much") | Because I liked the song so much and listened to it many times, I naturally memorized it.
+C41-0707 | GLOSS | "sing; speak" is wrong for "들려주다" ("let someone hear; tell") | let someone hear; tell; play for
+C41-0725 | MINOR | Literal word-for-word rendering "with a sick body" for "아픈 몸을 이끌고" | Professor Kim attended this academic event despite being ill, since there was an important presentation.
+C41-0848 | MAJOR | Used "shared housing" (co-living) instead of "multi-family housing" ("공동 주택") | I did not want to live in multi-family housing such as an apartment.
+C41-0948 | MAJOR | Omitted "scuba" from "스킨 스쿠버" ("skin and scuba diving") | Skin and scuba diving, which allows you to explore the underwater world, is very popular.
+C42-0016 | MINOR | Literal word-for-word rendering "general children" for "일반 아동들" | Children with disabilities receive special education, unlike children without disabilities.
+END O03 (checked 155 rows)

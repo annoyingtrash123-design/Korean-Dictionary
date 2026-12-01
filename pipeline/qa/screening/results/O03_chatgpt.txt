@@ -1,0 +1,19 @@
+C39-0875 | GLOSS | 잔소리하다 means nagging or going on about trivial things, not gossip. | nag; go on about trivial things
+C39-0962 | MAJOR | “Product businesses” incorrectly suggests businesses rather than product development projects. | These days, our company is devoting all its efforts to carrying out new product development projects.
+C39-0974 | MAJOR | 가슴이 탁 트이다 means feeling refreshed or exhilarated, not one's heart physically opening. | When I reached the mountaintop, which offered a view of our entire neighborhood, I felt exhilarated.
+C40-0043 | MAJOR | “Sleep with it” suggests sleeping alongside the animal, not putting it to bed. | Even an animal that cannot speak inevitably becomes dear to you when you feed it and put it to bed.
+C40-0554 | MAJOR | 큰방 refers to the senior family member's room, not simply a large room. | Grandfather is chatting with his friends in the main room.
+C40-0554 | GLOSS | The definition specifies the room occupied by the eldest family member. | main room; head of household's room
+C40-0885 | MAJOR | The specified definition means story title, not topic. | As a story unfolds, it should remain consistent with its title.
+C41-0056 | MAJOR | The translation reverses the chronology: marriage occurred in her twenties, before turning thirty. | Now over thirty, I married in my late twenties and am now a mother.
+C41-0283 | MAJOR | The company auditions actors to select the protagonist, not to choose the lead role itself. | The film company decided to hold auditions to select the lead actor for its new production.
+C41-0345 | MAJOR | 반짝 describes a brief flash, not simply a bright reflection. | When I moved the mirror, light briefly flashed off it.
+C41-0470 | MAJOR | The translation invents coercion with “was made to”; the Korean does not indicate this. | I moved the luggage after having it loaded onto a cart.
+C41-0496 | MAJOR | The Korean describes past circumstances, but the translation changes them to the present. | Ji-su was so thin, like a stick, that it was painful to see.
+C41-0511 | MAJOR | 이러나 means doing this, not saying this. | My colleagues may do so, but I have no intention of changing companies.
+C41-0948 | MAJOR | Skin diving is breath-hold diving; the definition describes diving with breathing equipment. | Scuba diving, which allows people to explore underwater, is very popular.
+C41-0948 | GLOSS | The definition describes scuba diving using underwater breathing equipment. | scuba diving
+C42-0016 | MAJOR | “General children” is misleading; the contrast is with children without disabilities. | Children with disabilities receive special education, unlike children without disabilities.
+C42-0036 | MAJOR | “Quick information ability” garbles the ability to obtain information quickly. | In rapidly changing modern society, the ability to access information quickly is essential.
+C42-0064 | MAJOR | 체면이 없다 means being too ashamed to face someone, not literally having no face. | I have committed a grave act of filial disobedience and am too ashamed to face my parents.
+END O03 (checked 155 rows)

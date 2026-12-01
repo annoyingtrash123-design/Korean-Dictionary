@@ -1,0 +1,42 @@
+C39-0796 | MAJOR | 제안 is one proposal, refused outright | Teacher Park refused my proposal outright, without a moment's thought.
+C39-0805 | MINOR | "the husband" should be her husband | On learning she was pregnant, Jisu called her husband first.
+C39-0820 | MINOR | "the mouth" should be her mouth | Late for school, Yu-min hastily stuffed rice into her mouth.
+C39-0831 | MAJOR | 전공 is academic majors, not "major" as important | The university held a briefing on majors for incoming students.
+C39-0832 | MINOR | past pride; "the son" is my son | It felt like only the other day that my son was born, and I was proud to enroll him in elementary school.
+C39-0887 | MAJOR | omits marrying in as the eldest son-in-law | He married in as the eldest son-in-law of a family with only three daughters and acted as a son.
+C39-0940 | MINOR | "this" should be "that" | That person is always that sincere, anytime and anywhere.
+C39-0959 | MAJOR | 기업 is singular, not companies | The company could not avoid a loss because product sales were poor.
+C40-0034 | MAJOR | one month in, not the second month | Our company's union strike has reached the one-month mark.
+C40-0043 | MAJOR | 재우다 is put it to bed, not sleep with it | Even an animal that cannot speak grows attached if you feed it and put it to bed.
+C40-0339 | MINOR | "out of concern" is added | Thinking of her health, Jisu professed vegetarianism and never touched meat.
+C40-0404 | MINOR | "chojang" left untranslated | The slightly bland dumplings tasted much better dipped in vinegar-soy sauce.
+C40-0480 | MINOR | 집중 치료실 is the intensive care unit | A patient whose condition had worsened was moved to intensive care and treated.
+C40-0554 | MINOR | 큰방 is the household head's room | Grandfather is talking with his friends in the main room.
+C40-0618 | MAJOR | one company; increased by twice as much again | The company increased product-development spending by twice as much again over previous years.
+C40-0709 | GLOSS | a film or TV program planner, not a planner in general | film programmer; program planner
+C40-0714 | MAJOR | contributed to that perfection, not "added" it | With the poem "The Wanderer," Poet Park contributed to the perfection of lyric poetry.
+C40-0764 | MINOR | "my" glass is not in the Korean | Ji-su poured liquor into the glass until it was full to the brim and overflowing.
+C40-0806 | MAJOR | this sense is discuss, not agree | The company met the workers' representatives and discussed a pay raise.
+C40-0885 | MAJOR | this sense is the story's title, not the topic | When a story unfolds, it must fit its title.
+C40-0912 | MINOR | "lively" is added; the sense is broad-hearted | Perhaps because seaside villagers live with nature, a broad, generous spirit showed.
+C41-0037 | MINOR | 동 is an administrative district, not a neighborhood | In our dong, the day for putting out recyclables is Tuesday.
+C41-0056 | MAJOR | she is now past thirty; she married in her late twenties | Now past thirty, I married in my late twenties and am a child's mother.
+C41-0138 | MINOR | preferred customer, not VIP | Ji-su has banked here a long time, so she is treated as a preferred customer.
+C41-0241 | MAJOR | 유학 is studying abroad | To graduate first even while studying abroad in such hardship — that was a truly admirable student.
+C41-0283 | MINOR | they cast the lead actor, not the role | That film company decided to cast the lead of the new film by audition.
+C41-0345 | MAJOR | a brief flash, not a steady bright reflection | When the mirror moved, the light flashed off it for a moment.
+C41-0410 | MAJOR | 문장 is a skilled writer, not prose | He was a poet and also became famous as a fluent, outstanding writer.
+C41-0428 | MAJOR | lost his right mind, not mere composure | Seung-gyu lost his right mind for a moment and burst out in anger.
+C41-0433 | MAJOR | this sense is judgment, not knowing one's place | Seung-gyu lacks judgment, so he always steps forward when he should not.
+C41-0470 | MAJOR | the bags were loaded; nobody made him load them | I moved the luggage that had been loaded onto a cart.
+C41-0496 | MINOR | the thinness is past, not present | Ji-su was so thin, like a stick, that it was pitiful to see.
+C41-0511 | MAJOR | "say" is invented; they do this | My colleagues may do this, but I have no thought of changing companies.
+C41-0516 | MAJOR | omits that the song was so good | The song was so good that I heard it many times and naturally memorized it.
+C41-0707 | GLOSS | let someone hear, not "sing; speak" | let someone hear; tell to someone
+C41-0817 | MINOR | taught the students, plural | I worked as a live-in tutor at a student's house, teaching the students.
+C41-0848 | MAJOR | multi-family housing, not shared housing | I did not want to live in multi-family housing such as an apartment.
+C41-0948 | MAJOR | skin and scuba diving, not skin diving alone | Skin and scuba diving, which lets you explore underwater, is very popular.
+C41-0962 | MINOR | various works, not many | Ji-su had the child read various literary works to develop the child's language ability.
+C42-0064 | MAJOR | 불효 is unfilial conduct, not disobedience | I committed a grave unfilial act, so I have no face to see my parents.
+C42-0099 | MAJOR | 품 is the garment's body width, not the chest | The dress was too wide through the body, so I took in the back.
+END O03 (checked 155 rows)
