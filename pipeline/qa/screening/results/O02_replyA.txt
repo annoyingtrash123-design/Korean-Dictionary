@@ -1,0 +1,63 @@
+C19-0983 | MAJOR | "고향" means "hometown," not "the countryside" | Teacher Kim, true to a long-held theory, moved back to their hometown after retiring.
+C20-0049 | GLOSS | "지역감정" refers to regional antagonism or sentiment, not discrimination | regional antagonism; regional animosity
+C20-0074 | GLOSS | "지지다" means simmering or braising in a little liquid, not boiling | simmer; braise
+C20-0506 | MAJOR | "이미 ... 쏟아진" is past ("had already poured"), not ongoing "pouring" | Looking up at the sky, I could already see signs that heavy rain had poured in the western region.
+C20-0538 | MAJOR | "짤록" means cinched or pinched in tightly, not "neatly" | Ji-su goes around with her long hair cinched tightly with a string.
+C20-0538 | GLOSS | "짤록" describes something pinched or cinched in at one part, not merely curved | pinched in; cinched in
+C20-0614 | GLOSS | "쫄랑쫄랑" describes water rippling or sloshing in small waves, not "gently" | with small ripples; sloshing
+C20-0676 | MAJOR | "눈썹을 찡긋했다" means knitted or furrowed their eyebrows, not "raised an eyebrow" | The child, displeased with something, stuck out their lips and knitted their eyebrows.
+C21-0067 | GLOSS | "천백" means eleven hundred or figuratively countless, not "hundreds of thousands" | countless; thousands
+C21-0207 | MINOR | Omitted "this business trip" ("이번 출장") and left "billed them" ambiguous | I added even this business trip's expenses and submitted the expense claim.
+C21-0330 | MAJOR | Added "wages" where "체불" means overdue payments or arrears in general | As deficits piled up, the company's overdue payments also grew, and its debts kept increasing.
+C21-0829 | GLOSS | "출하하다" means shipping out or dispatching goods, not delivering them | ship out; dispatch
+C21-0947 | GLOSS | "치맛자락" means the hem or lower part of a skirt, not a "train" | skirt hem; bottom of a skirt
+C22-0024 | MINOR | Used ungrammatical "one's" instead of "their" referring back to "The teacher" | The teacher loved the orphanage children even more than their own children.
+C22-0026 | MINOR | Used unsupported pronoun "her" with no antecedent in the Korean sentence | We decided to leave the children at the wife's parents' home for a few days.
+C22-0273 | MAJOR | Misread the idiom "큰맘 먹다" ("make a big decision") as "to be generous" | Despite the family's tight finances, she made a big decision and bought the children a piano.
+C22-0331 | MAJOR | "타관" means another region away from home, not necessarily a "faraway" place | To do business, my uncle left his hometown and went to a place away from home.
+C23-0054 | MAJOR | "파격" means breaking convention or unprecedented, not "shocking" | It was unprecedented for him, who had not been at the company long, to be promoted to team leader.
+C23-0586 | MAJOR | "포학" here means cruelty or brutality by a bandit, not governmental "tyranny" | The bandit committed crimes habitually, acting with cruelty and brutality.
+C23-0853 | MAJOR | "피격됐다" means "were hit or struck," not "were shot," for a bomb | Over ten soldiers were hit by a bomb fired by a terrorist organization.
+C24-0222 | GLOSS | "한풀" means "somewhat" or "to some degree," not "evidently" | somewhat; to some extent
+C25-0130 | MAJOR | "홍당무" here is defined as a red radish ("속은 흰 무"), not a carrot | The child picked a red radish out of the salad and ate it.
+C25-0269 | MAJOR | Used the "aired-out/refreshed" sense of "환기되다" instead of "aroused/enlivened" | The meeting resumed in an enlivened atmosphere.
+C25-0474 | MAJOR | Misread "회항" as "return flight" instead of multi-stop route per the definition | On this flight, they plan to make a multi-stop route passing through four cities.
+C25-0475 | MAJOR | Misread "회항하다" as "sailing back" instead of sailing between ports of call | While sailing from port to port, the crew carefully checked the condition of the ship each time it stopped at a port of call.
+C25-0648 | MAJOR | Used the "interference" sense of "훼방" instead of "slander" per the definition | When I was young, I was once shunned in class because of a wicked friend's slander.
+C25-0649 | MAJOR | Used "obstruct the work" instead of "slander" per the definition | When Assistant Manager Kim's ability was recognized at the company, a group of people who envied it and wanted to slander Kim appeared.
+C25-0893 | MAJOR | "흥행" here means commercial staging per the definition, not "box-office" | This play has only now taken the form of a commercial performance, three years after preparations began to stage it.
+C26-0336 | GLOSS | "척도" here means scale or standard of length, not figurative "yardstick" | scale; standard of measurement
+C26-0573 | MAJOR | Used the plant "greenhouse" sense of "온실" instead of "heated room" | When I lay down on the floor of the heated room, my body thawed in the warm air.
+C27-0318 | MAJOR | "이 정도면 괜찮은 셈" means "good enough," not the best possible | Seungkyu thought this was good enough, all things considered.
+C27-0349 | MAJOR | Used the "elderly man" sense of "영감" instead of "lord/master" per the definition | Our lord and master is kind to the hardworking servants.
+C27-0533 | MAJOR | Used the "junk" sense of "고물" instead of "old/antique" per the definition | My older brother always carried an old pocket watch that Father had left as a keepsake.
+C27-0651 | MAJOR | Translated "혼수" ("deep sleep") as "coma" | After being in a deep sleep for a long time, I could no longer sleep.
+C27-0775 | MAJOR | Omitted the headword "간사를 부렸다" ("fawned / curried favor") | Section Chief Lee fawned over the director, acting as if they would do anything the director said.
+C27-0913 | MAJOR | Translated "거사" ("bold undertaking / great deed") as "assassination" | An Jung-geun carried out the bold undertaking and firmly upheld his will for the restoration of the homeland.
+C28-0103 | MAJOR | Used the "declare" sense of "공언" instead of "empty boasts" per the definition | Minjun made empty boasts to Jisu as if the wedding preparations were all complete.
+C29-0199 | MAJOR | Misread "부른 배를 볼록해 보이며" (sticking out a full belly) as "looking bloated" | My younger sibling finished the meal and smiled, sticking out a full, bulging belly.
+C30-0119 | MINOR | Inconsistent reference calling the spouse "My husband" first and then "the husband" | My husband and I have moved beyond conventional role division, and he also does housework.
+C30-0216 | GLOSS | "자족하다" means being self-contented or self-sufficient, not "enough; sufficient" | be self-contented; be self-sufficient
+C30-0276 | MAJOR | "집안 살림살이 전가" means handing over household management, not "household chores" | My mother handed over the management of the household to her daughter-in-law.
+C30-0531 | MAJOR | "계속 못살게 될 것이다" means "will remain poor," not "will keep getting poorer" | As long as the dominating structure centered on the privileged continues, poor people will remain poor.
+C30-0803 | MAJOR | Added "sexually" where "희롱" means mockery or ridicule, not sexual harassment | I still cannot forget the humiliating past of being mocked by him.
+C31-0117 | MAJOR | "화합하다" at a company dinner means to bond harmoniously, not "live in harmony" | This company dinner gave us an opportunity to mingle with the employees and bond harmoniously.
+C31-0126 | MAJOR | "이불을 걷어 올리다" means "pulled back the blanket," not "pulled up the blanket" | My wife pulled back the blanket sharply and woke me up.
+C31-0174 | GLOSS | "희끗하다" means whitish or streaked with white, not "appearing briefly" | whitish; streaked with gray
+C31-0205 | MAJOR | "조리" means "that way," not "a little farther" | Go that way, and there is a post office.
+C31-0215 | MAJOR | Subject error: makes "the child" instead of "the friend" the company president's son | My child fought with a friend, and the friend turned out to be the son of the president of the company where I work.
+C32-0543 | MAJOR | Used modern "happiness" instead of "good fortune/blessings" per the definition | Every New Year, Mother offers a hundred-day prayer for good fortune.
+C32-0757 | MINOR | Invented female gender ("her") for "김 씨" whose sex is unstated | Kim dotes on their six-year-old niece or nephew even more than on their own children.
+C32-0808 | MAJOR | "단풍잎" means autumn leaves in general per the definition, not specifically "maple leaves" | The tree was covered with colorful autumn leaves.
+C32-0871 | GLOSS | "받아쓰다" means taking dictation or writing down what is said, not dictating | take dictation; write down
+C34-0116 | MAJOR | "단순히 보지 못하겠다" means "cannot view simply," not "let his behavior go" | I cannot regard his behavior as a simple matter.
+C34-0699 | MAJOR | "철이 이른 겨울" means "early in winter," not "the season before winter" | I bought thick clothes early in the winter season.
+C34-0762 | MAJOR | "마구" means "wildly/furiously," not "without stopping" | To forget everything, he ran furiously with all his might.
+C35-0990 | MAJOR | "간장" here means "liver and intestines" per the definition, not just "liver" | Seung-gyu developed a condition in his liver and intestines and had to undergo treatment.
+C37-0125 | MAJOR | Misread "사람들이 타자 열린 엘리베이터 문" ("once people got in, the open doors") | Once people got in, the open elevator doors soon closed automatically.
+C38-0190 | MINOR | Turned a specific action ("돌아서 들어왔다") into a generic "the way in was" | Because the apartment's front gate was blocked, I went around and entered through the north gate.
+C38-0784 | MAJOR | "1등으로 수료한" means finishing in first place, not finishing first in time | The person who completes the training course in first place is the first to receive a certificate of completion.
+C38-0936 | MINOR | Used ungrammatical "one's" instead of "her" referring back to "Jisu" | Jisu treats her parents-in-law as warmly as her own parents.
+C39-0452 | MAJOR | Used pop-culture "entertainer" instead of "artist" per the definition | My niece or nephew, who showed talent for the piano since childhood, grew into an accomplished artist.
+C39-0742 | MAJOR | Misread "인간적 도리가 아니다" ("against human decency") as "not a human obligation" | Forsaking one's parents goes against basic human decency.
+END O02 (checked 500 rows)
