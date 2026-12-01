@@ -1,0 +1,67 @@
+C33-0001 | GLOSS | "letter of notice" and "introduction" do not fit 뜻 (text that introduces/informs) | guide; notice; information sheet
+C33-0009 | UNSURE | 얘기되다 = be talked about; "written about" may be shifted sense
+C33-0011 | GLOSS | "such" is wrong for 어떠하다 (be how/what state) | be how; be what like
+C33-0021 | GLOSS | "daughter" not in 뜻 (girl child) | girl; female child
+C33-0032 | MINOR | 한걸음에 = rushed straight over, not "in a single stride" | When he spotted me sitting on the bench, he rushed straight over and sat down next to me.
+C33-0074 | GLOSS | 은행원 = bank employee, "teller" too narrow | bank employee; bank clerk
+C33-0074 | MINOR | 은행원 = bank employee, not specifically "teller" | Jisu studied accounting hard to become a bank employee.
+C33-0002 | UNSURE | gloss "receptionist" may not fit 안내인 = guide
+C33-0064 | UNSURE | 유학생 rendered as students who earned degrees abroad; 대거 유입 sense check
+C33-0097 | UNSURE | 사이다 rendered "cider"; likely clear lemon-lime soda, not apple cider
+C33-0101 | UNSURE | 작은방 = room beside the main room; "smaller room" may mislead
+C33-0110 | GLOSS | 장마 = rainy season/long summer rains, not monsoon | rainy season; long summer rains
+C33-0114 | GLOSS | 적당하다 = suitable/appropriate, "adequate" is weaker | suitable; appropriate
+C33-0140 | GLOSS | verb 집들이하다 glossed as noun "housewarming" | hold a housewarming party
+C33-0141 | GLOSS | 짧아지다 is active "become short", not passive "be shortened" | become short; get shorter
+C33-0149 | MINOR | "his term" invents gender for 대통령 | From the very first year of the term, the president rolled out a range of welfare policies.
+C33-0166 | GLOSS | "hospitality" is not 뜻 of 친절 | kindness; friendliness
+C33-0180 | GLOSS | 코감기 = cold with stuffy/runny nose; "sinus cold" misleading | head cold; cold with a stuffy or runny nose
+C33-0188 | MINOR | invented "his/he" for 동생 whose sex is not given | When my younger sibling goes to my eldest aunt's house, they get so caught up playing with their younger cousin that they lose track of everything.
+C33-0189 | MINOR | invented "his" for 막냇동생 (sex not given) | The youngest sibling, who lost their father as a child, thinks of the eldest brother as a father and follows him.
+C33-0200 | GLOSS | "be talked about over the telephone" wrong; means get connected by phone | be connected by phone; get through
+C33-0208 | MINOR | 노인 has no stated sex; "old man" invented | That elderly person seemed to be well over eighty years old.
+C33-0251 | GLOSS | "litter box" is wrong for 휴지통 | wastebasket; trash can
+C33-0253 | GLOSS | verb 힘들어지다 glossed as adjectives | become hard; become difficult
+C33-0257 | UNSURE | 켜다 (saw) = split wood lengthwise; "pulled the saw through" may lose the sense
+C33-0258 | MINOR | 이분 has no stated sex; "gentleman" invented | When I was drowning, this person saved me.
+C33-0269 | GLOSS | "step down" is wrong for 내려오다 (come down) | come down; descend
+C33-0291 | GLOSS | 바르다 here = paste on; "apply; spread" misleading | paste; stick on
+C33-0320 | GLOSS | "turn down" not in 뜻 (make shorter/smaller) | reduce; shorten; cut down
+C33-0345 | GLOSS | "litter box" is wrong for 쓰레기통 | trash can; garbage can
+C33-0352 | UNSURE | 인종 rendered "human species"; race/people vs species
+C33-0370 | MAJOR | title 사장 dropped from 김 사장 | President Kim has not been able to repay the money borrowed from the bank for several months now.
+C33-0331 | UNSURE | "lower shelf" for 아래쪽 may add a shelf not in Korean
+C33-0420 | MINOR | 저분 has no stated sex; "gentleman" invented | That person over there is my Korean teacher.
+C33-0448 | MAJOR | -는지 is a guess; English states the cook changed as fact | Perhaps the cook has changed; the food at this restaurant tastes different.
+C33-0452 | MINOR | 노인 has no stated sex; "old man" invented | An elderly person offered to read his palm and told him to open his hand.
+C33-0474 | GLOSS | "movie actress" is gendered and wrong for 영화배우 | film actor; movie actor
+C33-0491 | GLOSS | "dish wash" is not a natural noun gloss | washing the dishes
+C33-0493 | MAJOR | 부장 = department head, not "Department Manager" | Department Head Kim rear-ended the car ahead on a road with two lanes in each direction.
+C33-0500 | GLOSS | "look; appear" is wrong for 생각되다 (be thought) | be thought; be considered
+C33-0516 | GLOSS | "be extended" is wrong; 늘다 = grow/increase in size | grow; increase; get bigger
+C33-0561 | UNSURE | 속이 답답하다 = stomach feels heavy/bloated; "stuffy" may mislead
+C33-0587 | UNSURE | "sign up for an internet site" awkward; check sense of 가입하다 + site
+C33-0634 | GLOSS | "unsavory" means morally distasteful; 맛없다 = tastes bad | tasteless; bad-tasting
+C33-0634 | MINOR | "unsavory" is the wrong word for food that tastes bad | Mom's cooking was mostly bad-tasting, either bland or too salty.
+C33-0663 | GLOSS | "change" is vague for 교환하다 (swap for another) | exchange; swap
+C33-0675 | MINOR | "his grandson" adds a possessor; 올림 = respectfully, not "sincerely yours" | The letter sent by the grandson was carefully signed "Minjun, respectfully."
+C33-0686 | GLOSS | 편찮다 = honorific "be unwell", not "difficult; troubled" | be unwell; be ailing (honorific)
+C33-0707 | GLOSS | 힘내다 here = keep exerting effort to accomplish; "cheer up" does not fit 뜻 | make an effort; persevere
+C33-0707 | MINOR | "kept their spirits up" shifts sense from exerting effort | The staff kept putting in effort until the end and completed the assignment.
+C33-0709 | GLOSS | "novel; original" misses 뜻 새롭고 산뜻하다 and the fresh-air sense | fresh; new and refreshing
+C33-0735 | MINOR | 제 = a course (about 20 doses) of herbal medicine, not "a packet" | Mother was unwell, so she went to get a course of Korean herbal medicine made up.
+C33-0767 | MINOR | 말다 = put rice/noodles into broth; "crumbled" is wrong | The workers put rice into their soup and emptied the bowls in no time.
+C33-0787 | UNSURE | 뜻 "in short" does not match sentence use "on earth"; gloss/sense mismatch
+C33-0798 | MINOR | 이상 includes the figure: "at least two hours", not "more than" | The school was far away, at least two hours from home.
+C33-0806 | MINOR | 그저 = still, as ever (continuing); "simply raining" loses continuity | Outside the window it was a gloomy afternoon, with the rain still falling as before.
+C33-0820 | MINOR | 부인 = married woman; "married" dropped | Minjun gave up his seat to a married woman on the subway.
+C33-0875 | MINOR | fire on the mountain: 서 here is the fire station, not police station | The villagers who discovered a fire on the back mountain hurriedly contacted the fire station.
+C33-0888 | GLOSS | "being retarded" is offensive and a noun-form mismatch for 바보 | fool; idiot (derogatory)
+C33-0890 | MINOR | garbled dangling modifier "Not studying, a poor test score" | Since you did not study, a poor test score can be called a natural result.
+C33-0812 | UNSURE | 물읍시다 "may we ask" vs speaker asking; 여보 as address to peer
+C33-0913 | GLOSS | "cub" too narrow; sentence is a bird's chick | young animal; offspring; chick
+C33-0926 | GLOSS | "spill" is wrong for 따르다 (pour into a cup) | pour
+C33-0931 | MINOR | 녀석 marks a male and familiar/impolite tone; lost in "our friend" | We gathered in one place to congratulate that friend of ours on his graduation.
+C33-0964 | UNSURE | 아무래도 = "no matter how I think"; "Somehow" may be loose
+C33-0980 | GLOSS | "as little as possible" does not fit 가장 적게 잡아도 (at least) | at least; at the minimum
+END C33 (checked 1000 rows)

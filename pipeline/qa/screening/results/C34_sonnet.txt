@@ -1,0 +1,65 @@
+C34-0008 | GLOSS | 뜻 is "each turn/time", not "all the time" | each time; every time
+C34-0031 | MINOR | 선생 (title) dropped from 박경리 선생 | At the funeral of the late Mr./Ms. Park Gyeong-ri (seonsaeng), people from all walks of life came in a steady stream.
+C34-0033 | GLOSS | 뜻 is "without particular reason"; "in vain" is wrong sense | for no reason; needlessly
+C34-0062 | GLOSS | 뜻 is "deliberately, taking the trouble"; gloss garbled | deliberately; insistently; go out of one's way
+C34-0011 | UNSURE | 낼 내기로 한: 낼 = tomorrow or 내다 future form; "hadn't finished half" scope
+C34-0012 | UNSURE | 이동 중에 "while moving to the office" vs on the way
+C34-0044 | UNSURE | "acknowledge me": object not stated in Korean; 어쩌다 sense
+C34-0076 | MINOR | garbled: only by fermenting good grapes can good wine be made | Good wine can be made only by fermenting good grapes.
+C34-0085 | MINOR | 성 = fortress wall, not "castle"; Great Wall is not a castle | The longest fortress wall in the world is the Great Wall of China.
+C34-0085 | GLOSS | 뜻 is a high wall or fortification, not a castle | fortress; fortress wall; rampart
+C34-0110 | MINOR | 참이다 = intend to; "about to leave" implies imminent; 만일의 경우 = if by chance | If by any chance he becomes president of our company, I intend to leave.
+C34-0156 | MINOR | 종종 = sometimes/from time to time, not "often" | I sometimes go out for a walk to the park in front of my house.
+C34-0159 | MINOR | 노을이 지다 = sunset glow appears/spreads, not "fading" | Looking out the window, I see the sunset glow spreading across the sky.
+C34-0165 | MINOR | -는지 guess lost: clothes dirty as if child had played hard | The child's clothes were filthy, as if they had been playing excitedly outside.
+C34-0174 | MAJOR | 과장 = section chief, not "Manager" | Section Chief Kim's contribution was large in producing these good results.
+C34-0116 | UNSURE | 단순히 보지 못하겠다 = cannot take lightly? "let go" sense uncertain
+C34-0127 | UNSURE | 산모 = pregnant woman/new mother; English "A mother" may be too narrow
+C34-0146 | UNSURE | 맡기로 했다: "agreed to take on" vs it was decided Jisu would take it
+C34-0095 | UNSURE | 많아졌다 = number of absentees increased; English "were absent" may lose change
+C34-0197 | MINOR | garbled "As warnings broadcast that..."; should be broadcast warning prompting evacuation | At the broadcast warning that a typhoon was approaching, people evacuated to safe places.
+C34-0198 | MINOR | 아저씨 = mister/middle-aged man, not "uncle" (not kin) | The bus driver in our neighborhood always greets passengers kindly.
+C34-0222 | MAJOR | 사장 = company president, not "boss" | The company president sincerely apologized to the customer for the employee's mistake.
+C34-0244 | MINOR | "이래서 ...라고 하는가 보다" = this must be why people say it; "they say" lost | This must be why they say you can understand parents' feelings only after having a baby.
+C34-0210 | UNSURE | 코드 sense (taste/wavelength) vs 뜻 "convention"; "taste" may be off
+C34-0269 | UNSURE | 죽은 유령 "dead ghost" faithful but 유령 sense vs 뜻 soul of the dead
+C34-0309 | MINOR | "shining lonely" is ungrammatical adverb form of 외로이 | In the distance, the lighthouse light is shining all alone.
+C34-0326 | MINOR | 누가 봐도 뻔한 modifies the lies (obvious to anyone), not told "to anyone" | She casually told lies that were obvious to anyone.
+C34-0357 | MINOR | 조난자 = person in distress/stranded, "castaway" implies shipwreck | In the dark mountains, the light of a stranded climber calling for rescue flickered.
+C34-0350 | UNSURE | 고장 = locality/region; "hometown" may be an unsupported narrowing
+C34-0299 | UNSURE | 종아리를 걷어 올렸다 = roll up trouser legs; "pants" added/awkward
+C34-0410 | GLOSS | 뜻 = all vehicles on road/rail, not "traffic" | vehicle; vehicles
+C34-0415 | MAJOR | sigh from money worry is not a "sigh of relief" | Worried about money, Minjun let out an involuntary sigh.
+C34-0486 | MINOR | garbled: "led by a powerful navy" modifies the enemy, not the route | The enemy, spearheaded by a powerful navy, was expected to retreat by way of the western sea.
+C34-0494 | MAJOR | 소 here = small size (뜻), not beef | At ordinary restaurants, a small-size dish is based on two servings.
+C34-0527 | MINOR | 노인 sex not given; "an elderly man" invented | He was arrested as a suspect in a fraud case targeting an elderly person.
+C34-0569 | MINOR | 소리 나게 내려놓다 = set down with a clunk; "slammed" too strong | After drinking, he set his glass down on the table with a clunk.
+C34-0572 | MAJOR | 사장님 = company president, not "boss" | For the plan to be approved, you must get the company president's signature.
+C34-0533 | UNSURE | 암튼 = anyway/in any case; "so" and "the authority" may misrender
+C34-0557 | UNSURE | 아이가 ... 갔다: "was taken to" changes agent
+C34-0577 | GLOSS | 똑똑히 = clearly/distinctly, not "definitely; explicitly" | clearly; distinctly; plainly
+C34-0595 | MINOR | "festival of human peace" garbled | The Olympics is a festival of peace for all humanity in which many countries take part.
+C34-0606 | MAJOR | 김 사장 = company president Kim, not "the boss" | President Kim, who was rumored to be rich, actually has little money, contrary to the rumors.
+C34-0611 | MAJOR | 독수리 = vulture (black carrion-eater), not eagle | Vultures usually do not hunt on their own, but roam around searching for the carcasses of dead animals to eat.
+C34-0611 | GLOSS | 독수리 is the vulture (eats carrion), not eagle | vulture
+C34-0614 | MINOR | 은행 직원 = bank employee, not specifically "teller" | The bank employee wrestled with a robber holding a gun and caught him.
+C34-0645 | MINOR | 김 사장 title dropped (shop owner/president) | As the number of customers kept decreasing, shop owner Kim eventually had to close the shop.
+C34-0711 | MINOR | 박 모 씨 = "a certain Park", not "Park So-and-so" | A suspect, a certain Park, who assaulted a police officer and snatched a wallet, was caught.
+C34-0699 | UNSURE | 철이 이른 겨울: early winter vs "season before winter"
+C34-0762 | UNSURE | 마구 gloss "severely" vs 마구 = wildly/recklessly
+C34-0776 | MINOR | 이삿짐 = household goods being moved; "boxes" added | The workers moved the household goods into the new house.
+C34-0786 | MINOR | 먹잇감 for ducks = food, "prey" misleading | Flocks of ducks were quacking by the riverside, looking for food.
+C34-0812 | GLOSS | 소중히 = preciously/with care; "valuably" is wrong | preciously; with great care
+C34-0813 | MINOR | 군사 = soldiers (no possessive); "their troops" added | The general charged toward the enemy to boost the soldiers' morale.
+C34-0831 | MINOR | 계획도 = preliminary/basic design drawing, not a "site plan" | To build a building, a preliminary design drawing must first be made.
+C34-0873 | MAJOR | 왕자 (王者) = sovereign/supreme ruler, not "prince" | A loyal minister advised the king to rule the country as a true sovereign should.
+C34-0873 | GLOSS | 왕자 here = supreme ruler, not prince | sovereign; monarch; supreme ruler
+C34-0875 | MINOR | 상황이 급히 돌아가다 = things became hectic/pressing, not "changed rapidly" | With the deadline approaching, things became hectic, and our whole department worked overtime.
+C34-0906 | MINOR | "Our father and son" garbled; 우리 부자 = we, father and son | We, father and son, learn swimming together every morning.
+C34-0938 | GLOSS | 미처 = (not) fully/yet, not "beforehand" | not yet; not fully (with negative)
+C34-0942 | GLOSS | 본드 = glue/adhesive, "superglue" too narrow | glue; adhesive
+C34-0959 | MINOR | "last week" misattached; 남학생 = male student | Jisu decided to date the male student she had met at a group blind date last week.
+C34-0993 | MINOR | 구멍 난 = with a hole, not "cracked" | Water was leaking from the holed tank on the roof of our house.
+C34-0971 | UNSURE | 현대 vs 근대: "modern times" / "early modern era" may misrender periods
+C34-0977 | UNSURE | 자동차를 작동하였다 = got the car running; "drove it" may add
+END C34 (checked 1000 rows)
