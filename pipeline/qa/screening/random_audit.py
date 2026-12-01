@@ -6,6 +6,10 @@ import sys, os, re, random
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(D, '..', '..', '..'))
 out, tag, n, seed, tags = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), sys.argv[5:]
 listed = set()
+# rows already drawn for another audit are never drawn again, so the audits do not overlap
+for f in os.listdir(D):
+    if f.startswith('audit_') and f.endswith('.tsv') and f != f'audit_{tag}.tsv':
+        listed.update(l.strip() for l in open(os.path.join(D, f), encoding='utf-8') if re.match(r'C\d\d-\d{4}$', l.strip()))
 for t in tags:
     for l in open(os.path.join(D, 'results', f'{t}_sonnet.txt'), encoding='utf-8'):
         m = re.match(r'(C\d\d-\d{4}) \|', l)
