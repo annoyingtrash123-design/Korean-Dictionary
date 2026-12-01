@@ -1,0 +1,190 @@
+[
+ {
+  "id": "C04-0444",
+  "ext_id": "24229",
+  "sense": "0",
+  "ex": "4",
+  "ko": "그는 눈꼴이 험해서 사람들로부터 인상이 무섭다는 소리를 종종 듣는다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "gloss \"sight of eyes\" is not English; def: shape/movement of the eyes",
+  "gloss_new": "the look of one's eyes; eyes (derogatory)"
+ },
+ {
+  "id": "C08-0721",
+  "ext_id": "57974",
+  "sense": "0",
+  "ex": "5",
+  "ko": "현대인의 삶이 각박해지면서 사이비 종교가 발호하기 시작했다.",
+  "translation": "fix",
+  "gloss": "fix",
+  "note": "발호 is pejorative: rampant, not flourish",
+  "en_new": "As modern people's lives became harsh, pseudo-religions began to run rampant.",
+  "gloss_new": "run rampant; wield power arbitrarily"
+ },
+ {
+  "id": "C14-0197",
+  "ext_id": "17443",
+  "sense": "0",
+  "ex": "2",
+  "ko": "민준이는 잘못을 하고도 부끄러움을 모르는 얌체이다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "def: selfish and shameless; \"free rider\" narrower",
+  "en_new": "Minjun is a selfish, shameless person who does wrong and feels no shame about it."
+ },
+ {
+  "id": "C17-0516",
+  "ext_id": "73510",
+  "sense": "0",
+  "ex": "5",
+  "ko": "어머니는 윤이 자르르하게 나는 쌀밥을 지어 주셨다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "def: glossy and smooth, not greasy",
+  "gloss_new": "glossy; sleek; shiny"
+ },
+ {
+  "id": "C20-0350",
+  "ext_id": "83706",
+  "sense": "0",
+  "ex": "5",
+  "ko": "아이는 장난감이 망가진 것을 보고 질색하며 울었다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "headword is a verb",
+  "gloss_new": "detest; hate; be horrified"
+ },
+ {
+  "id": "C22-0501",
+  "ext_id": "82685",
+  "sense": "0",
+  "ex": "5",
+  "ko": "빨간 구두는 나에게 있어 탐미의 대상이었다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "def: excessive pursuit of beauty",
+  "gloss_new": "aestheticism; pursuit of beauty"
+ },
+ {
+  "id": "C24-0533",
+  "ext_id": "85179",
+  "sense": "0",
+  "ex": "6",
+  "ko": "승규는 간단하게 행장을 꾸려서 여행을 떠났다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "행장 = things packed for a trip, not an outfit",
+  "en_new": "Seunggyu packed light and set off on a trip."
+ },
+ {
+  "id": "C25-0596",
+  "ext_id": "87607",
+  "sense": "0",
+  "ex": "5",
+  "ko": "우리 식구는 후진 동네에서 살다가 개발이 잘 된 동네로 이사를 왔다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "후지다 = shabby/inferior, not poor",
+  "en_new": "Our family moved from a run-down neighborhood to a well-developed one."
+ },
+ {
+  "id": "C27-0860",
+  "ext_id": "23453",
+  "sense": "0",
+  "ex": "7",
+  "ko": "승규는 법원에 개명을 신청해 민준으로 이름을 바꿨다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "house rule: he for 승규",
+  "en_new": "Seungkyu applied to the court for a name change and changed his name to Minjun."
+ },
+ {
+  "id": "C28-0897",
+  "ext_id": "55494",
+  "sense": "0",
+  "ex": "6",
+  "ko": "유민은 자신을 보고도 모르는 척하는 그의 모욕적 행동에 화가 났다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "자신 = Yumin; she for 유민",
+  "en_new": "Yumin was angry at his insulting behavior of pretending not to know her even after seeing her."
+ },
+ {
+  "id": "C29-0310",
+  "ext_id": "88780",
+  "sense": "0",
+  "ex": "5",
+  "ko": "지수는 빤질빤질해서 얄밉다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "def: lazy, not doing one's work",
+  "gloss_new": "shirk one's work; be lazy"
+ },
+ {
+  "id": "C30-0015",
+  "ext_id": "72404",
+  "sense": "0",
+  "ex": "6",
+  "ko": "민준이는 병원에 오래 입원하는 바람에 부득이하게 유급을 하게 되었다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "def covers school and workplace",
+  "gloss_new": "being held back; repeating a year"
+ },
+ {
+  "id": "C30-0193",
+  "ext_id": "73550",
+  "sense": "0",
+  "ex": "2",
+  "ko": "지수는 자신이 너무 이기적이었는지 혼자 자문했다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "house rule: she for 지수",
+  "en_new": "Ji-su silently asked herself whether she had been too selfish."
+ },
+ {
+  "id": "C30-0279",
+  "ext_id": "74038",
+  "sense": "0",
+  "ex": "5",
+  "ko": "피해자에 대한 모든 책임이 시민에게 전가되었다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "def: blame pushed onto another",
+  "gloss_new": "be shifted onto; be foisted onto"
+ },
+ {
+  "id": "C31-0182",
+  "ext_id": "89928",
+  "sense": "0",
+  "ex": "3",
+  "ko": "승규는 콧김을 힝 불어서 촛불을 껐다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "sound of blowing through the nose",
+  "gloss_new": "snort; whoosh"
+ },
+ {
+  "id": "C31-0711",
+  "ext_id": "27372",
+  "sense": "0",
+  "ex": "6",
+  "ko": "커피를 볶는 온도에 따라 커피의 맛이 달라진다.",
+  "translation": "keep",
+  "gloss": "fix",
+  "note": "def: roasted ground coffee beans or the powder",
+  "gloss_new": "coffee; coffee beans; ground coffee"
+ },
+ {
+  "id": "C34-0220",
+  "ext_id": "65328",
+  "sense": "0",
+  "ex": "7",
+  "ko": "혼인은 혼인 신고를 한 뒤부터 법적인 효력이 발생한다.",
+  "translation": "fix",
+  "gloss": null,
+  "note": "혼인 신고 = marriage registration",
+  "en_new": "A marriage takes legal effect only after it has been registered."
+ }
+]

@@ -1,0 +1,20 @@
+C04-0444 | GLOSS | Literal gloss suggests vision; the definition concerns eye appearance or the way someone looks. | the look of one's eyes; one's gaze
+C08-0721 | MAJOR | “Flourish” loses the pejorative sense of becoming rampant. | As modern people's lives became harsher, pseudo-religions began to run rampant.
+C08-0721 | GLOSS | The definition means wielding power arbitrarily and behaving recklessly, not simply prevailing. | run rampant; wield power arbitrarily
+C14-0197 | MAJOR | “Free rider” adds an unsupported sense of exploiting benefits without contributing. | Minjun is a shameless, selfish person who does wrong without feeling ashamed.
+C17-0516 | GLOSS | “Greasy; oily” misses the sheen or glossy appearance described in the definition. | glossy; gleaming; sleek
+C20-0350 | GLOSS | The gloss gives nouns, but the headword is a verb meaning to intensely dislike. | detest; abhor; be repulsed by
+C22-0501 | GLOSS | “Love of beauty” omits the excessive pursuit and absorption specified in the definition. | aestheticism; excessive pursuit of beauty
+C24-0533 | MAJOR | “Travel outfit” narrows the packed travel belongings to clothing. | Seunggyu packed his things for the trip and set off.
+C25-0596 | MAJOR | “Poor neighborhood” suggests poverty rather than the inferior, run-down quality intended. | Our family moved from a run-down neighborhood to a well-developed one.
+C27-0860 | MINOR | “Their” conflicts with the stated Seungkyu he/his convention. | Seungkyu applied to the court for a name change and changed his name to Minjun.
+C28-0897 | MINOR | “Them” conflicts with the stated Yumin she/her convention. | Yumin was angry at his insulting behavior of pretending not to recognize her even after seeing her.
+C29-0310 | GLOSS | “Linger over one's work” suggests slowness rather than shirking or avoiding assigned work. | shirk one's work; slack off
+C30-0015 | GLOSS | “Flunking” is too narrow; the definition also covers being kept at the same workplace rank. | be held back; fail to advance; repeat a grade or year
+C30-0193 | MINOR | “Themselves” conflicts with the stated Jisu she/her convention. | Ji-su asked herself whether she had been too selfish.
+C30-0279 | GLOSS | “Be passed” obscures responsibility being shifted or foisted onto someone. | be shifted onto; be foisted onto
+C31-0182 | GLOSS | “Honk” suggests a horn; the definition describes a forceful nasal blowing sound. | snort; blow forcefully through the nose
+C31-0711 | GLOSS | “Coffee fruit” usually means the coffee cherry, not the roasted coffee or grounds defined here. | coffee; ground coffee
+C34-0220 | MAJOR | “Reported” obscures the formal marriage registration required for legal effect. | A marriage takes legal effect only after it has been registered.
+C34-0878 | GLOSS | The example uses “let rest/off duty,” not “let someone play.” | let rest; let idle; give time off
+END R03 (checked 500 rows)
