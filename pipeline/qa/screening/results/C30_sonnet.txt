@@ -73,3 +73,4 @@ C30-0959 | MINOR | 아내 here is the speaker's wife ("my"); "The wife's" loses 
 C30-0984 | MAJOR | 필부 = woman here; "ordinary individuals" loses women being excluded | This work is open only to men who have done military service, and women are excluded.
 C30-1000 | MINOR | 하수 = low-skilled person, not "novice" (beginner) | Colleagues treated Min-jun, who did the work poorly, as an unskilled hand.
 END C30 (checked 1000 rows)
+C30-0633 | UNSURE | judge left it open: 찍찍 sense (squirting) vs rubbing a window
