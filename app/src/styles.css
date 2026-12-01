@@ -979,3 +979,8 @@ main:has(> .page.home) { display: flex; flex-direction: column; overflow: hidden
 .pitfall-right .mark { color: var(--accent); }
 .lesson-tip { margin-top: 14px !important; padding: 8px 10px; border-radius: 10px; background: var(--accent-soft); font-size: .93em; line-height: 1.45; }
 .lesson-tip-h { font-weight: 700; margin-right: 4px; color: var(--accent); }
+
+/* Sents tab, a spelling with several meanings: the sentences we cannot place, folded under the ones that fit */
+.sents-unsure { margin-top: 12px; border-top: 1px solid var(--border); }
+.sents-unsure > summary { padding: 12px 0; cursor: pointer; }
+.sents-note { margin: 4px 0 8px; }

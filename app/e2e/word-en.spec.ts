@@ -38,3 +38,56 @@ test('English search finds 선물 先物 "futures" with an AI-labelled gloss (ph
   await page.waitForTimeout(400);
   await page.screenshot({ path: '../docs/screenshots/word-en-entry-ipad.png' });
 });
+
+/** The Sents tab searches by spelling; for a spelling with several meanings each meaning keeps its own sentences
+ *  (the owner's report: 선물 先物 "futures" listed the 선물 膳物 "present" sentences; the matching by English is unit-
+ *  tested in lib/sentence-sense.test.ts). 사과: 沙果 apple is the common meaning and shows the sentences; 謝過 apology
+ *  shows only those whose English fits, and folds the ones it cannot place under "could be another meaning". */
+test('Sents keeps homographs apart: 사과 沙果 apple vs 謝過 apology (phone + iPad)', async ({ page }) => {
+  test.setTimeout(300_000);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await downloadAll(page);
+  const open = async (hanja: string) => {
+    await page.goto('/#/search?q=사과');
+    await page.locator('.row', { has: page.locator('.hanja', { hasText: hanja }) }).first().click();
+    await expect(page.locator('h1')).toContainText('사과');
+    await page.getByRole('tab', { name: 'Sents', exact: true }).click();
+  };
+  await open('謝過');
+  const fold = page.locator('.sents-unsure > summary');
+  await expect(fold).toContainText('could be another meaning', { timeout: 20_000 });
+  for (const t of await page.locator('.sents > .ex-list .ex-en, .sents > ol .ex-en').allTextContents()) expect(t).not.toMatch(/apple/i);
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: '../docs/screenshots/sents-homograph-phone.png' });
+  await fold.click();
+  await expect(page.locator('.sents-unsure .ex').first()).toBeVisible();
+  await page.setViewportSize({ width: 1180, height: 820 });
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: '../docs/screenshots/sents-homograph-ipad.png' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await open('沙果');   // the common meaning: its sentences straight away, nothing folded
+  await expect(page.locator('.sents .ex').first()).toBeVisible({ timeout: 20_000 });
+  await expect(page.locator('.sents-unsure')).toHaveCount(0);
+});
+
+/** The owner's report: 선물 先物 "futures" listed the 선물 膳物 "present" sentences. With krdict's example sentences
+ *  carrying their reviewed English, the gift sentences are recognised as the other 선물 and left out. */
+test('Sents for 선물 先物 (futures) leaves out the gift sentences', async ({ page }) => {
+  test.skip(!WORD_EN, 'packs built before the word_en overlay');
+  test.setTimeout(300_000);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await downloadAll(page);
+  await page.getByRole('searchbox', { name: 'Search' }).fill('futures');
+  await page.locator('.row', { has: page.locator('.hw', { hasText: /^선물$/ }) }).filter({ hasText: 'futures (finance)' }).first().click();
+  await expect(page.locator('h1')).toContainText('선물');
+  await page.getByRole('tab', { name: 'Sents', exact: true }).click();
+  await expect(page.locator('.sents-note')).toContainText('different word spelled the same way', { timeout: 20_000 });
+  for (const t of await page.locator('.sents > ol .ex-en').allTextContents()) expect(t).not.toMatch(/present|gift/i);
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: '../docs/screenshots/sents-futures-phone.png' });
+  await page.setViewportSize({ width: 1180, height: 820 });
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: '../docs/screenshots/sents-futures-ipad.png' });
+});

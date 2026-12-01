@@ -843,19 +843,24 @@ pub fn build_core(src: &Sources, ranker: &Ranker, out: &Path, version: &str, bui
             n_wikt_s += 1;
         }
     }
-    // krdict's full-sentence examples (Korean only; its phrase and dialogue examples stay on the
-    // entry): real usage for words that have no translated sentence
+    // krdict's full-sentence examples (its phrase and dialogue examples stay on the entry): real usage for words that
+    // have no translated sentence. They carry their reviewed AI English (example_en, applied above; the app labels it
+    // AI), which also lets the Sents tab tell homographs apart by their English (선물 膳物 present vs 先物 futures).
     let mut n_krdict_s = 0i64;
     {
         let mut st = conn.prepare(
-            "SELECT json_extract(x.value, '$.ko') FROM entries e, json_each(e.data, '$.senses') s, json_each(s.value, '$.examples') x \
+            "SELECT json_extract(x.value, '$.ko'), json_extract(x.value, '$.en') FROM entries e, json_each(e.data, '$.senses') s, json_each(s.value, '$.examples') x \
              WHERE e.source = 'krdict' AND json_extract(x.value, '$.type') = 'sentence' ORDER BY e.rank, e.id",
         )?;
-        let rows: Vec<String> = st.query_map([], |r| r.get::<_, Option<String>>(0))?.filter_map(|r| r.ok().flatten()).collect();
-        for ko in rows {
+        let rows: Vec<(String, Option<String>)> = st
+            .query_map([], |r| Ok((r.get::<_, Option<String>>(0)?, r.get::<_, Option<String>>(1)?)))?
+            .filter_map(|r| r.ok())
+            .filter_map(|(ko, en)| ko.map(|k| (k, en.map(|e| e.trim().to_string()).filter(|e| !e.is_empty()))))
+            .collect();
+        for (ko, en) in rows {
             let ko = ko.trim().to_string();
             if is_sentence(&ko) && sent_seen.insert(ko.clone()) {
-                conn.prepare_cached("INSERT INTO sentences(ko,en,source) VALUES(?,NULL,'krdict')")?.execute(params![ko])?;
+                conn.prepare_cached("INSERT INTO sentences(ko,en,source) VALUES(?,?,'krdict')")?.execute(params![ko, en])?;
                 n_krdict_s += 1;
             }
         }

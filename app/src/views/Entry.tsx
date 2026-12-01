@@ -86,7 +86,7 @@ export function EntryView(props: EntryProps) {
         {tab === 'dict' && <DictPanel primary={primary} entries={entries} />}
         {tab === 'words' && <WordsTab primary={primary} />}
         {tab === 'chars' && <CharsTab primary={primary} />}
-        {tab === 'sents' && <SentsTab headword={primary.headword} />}
+        {tab === 'sents' && <SentsTab primary={primary} />}
       </div>
     </article>
   );

@@ -9,6 +9,7 @@ import { settings } from '../lib/settings';
 import { useStore } from '../lib/store';
 import { packsKey } from '../lib/packs';
 import type { Entry, HanjaChar, ResultRow, Sentence } from '../lib/types';
+import { sentencesForMeaning, type SenseSentences } from '../lib/sentence-sense';
 import { GroupRow, Hanja } from '../components/common';
 import { entryPath, hanjaPath, href, navigate, useRoute, withTab } from '../lib/router';
 
@@ -69,7 +70,7 @@ export function TabBar({ tab, onTab, hasHanja }: { tab: TabId; onTab: (t: TabId)
 
 const wordsCache = new Lru<ResultRow[]>(40);
 const charsCache = new Lru<CharInfo[]>(60);
-const sentsCache = new Lru<Sentence[]>(60);
+const sentsCache = new Lru<SenseSentences & { more?: boolean }>(60);
 type CharInfo = { ch: string; info: HanjaChar | null; words: ResultRow[] };
 const same = (a: { source: string; id: number }, b: { source: string; id: number }) => a.source === b.source && a.id === b.id;
 
@@ -130,14 +131,36 @@ export function CharsTab({ primary }: { primary: Entry }) {
   );
 }
 
-export function SentsTab({ headword }: { headword: string }) {
-  const k = headword;
-  const r = useAsync(async () => { const v = await db.sentences(stemOf(headword), 20); sentsCache.set(k, v); return v; }, [k], () => sentsCache.get(k));
+/** krdict's example sentences carry its reviewed AI English (pipeline example_en): labelled AI like on the entry. */
+const aiLabel = (s: Sentence) => ({ ...s, en_ai: s.source === 'krdict' && !!s.en });
+
+/** Sentences of the corpus that contain the word. The corpus is searched by spelling, so for a spelling with several
+ *  meanings (선물 膳物 present / 先物 futures) only the sentences whose English fits this meaning are shown
+ *  (`lib/sentence-sense.ts`). */
+export function SentsTab({ primary }: { primary: Entry }) {
+  const headword = primary.headword;
+  const k = `${headword}|${primary.source}:${primary.id}`;
+  const r = useAsync(async () => {
+    const [all, homs] = await Promise.all([db.sentences(stemOf(headword), 200), db.getEntriesByHeadword(headword).catch(() => [] as Entry[])]);
+    const res = sentencesForMeaning(all, primary, homs);
+    const v = { ...res, shown: res.shown.slice(0, 20), more: all.length >= 200 };
+    sentsCache.set(k, v);
+    return v;
+  }, [k], () => sentsCache.get(k));
   if (r.loading && !r.data) return <p class="muted pad">Loading…</p>;
-  if (!r.data?.length) return <p class="muted pad">No example sentences found.</p>;
+  const d = r.data;
+  const note = d?.filtered && d.hidden > 0
+    ? <p class="muted small pad sents-note">{d.hidden} sentence{d.hidden === 1 ? '' : 's'} with “{headword}” left out: {d.hidden === 1 ? 'its' : 'their'} English shows a different word spelled the same way.</p>
+    : null;
+  const unsure = d?.unsure.length
+    ? <details class="sents-unsure"><summary class="muted small">{d.unsure.length}{d.more ? '+' : ''} more sentence{d.unsure.length === 1 ? '' : 's'} with “{headword}”: could be another meaning</summary><ExampleList items={d.unsure.slice(0, 20).map(aiLabel)} /></details>
+    : null;
+  if (!d?.shown.length) return <div class="sents">{note}<p class="muted pad">No example sentences found{d?.filtered ? ' for this meaning' : ''}.</p>{unsure}</div>;
   return (
     <div class="sents">
-      <ExampleList items={r.data} />
+      {note}
+      <ExampleList items={d.shown.map(aiLabel)} />
+      {unsure}
     </div>
   );
 }
