@@ -10,10 +10,12 @@ export const SOURCE_TITLE: Record<Source, string> = {
   cedict: 'CC-CEDICT',
   zhwikt: 'Wiktionary (Chinese)',
 };
-/** Heading of an entry's source group. The hanppuri source holds two AI-assisted overlays: grammar notes
- *  (kind 'grammar') and the English of 속담/성어 that krdict lacks (kind 'proverb' / 'word'): say which one. */
-export const entrySourceTitle = (e: { source: string; kind?: string }): string =>
-  e.source === 'hanppuri' && e.kind !== 'grammar' ? '한뿌리 idiom notes (AI-assisted)' : (SOURCE_TITLE as Record<string, string>)[e.source] ?? e.source;
+/** Heading of an entry's source group. The hanppuri source holds AI-assisted overlays: grammar notes (kind 'grammar'),
+ *  English for 표준국어대사전 meanings that had none (`data.en_overlay === 'word_en'`: words, not idioms), and the
+ *  English of 속담/성어 that krdict lacks: say which one. */
+export const entrySourceTitle = (e: { source: string; kind?: string; data?: { en_overlay?: string } }): string =>
+  e.source !== 'hanppuri' || e.kind === 'grammar' ? (SOURCE_TITLE as Record<string, string>)[e.source] ?? e.source
+    : e.data?.en_overlay === 'word_en' ? '한뿌리 English notes (AI-assisted)' : '한뿌리 idiom notes (AI-assisted)';
 export const SOURCE_SHORT: Record<Source, string> = { krdict: 'krdict', hanppuri: '한뿌리', wikt: 'wikt', kengdic: 'kengdic', stdict: 'stdict', opendict: '우리말샘', cedict: 'CC-CEDICT', zhwikt: 'zh-wikt' };
 /** Korean-only sources (lang 'ko'): never preferred over an English source. */
 export const isKoSource = (s: string) => s === 'stdict' || s === 'opendict';
@@ -41,6 +43,8 @@ export interface EntryData {
   senses: Sense[]; related?: Rel[]; category?: string; etym?: string; origin_note?: string;
   /** Hanja filled in from 표준국어대사전 ('stdict'; never set for hanja the source dictionary itself gives) and the rule that matched. */
   hanja_src?: string; hanja_rule?: string;
+  /** set on hanppuri overlay entries: which overlay ("word_en": English for a 표준국어대사전 meaning) */
+  en_overlay?: string;
 }
 export interface EntryRow {
   id: number; source: Source; headword: string; hw_norm: string; homonym?: number;

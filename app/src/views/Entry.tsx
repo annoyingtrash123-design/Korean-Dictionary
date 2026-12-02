@@ -95,7 +95,7 @@ export function EntryView(props: EntryProps) {
 /** The Dict tab: every dictionary's senses of the word, its grammar lessons, similar words. */
 function DictPanel({ primary, entries }: { primary: Entry; entries: Entry[] }) {
   const s = useStore(settings);
-  // one group per source and heading (the hanppuri source has two: grammar notes, idiom notes)
+  // one group per source and heading (the hanppuri source has several: grammar, English and idiom notes)
   const groups = SOURCE_ORDER.flatMap((src) => {
     const titles = [...new Set(entries.filter((e) => e.source === src).map(entrySourceTitle))];
     return titles.map((title) => ({ src, title, list: entries.filter((e) => e.source === src && entrySourceTitle(e) === title) }));
