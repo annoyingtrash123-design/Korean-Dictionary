@@ -1,5 +1,19 @@
-import { describe, expect, it } from 'vitest';
-import { decide } from './live-update';
+import { describe, expect, it, vi } from 'vitest';
+import { decide, plugin } from './live-update';
+
+// Like a real Capacitor plugin: a proxy that forwards every property, `then` included, to native code (which rejects).
+vi.mock('@capgo/capacitor-updater', () => ({
+  CapacitorUpdater: new Proxy({}, {
+    get: (_t, prop) => (prop === 'then' ? () => { throw new Error('"CapacitorUpdater.then()" is not implemented on android'); } : async () => ({ prop })),
+  }),
+}));
+
+describe('live update plugin loading', () => {
+  it('resolves even though the plugin answers every property, `then` included (the bug that blocked updates)', async () => {
+    const { up } = await plugin();
+    await expect(up.notifyAppReady()).resolves.toEqual({ prop: 'notifyAppReady' });
+  });
+});
 import { needsNewApk, parseReleaseNative } from './app-update';
 
 const R = (version: string, native = 'n1', url = 'https://x/app/bundle-1.zip') => ({ version, native, url });

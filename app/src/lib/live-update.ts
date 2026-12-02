@@ -25,14 +25,17 @@ export function decide(remote: RemoteBundle | null, bundle: string, native: stri
 }
 
 type Updater = typeof import('@capgo/capacitor-updater').CapacitorUpdater;
-let updater: Promise<Updater> | null = null;
-const plugin = () => (updater ??= import('@capgo/capacitor-updater').then((m) => m.CapacitorUpdater));
+let updater: Promise<{ up: Updater }> | null = null;
+/** The plugin, wrapped: a Capacitor plugin is a proxy that forwards EVERY property to native code, `then` included,
+ *  so resolving a promise with it directly makes the promise call `CapacitorUpdater.then()`, which fails on Android
+ *  ("not implemented") and the update never ran (the 2026-12 bug). Never return a plugin from a promise unwrapped. */
+export const plugin = () => (updater ??= import('@capgo/capacitor-updater').then((m) => ({ up: m.CapacitorUpdater })));
 
 /** At every start of the Android app: confirm this bundle works (or the plugin rolls it back), then look for a newer one. */
 export async function startLiveUpdate(): Promise<void> {
   if (!IS_NATIVE) return;
   try {
-    await (await plugin()).notifyAppReady();
+    await (await plugin()).up.notifyAppReady();
   } catch (e) {
     logError('live update: notifyAppReady', e);
   }
@@ -64,7 +67,7 @@ async function run(announce: boolean): Promise<LiveStatus> {
   if (what === 'none') return set('up-to-date');
   if (what === 'apk') return set('needs-apk', remote!.version);
   try {
-    const up = await plugin();
+    const { up } = await plugin();
     set('downloading', remote!.version);
     const have = (await up.list()).bundles.find((b) => b.version === remote!.version && b.status !== 'error');
     const b = have ?? (await up.download({ url: remote!.url, version: remote!.version }));
