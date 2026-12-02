@@ -65,7 +65,9 @@ export function SettingsView() {
   /** One button: the dictionaries, and in the Android app also the app itself (a new APK to install). */
   const doCheck = async () => {
     setMsg('Checking…'); setAppUpd(null);
-    const [m, app, live] = await Promise.all([checkForUpdate(), IS_NATIVE ? checkAppUpdate() : Promise.resolve(null), checkLiveUpdate(false)]);
+    // the app-update parts must never hold up the dictionary answer: each gives up after 15 s
+    const within = <T,>(p: Promise<T>, fallback: T) => Promise.race([p.catch(() => fallback), new Promise<T>((r) => setTimeout(() => r(fallback), 15_000))]);
+    const [m, app, live] = await Promise.all([checkForUpdate(), IS_NATIVE ? within(checkAppUpdate(), null) : Promise.resolve(null), within(checkLiveUpdate(false), 'error' as LiveStatus)]);
     setAppUpd(app);
     if (!m) { setMsg('Could not reach the server (offline?).'); return; }
     const dict = update.get().available ? 'Dictionaries: update available.' : 'Dictionaries: up to date.';
