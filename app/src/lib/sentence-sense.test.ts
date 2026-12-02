@@ -33,6 +33,13 @@ describe('sentencesForMeaning', () => {
     const g = sentencesForMeaning(sents, gift, [gift, futures]);
     expect(g.shown.map((s) => s.ko)).toEqual(['선물을 주다', '크리스마스 선물을 사야 해.', '선물이에요.', '선물']);
   });
+  it('keeps a sentence for its meaning when another (hanja-less Wiktionary) entry shares the word (CI: 선물 futures)', () => {
+    const wikt = { ...gift, id: 5, source: 'wikt', hanja: undefined, gloss: 'gift; present; futures', data: { senses: [{ gloss: 'gift; present; futures' }] } } as Entry;
+    const own = S('투자자들이 원유 선물을 대량으로 사들였다.', 'Investors bought large amounts of crude oil futures.');
+    const f = sentencesForMeaning([...sents, own], futures, [gift, futures, wikt]);
+    expect(f.shown.map((s) => s.ko)).toContain(own.ko);
+    expect(f.shown.some((s) => /gift|present/i.test(s.en ?? ''))).toBe(false);
+  });
   it('shows everything when the spelling has one meaning (several dictionaries, same hanja)', () => {
     const r = sentencesForMeaning(sents, gift, [gift, { ...gift, id: 9, source: 'kengdic' } as Entry]);
     expect(r).toEqual({ shown: sents, unsure: [], hidden: 0, filtered: false });

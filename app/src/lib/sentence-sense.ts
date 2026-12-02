@@ -57,11 +57,9 @@ export function sentencesForMeaning(sents: Sentence[], me: Entry, homographs: En
   }
   const mine = meaningKey(me);
   if (groups.size < 2) return { shown: sents, unsure: [], hidden: 0, filtered: false };
-  // stems shared by several meanings tell nothing apart
-  const count = new Map<string, number>();
-  for (const g of groups.values()) for (const s of g.stems) count.set(s, (count.get(s) ?? 0) + 1);
-  const own = (k: string) => new Set([...groups.get(k)!.stems].filter((s) => count.get(s) === 1));
-  const owned = new Map([...groups.keys()].map((k) => [k, own(k)] as const));
+  // a sentence belongs to every meaning whose English it uses (a stem two meanings share, e.g. a hanja-less Wiktionary
+  // 선물 that also lists "futures", counts for both: dropping shared stems hid 先物's own futures sentence)
+  const owned = new Map([...groups.entries()].map(([k, g]) => [k, g.stems] as const));
   const main = [...groups.entries()].sort((a, b) => a[1].rank - b[1].rank)[0][0];
   const shown: Sentence[] = [], unsure: Sentence[] = [];
   let hidden = 0;
