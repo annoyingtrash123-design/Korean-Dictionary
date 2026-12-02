@@ -77,15 +77,15 @@ test('Sents keeps homographs apart by reviewed meaning tags: 사과 沙果 apple
   await page.waitForTimeout(400);
   await page.screenshot({ path: '../docs/screenshots/sents-homograph-ipad.png' });
   await page.setViewportSize({ width: 390, height: 844 });
-  await open('沙果');   // the common meaning: its sentences straight away, nothing folded
-  await expect(page.locator('.sents .ex').first()).toBeVisible({ timeout: 20_000 });
-  await expect(page.locator('.sents-unsure')).toHaveCount(0);
+  await open('沙果');   // the common meaning: apple sentences in the main list, never apologies
+  await expect(page.locator('.sents > ol .ex').first()).toBeVisible({ timeout: 20_000 });
+  for (const t of await page.locator('.sents > ol .ex-ko').allTextContents()) expect(t).not.toMatch(/사과(하|드리|를 (했|받|드))/);
   // 수도 首都 (capital): "할 수도 있다" is not the word (tagged other) and never shows
   await page.goto('/#/search?q=수도');
   await page.locator('.row', { has: page.locator('.hanja', { hasText: '首都' }) }).first().click();
   await page.getByRole('tab', { name: 'Sents', exact: true }).click();
   await expect(page.locator('.sents .ex').first()).toBeVisible({ timeout: 20_000 });
-  for (const t of await page.locator('.sents .ex-ko').allTextContents()) expect(t).not.toMatch(/[을를ㄹ] 수도/);
+  for (const t of await page.locator('.sents > ol .ex-ko').allTextContents()) expect(t).not.toMatch(/[을를ㄹ] 수도/);
 });
 
 /** The owner's report: 선물 先物 "futures" listed the 선물 膳物 "present" sentences. With krdict's example sentences

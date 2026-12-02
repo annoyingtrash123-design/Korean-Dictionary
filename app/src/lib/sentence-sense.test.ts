@@ -31,7 +31,8 @@ describe('sentencesForMeaning', () => {
     expect(f.unsure.map((s) => s.ko)).toEqual(['선물이에요.', '선물']);   // cannot tell: offered folded, not hidden
     expect(f.filtered).toBe(true);
     const g = sentencesForMeaning(sents, gift, [gift, futures]);
-    expect(g.shown.map((s) => s.ko)).toEqual(['선물을 주다', '크리스마스 선물을 사야 해.', '선물이에요.', '선물']);
+    expect(g.shown.map((s) => s.ko)).toEqual(['선물을 주다', '크리스마스 선물을 사야 해.', '선물']);
+    expect(g.unsure.map((s) => s.ko)).toEqual(['선물이에요.']);   // English naming no meaning: folded, even for the commonest
   });
   it('keeps a sentence for its meaning when another (hanja-less Wiktionary) entry shares the word (CI: 선물 futures)', () => {
     const wikt = { ...gift, id: 5, source: 'wikt', hanja: undefined, gloss: 'gift; present; futures', data: { senses: [{ gloss: 'gift; present; futures' }] } } as Entry;

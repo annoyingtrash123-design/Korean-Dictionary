@@ -75,7 +75,9 @@ export function sentencesForMeaning(sents: Sentence[], me: Entry, homographs: En
     const hits = [...owned.entries()].filter(([, st]) => [...st].some((x) => ws.has(x))).map(([k]) => k);
     if (hits.includes(mine)) shown.push(s);
     else if (hits.length) hidden++;
-    else if (mine === main) shown.push(s);
+    // English that names none of the meanings: the spelling may be part of another word ("받을 수도 있어" under 수도);
+    // fold it for every meaning. Untranslated, untagged sentences go to the commonest meaning as before.
+    else if (mine === main && !s.en) shown.push(s);
     else unsure.push(s);
   }
   return { shown, unsure, hidden, filtered: true };
