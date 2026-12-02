@@ -33,6 +33,12 @@ test('English search finds 선물 先物 "futures" with an AI-labelled gloss (ph
   await expect(chip).toHaveAttribute('aria-label', 'English written by AI (reviewed)');
   // stdict's own Korean definition stays with it
   await expect(page.getByText('장래의 일정한 시기에 현품을 넘겨준다는 조건으로').first()).toBeVisible();
+  // its own reviewed AI example sentence (word_en_examples.tsv), both lines labelled AI
+  const ex = page.locator('.ex', { hasText: '원유 선물을' }).first();
+  await expect(ex).toBeVisible();
+  await expect(ex.locator('.ex-en')).toContainText('crude oil futures');
+  await expect(ex.locator('.chip-ai').first()).toBeVisible();
+  await ex.scrollIntoViewIfNeeded();
   await page.screenshot({ path: '../docs/screenshots/word-en-entry-phone.png' });
   await page.setViewportSize({ width: 1180, height: 820 });
   await page.waitForTimeout(400);

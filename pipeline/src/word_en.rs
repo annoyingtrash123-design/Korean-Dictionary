@@ -223,6 +223,20 @@ mod tests {
         assert_eq!((x["en_ai"].as_bool(), x["ko_ai"].as_bool()), (Some(true), Some(true)));
     }
 
+    /// The shipped examples file: every row is reviewed, belongs to a word_en meaning, and has Korean and English.
+    #[test]
+    fn builtin_examples_are_reviewed_and_attached_to_a_word() {
+        let words: std::collections::HashSet<String> = builtin().into_iter().map(|w| w.src_id).collect();
+        let exs = builtin_examples();
+        assert!(exs.len() >= 1000, "{}", exs.len());
+        for x in &exs {
+            assert!(x.review.starts_with("approved"), "{x:?}");
+            assert!(words.contains(&x.src_id), "no word_en row for {x:?}");
+            assert!(x.ko.chars().any(|c| ('\u{AC00}'..='\u{D7A3}').contains(&c)), "{x:?}");
+            assert!(!x.en.chars().any(|c| ('\u{AC00}'..='\u{D7A3}').contains(&c)), "Hangul in English: {x:?}");
+        }
+    }
+
     #[test]
     fn several_definitions_become_senses() {
         let w = WordEn { ko_def: "첫째 뜻. ‖ 둘째 뜻.".into(), ..parse(ROW).unwrap().remove(0) };
