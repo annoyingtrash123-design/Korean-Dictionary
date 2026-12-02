@@ -19,6 +19,7 @@ step "guard: e2e specs read row text with texts(), not allInnerTexts() (off-scre
 if grep -n "allInnerTexts" app/e2e/*.spec.ts; then echo "use texts(locator) from e2e/fixtures.ts: list rows use content-visibility:auto"; exit 1; fi
 step "guard: the Android app confirms each live-update bundle at start (else every update is rolled back)"
 grep -q "startLiveUpdate()" app/src/main.tsx && grep -q "notifyAppReady()" app/src/lib/live-update.ts || { echo "main.tsx must call startLiveUpdate() and it must call notifyAppReady()"; exit 1; }
+grep -q '"checksum"' .github/workflows/deploy.yml && grep -q "up.download(args" app/src/lib/live-update.ts || { echo "live update: deploy.yml must publish the bundle checksum and live-update.ts must pass it to download() (the updater refuses downloads without one)"; exit 1; }
 step "guard: scripts find the git dir with rev-parse (in a worktree .git is a file)"
 GITDIR_RE='(^|[^A-Za-z_-])\.git''/'
 if grep -nE "$GITDIR_RE" scripts/*.sh .githooks/* 2>/dev/null; then echo "use \$(git rev-parse --git-dir) instead"; exit 1; fi

@@ -10,7 +10,12 @@ import { showToast } from './toast';
  *  with the same native key (the Capacitor plugins and Android files it was built for); otherwise the app offers a
  *  new APK as before. A bundle that fails to start is rolled back by the plugin (it never confirmed notifyAppReady). */
 
-export interface RemoteBundle { version: string; native: string; url: string }
+export interface RemoteBundle { version: string; native: string; url: string; checksum?: string }
+
+/** What the plugin's download needs: it refuses a bundle without the zip's SHA-256 ("Checksum required"). */
+export function downloadArgs(r: RemoteBundle): { url: string; version: string; checksum: string } | null {
+  return r.url && r.version && r.checksum && /^[0-9a-f]{64}$/i.test(r.checksum) ? { url: r.url, version: r.version, checksum: r.checksum } : null;
+}
 export type LiveStatus = 'idle' | 'checking' | 'up-to-date' | 'downloading' | 'ready' | 'needs-apk' | 'offline' | 'error';
 
 export const live$ = createStore<{ status: LiveStatus; version?: string }>({ status: 'idle' });
@@ -70,7 +75,9 @@ async function run(announce: boolean): Promise<LiveStatus> {
     const { up } = await plugin();
     set('downloading', remote!.version);
     const have = (await up.list()).bundles.find((b) => b.version === remote!.version && b.status !== 'error');
-    const b = have ?? (await up.download({ url: remote!.url, version: remote!.version }));
+    const args = downloadArgs(remote!);
+    if (!have && !args) return set('error', remote!.version);   // a bundle.json from before checksums: nothing to install
+    const b = have ?? (await up.download(args!));
     await up.next({ id: b.id });
     set('ready', remote!.version);
     if (announce) showToast('App update downloaded: it takes effect the next time you open the app.');

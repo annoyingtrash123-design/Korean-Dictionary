@@ -209,9 +209,12 @@ jobs:
           mkdir -p dist/app
           zip_name="bundle-${GITHUB_SHA::12}.zip"
           (cd ../bundle-native && zip -qr "../app/dist/app/$zip_name" .)
-          printf '{"version":"%s","native":"%s","url":"https://%s.github.io/%s/app/%s"}\n' \
-            "$GITHUB_SHA" "$(node scripts/native-key.mjs)" "${GITHUB_REPOSITORY_OWNER}" "${{ github.event.repository.name }}" "$zip_name" \
+          # the updater refuses a download without the zip's SHA-256 (hex): "Checksum required"
+          sum=$(sha256sum "dist/app/$zip_name" | cut -d' ' -f1)
+          printf '{"version":"%s","native":"%s","url":"https://%s.github.io/%s/app/%s","checksum":"%s"}\n' \
+            "$GITHUB_SHA" "$(node scripts/native-key.mjs)" "${GITHUB_REPOSITORY_OWNER}" "${{ github.event.repository.name }}" "$zip_name" "$sum" \
             > dist/app/bundle.json
+          grep -q '"checksum":"[0-9a-f]\{64\}"' dist/app/bundle.json
           cat dist/app/bundle.json; ls -la dist/app
       - uses: actions/upload-pages-artifact@v3
         with:

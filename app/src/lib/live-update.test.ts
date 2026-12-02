@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { decide, plugin } from './live-update';
+import { decide, downloadArgs, plugin } from './live-update';
 
 // Like a real Capacitor plugin: a proxy that forwards every property, `then` included, to native code (which rejects).
 vi.mock('@capgo/capacitor-updater', () => ({
@@ -39,5 +39,15 @@ describe('new APK prompt', () => {
   it('old releases without a native key: any newer version counts; same version never', () => {
     expect(needsNewApk('v2', null, 'v1', 'n1')).toBe(true);
     expect(needsNewApk('v1', null, 'v1', 'n1')).toBe(false);
+  });
+});
+
+describe('download arguments', () => {
+  const sum = 'a'.repeat(64);
+  it('pass the checksum the plugin requires', () =>
+    expect(downloadArgs({ version: 'v2', native: 'n', url: 'https://x/app/b.zip', checksum: sum })).toEqual({ url: 'https://x/app/b.zip', version: 'v2', checksum: sum }));
+  it('refuse a bundle without a valid checksum (the plugin would reject it: "Checksum required")', () => {
+    expect(downloadArgs({ version: 'v2', native: 'n', url: 'https://x/app/b.zip' })).toBeNull();
+    expect(downloadArgs({ version: 'v2', native: 'n', url: 'https://x/app/b.zip', checksum: 'abc' })).toBeNull();
   });
 });
