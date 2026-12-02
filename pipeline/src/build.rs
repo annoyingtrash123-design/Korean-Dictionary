@@ -944,12 +944,19 @@ pub fn build_core(src: &Sources, ranker: &Ranker, out: &Path, version: &str, bui
             }
             let mut e = crate::word_en::to_entry(&w);
             n_ex += crate::word_en::attach_examples(&mut e, &w, &examples);
+            // the same reviewed sentences also join the Sents corpus (the Sents tab of 선물 先物 shows its futures sentence)
+            for x in e.data["senses"][0]["examples"].as_array().cloned().unwrap_or_default() {
+                let (ko, en) = (x["ko"].as_str().unwrap_or_default(), x["en"].as_str().unwrap_or_default());
+                conn.prepare_cached("INSERT INTO sentences(ko,en,source) SELECT ?1,?2,'hanppuri' WHERE NOT EXISTS (SELECT 1 FROM sentences WHERE ko = ?1)")?
+                    .execute(params![ko, en])?;
+            }
             let rank = ranker.rank(&Entry { source: "krdict", ..e.clone() });
             insert_entry(&conn, &e, rank, true, &mut c)?;
             added += 1;
         }
         log::info!("word English overlay (hanppuri, AI-written, reviewed): {added} entries added, {drafts} drafts left out, {absent} not in this stdict pack, {n_covered} already have English elsewhere (word_en_covered.tsv); {n_ex} example sentences (AI, reviewed)");
         fs::write(out.join("word_en_covered.tsv"), covered)?;
+        conn.execute_batch("INSERT INTO sentences_fts(sentences_fts) VALUES('rebuild')")?;
     }
 
     // grammar table

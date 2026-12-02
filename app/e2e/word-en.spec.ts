@@ -94,6 +94,10 @@ test('Sents for 선물 先物 (futures) leaves out the gift sentences', async ({
   await page.getByRole('tab', { name: 'Sents', exact: true }).click();
   await expect(page.locator('.sents-note')).toContainText('different word spelled the same way', { timeout: 20_000 });
   for (const t of await page.locator('.sents > ol .ex-en').allTextContents()) expect(t).not.toMatch(/present|gift/i);
+  // its own reviewed AI example (word_en_examples) is in the Sents list too, labelled AI
+  const own = page.locator('.sents > ol .ex', { hasText: '원유 선물을' });
+  await expect(own).toBeVisible();
+  await expect(own.locator('.chip-ai')).toHaveCount(2);
   await page.waitForTimeout(300);
   await page.screenshot({ path: '../docs/screenshots/sents-futures-phone.png' });
   await page.setViewportSize({ width: 1180, height: 820 });

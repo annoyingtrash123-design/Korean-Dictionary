@@ -131,8 +131,8 @@ export function CharsTab({ primary }: { primary: Entry }) {
   );
 }
 
-/** krdict's example sentences carry its reviewed AI English (pipeline example_en): labelled AI like on the entry. */
-const aiLabel = (s: Sentence) => ({ ...s, en_ai: s.source === 'krdict' && !!s.en });
+/** krdict's example sentences carry reviewed AI English (example_en); hanppuri's (word_en examples) are AI in both languages: labelled AI like on the entry. */
+const aiLabel = (s: Sentence) => ({ ...s, en_ai: (s.source === 'krdict' || s.source === 'hanppuri') && !!s.en, ko_ai: s.source === 'hanppuri' });
 
 /** Sentences of the corpus that contain the word. The corpus is searched by spelling, so for a spelling with several
  *  meanings (선물 膳物 present / 先物 futures) only the sentences whose English fits this meaning are shown
