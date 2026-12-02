@@ -154,7 +154,7 @@ ice cream	top3	아이스크림
 credit card	top3	신용 카드|신용카드
 gift shop	top3	선물 가게
 forward contract	top5	선물 계약|선물환
-futures	top10	선물	known	data gap: stdict 선물 (先物) has no English gloss; only 선물 거래 "futures transaction" mentions futures
+futures	top10	선물
 took	top10	가지다|잡다|타다|걸리다
 went	top10	가다
 children	top5	아이|어린이|아이들

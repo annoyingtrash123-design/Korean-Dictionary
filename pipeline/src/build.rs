@@ -268,7 +268,13 @@ pub fn gloss_items(e: &Entry) -> Vec<(String, bool)> {
             if t.chars().count() > 40 || out.iter().any(|(o, _)| *o == t) {
                 continue;
             }
-            out.push((t, is_first));
+            // a trailing qualifier ("futures (finance)") also answers the bare word: English search for "futures"
+            // must find 선물 先物 instead of falling back to the base form "future"
+            let bare = t.split(" (").next().unwrap_or("").trim().to_string();
+            out.push((t.clone(), is_first));
+            if t.ends_with(')') && bare.len() >= 2 && bare != t && !out.iter().any(|(o, _)| *o == bare) {
+                out.push((bare, is_first));
+            }
         }
     }
     out
@@ -1951,5 +1957,20 @@ mod opendict_en_tests {
         let mut e = entry("학교", json!([{ "ko_def": "다른 정의." }]));
         e.homonym = Some(2);
         assert_eq!(od.apply(&mut e), 0);
+    }
+}
+
+#[cfg(test)]
+mod gloss_item_tests {
+    use super::*;
+
+    #[test]
+    fn a_trailing_qualifier_also_indexes_the_bare_word() {
+        let e = crate::word_en::to_entry(&crate::word_en::WordEn {
+            headword: "선물".into(), hanja: "先物".into(), pos: "noun".into(), src_id: "1".into(),
+            en_gloss: "futures (finance); futures contract".into(), ko_def: "뜻.".into(), review: "approved".into(),
+        });
+        let items = gloss_items(&e);
+        assert_eq!(items, vec![("futures (finance)".to_string(), true), ("futures".to_string(), true), ("futures contract".to_string(), false)]);
     }
 }
