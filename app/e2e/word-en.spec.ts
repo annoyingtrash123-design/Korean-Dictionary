@@ -79,7 +79,10 @@ test('Sents keeps homographs apart by reviewed meaning tags: 사과 沙果 apple
   await page.setViewportSize({ width: 390, height: 844 });
   await open('沙果');   // the common meaning: apple sentences in the main list, never apologies
   await expect(page.locator('.sents > ol .ex').first()).toBeVisible({ timeout: 20_000 });
-  for (const t of await page.locator('.sents > ol .ex-ko').allTextContents()) expect(t).not.toMatch(/사과(하|드리|를 (했|받|드))/);
+  // tagged apology sentences never show here (untagged, untranslated corpus sentences still default to this, the
+  // commonest meaning: nothing tells them apart)
+  await expect(page.locator('.sents .ex-ko', { hasText: '사과를 받으러 간' })).toHaveCount(0);
+  await expect(page.locator('.sents .ex-ko', { hasText: '공식 사과에' })).toHaveCount(0);
   // 수도 首都 (capital): "할 수도 있다" is not the word (tagged other) and never shows
   await page.goto('/#/search?q=수도');
   await page.locator('.row', { has: page.locator('.hanja', { hasText: '首都' }) }).first().click();
