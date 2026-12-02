@@ -534,6 +534,8 @@ fn sentences_trigram_and_like_fallback() {
     assert_eq!(s[1].ko, "학교");
     assert_eq!(s[4].ko, "학교에 간다.");
     assert_eq!(sentences(&[&core], "학교", 2).unwrap().len(), 2);
+    // packs without the meaning-tag table: no tags, no error
+    assert!(sentence_meanings(&[&core, &st], "학교").unwrap().is_empty());
     // LIKE wildcards are literal
     assert!(sentences(&[&core], "%", 5).unwrap().is_empty());
     assert!(sentences(&[&core], "_", 5).unwrap().is_empty());

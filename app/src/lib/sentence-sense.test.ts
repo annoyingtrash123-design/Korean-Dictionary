@@ -40,6 +40,18 @@ describe('sentencesForMeaning', () => {
     expect(f.shown.map((s) => s.ko)).toContain(own.ko);
     expect(f.shown.some((s) => /gift|present/i.test(s.en ?? ''))).toBe(false);
   });
+  it('a reviewed tag decides: it places untranslated sentences and drops "other" (spelling inside another word)', () => {
+    const apple = { ...gift, id: 11, headword: '사과', hanja: '沙果砂果', gloss: 'apple', data: { senses: [{ gloss: 'apple' }] } } as Entry;
+    const sorry = { ...gift, id: 12, headword: '사과', hanja: '謝過', gloss: 'apology', rank: 200, data: { senses: [{ gloss: 'apology' }] } } as Entry;
+    const ss = [S('늦어서 사과를 드렸다.', null), S('사과를 깎았다.', null), S('사과나무 아래.', null), S('불사과?', null)];
+    const tags = new Map([['늦어서 사과를 드렸다.', '謝過'], ['사과를 깎았다.', '沙果砂果'], ['불사과?', 'other']]);
+    const r = sentencesForMeaning(ss, sorry, [apple, sorry], tags);
+    expect(r.shown.map((s) => s.ko)).toEqual(['늦어서 사과를 드렸다.']);
+    expect(r.unsure.map((s) => s.ko)).toEqual(['사과나무 아래.']);   // untagged and no English: still folded
+    const a = sentencesForMeaning(ss, apple, [apple, sorry], tags);
+    expect(a.shown.map((s) => s.ko)).toEqual(['사과를 깎았다.', '사과나무 아래.']);
+    expect(a.shown.some((s) => s.ko === '불사과?')).toBe(false);
+  });
   it('shows everything when the spelling has one meaning (several dictionaries, same hanja)', () => {
     const r = sentencesForMeaning(sents, gift, [gift, { ...gift, id: 9, source: 'kengdic' } as Entry]);
     expect(r).toEqual({ shown: sents, unsure: [], hidden: 0, filtered: false });

@@ -175,6 +175,8 @@ export const db = {
   chainCandidates: (starts: string[], used: string[], limit = 20) => call<GameWord[]>('chainCandidates', starts, used, limit),
   chainCheck: (word: string) => call<GameWord | null>('chainCheck', word),
   sentences: (text: string, limit: number) => call<Sentence[]>('sentences', text, limit),
+  /** Reviewed meaning tags of a homograph's sentences (empty for packs from before them). */
+  sentenceMeanings: (headword: string) => call<{ ko: string; meaning: string }[]>('sentenceMeanings', headword),
   /** The grammar reference table (cached until packs change). */
   grammarList: (): Promise<GrammarRow[]> => (grammarRows ??= call<GrammarRow[]>('grammarList').catch((e) => { grammarRows = undefined; throw e; })),
   /** Reviewed mini-lessons of a grammar entry (empty: none, or a pack from before lessons). */

@@ -32,6 +32,8 @@ export function createEngine(): Engine {
     wordsWithHanja: (ch, limit, offset) => e().wordsWithHanja(ch, limit, offset),
     similarWords: (source, id, limit) => e().similarWords(source, id, limit),
     sentences: (text, limit) => e().sentences(text, limit),
+    // a wasm build from before the tags has no sentenceMeanings: no tags then
+    sentenceMeanings: (hw) => ((e() as unknown as { sentenceMeanings?: (h: string) => Promise<{ ko: string; meaning: string }[]> }).sentenceMeanings?.(hw) ?? Promise.resolve([])),
     grammarList: () => e().grammarList(),
     grammarLessons: (source, id) => e().grammarLessons(source, id),
     seongeoZh: (hanja) => e().seongeoZh(hanja),

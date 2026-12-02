@@ -137,6 +137,7 @@ export interface Engine {
   /** Other words whose first English gloss is one of this entry's first two gloss items. */
   similarWords(source: string, id: number, limit: number): Promise<ResultRow[]>;
   sentences(text: string, limit: number): Promise<{ ko: string; en: string | null; source: string | null }[]>;
+  sentenceMeanings(headword: string): Promise<{ ko: string; meaning: string }[]>;
   grammarList(): Promise<GrammarRow[]>;
   grammarLessons(source: string, id: number): Promise<GrammarLessonRow[]>;
   seongeoZh(hanja: string): Promise<SeongeoZh | null>;

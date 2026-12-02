@@ -75,6 +75,7 @@ const methods: Record<string, (...a: any[]) => Promise<unknown>> = {
   async wordsWithHanja(ch: string, l: number, o: number) { await ready; return engine.wordsWithHanja(ch, l, o); },
   async similarWords(s: string, id: number, l: number) { await ready; return engine.similarWords(s, id, l); },
   async sentences(t: string, l: number) { await ready; return engine.sentences(t, l); },
+  async sentenceMeanings(hw: string) { await ready; return engine.sentenceMeanings(hw); },
   async grammarList() { await ready; return engine.grammarList(); },
   async grammarLessons(source: string, id: number) { await ready; return engine.grammarLessons(source, id); },
   async seongeoZh(hanja: string) { await ready; return engine.seongeoZh(hanja); },

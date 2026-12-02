@@ -20,6 +20,8 @@ pub struct Caps {
     pub hanja_chars: bool,
     pub sentences: bool,
     pub sentences_fts: bool,
+    /// `sentence_meanings(headword, meaning, ko)`: reviewed meaning tags for homograph sentences (Sents tab).
+    pub sentence_meanings: bool,
     pub grammar: bool,
     /// `entries_fts` has the short-gloss `head` column (weighted higher).
     pub fts_head: bool,
@@ -130,6 +132,7 @@ impl PackDb {
             hanja_chars: names.contains("hanja_chars"),
             sentences: names.contains("sentences"),
             sentences_fts: names.contains("sentences_fts"),
+            sentence_meanings: names.contains("sentence_meanings"),
             grammar: names.contains("grammar"),
             fts_head: names.contains("entries_fts")
                 && conn
@@ -244,6 +247,12 @@ pub struct Entry {
     pub kind: String,
     pub gloss: Option<String>,
     pub data: serde_json::Value,
+}
+
+#[derive(Debug, Clone, Serialize, PartialEq)]
+pub struct SentenceMeaning {
+    pub ko: String,
+    pub meaning: String,
 }
 
 #[derive(Debug, Clone, Serialize, PartialEq)]
@@ -1680,6 +1689,18 @@ pub fn sentences(packs: &[&PackDb], text: &str, limit: usize) -> Result<Vec<Sent
     // short sentences; then the shortest
     out.sort_by_key(|s| (s.en.is_none(), s.source != "hanppuri", s.ko.chars().count()));
     out.truncate(limit);
+    Ok(out)
+}
+
+/// Reviewed meaning tags of `headword`'s sentences: (sentence, meaning), meaning = the hanja of that meaning,
+/// "native", or "other" (the spelling is only part of another word there). Empty for packs without the table.
+pub fn sentence_meanings(packs: &[&PackDb], headword: &str) -> Result<Vec<SentenceMeaning>> {
+    let mut out = Vec::new();
+    for p in packs.iter().filter(|p| p.caps.sentence_meanings) {
+        for r in p.conn.query("SELECT ko, meaning FROM sentence_meanings WHERE headword = ?1", &[headword.into()])? {
+            out.push(SentenceMeaning { ko: r.string(0), meaning: r.string(1) });
+        }
+    }
     Ok(out)
 }
 

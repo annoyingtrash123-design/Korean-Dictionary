@@ -24,6 +24,7 @@ pub mod opendict;
 pub mod pack;
 pub mod provenance;
 pub mod schema;
+pub mod sentence_meanings;
 pub mod seongeo_zh;
 pub mod study_idioms;
 pub mod stdict;

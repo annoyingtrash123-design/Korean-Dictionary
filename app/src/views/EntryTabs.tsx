@@ -141,8 +141,8 @@ export function SentsTab({ primary }: { primary: Entry }) {
   const headword = primary.headword;
   const k = `${headword}|${primary.source}:${primary.id}`;
   const r = useAsync(async () => {
-    const [all, homs] = await Promise.all([db.sentences(stemOf(headword), 200), db.getEntriesByHeadword(headword).catch(() => [] as Entry[])]);
-    const res = sentencesForMeaning(all, primary, homs);
+    const [all, homs, tagRows] = await Promise.all([db.sentences(stemOf(headword), 200), db.getEntriesByHeadword(headword).catch(() => [] as Entry[]), db.sentenceMeanings(headword).catch(() => [])]);
+    const res = sentencesForMeaning(all, primary, homs, new Map(tagRows.map((t) => [t.ko, t.meaning] as const)));
     const v = { ...res, shown: res.shown.slice(0, 20), more: all.length >= 200 };
     sentsCache.set(k, v);
     return v;
@@ -150,7 +150,7 @@ export function SentsTab({ primary }: { primary: Entry }) {
   if (r.loading && !r.data) return <p class="muted pad">Loading…</p>;
   const d = r.data;
   const note = d?.filtered && d.hidden > 0
-    ? <p class="muted small pad sents-note">{d.hidden} sentence{d.hidden === 1 ? '' : 's'} with “{headword}” left out: {d.hidden === 1 ? 'its' : 'their'} English shows a different word spelled the same way.</p>
+    ? <p class="muted small pad sents-note">{d.hidden} sentence{d.hidden === 1 ? '' : 's'} with “{headword}” left out: {d.hidden === 1 ? 'it uses' : 'they use'} a different word spelled the same way.</p>
     : null;
   const unsure = d?.unsure.length
     ? <details class="sents-unsure"><summary class="muted small">{d.unsure.length}{d.more ? '+' : ''} more sentence{d.unsure.length === 1 ? '' : 's'} with “{headword}”: could be another meaning</summary><ExampleList items={d.unsure.slice(0, 20).map(aiLabel)} /></details>

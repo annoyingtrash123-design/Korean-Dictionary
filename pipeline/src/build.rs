@@ -872,6 +872,16 @@ pub fn build_core(src: &Sources, ranker: &Ranker, out: &Path, version: &str, bui
         }
     }
     log::info!("sentences: {n_tat} tatoeba, {n_wikt_s} wikt, {n_krdict_s} krdict");
+    // which meaning of a homograph each tagged sentence uses (reviewed AI tags; the Sents tab reads them)
+    {
+        conn.execute_batch(crate::sentence_meanings::DDL)?;
+        let mut n = 0usize;
+        for t in crate::sentence_meanings::builtin().into_iter().filter(|t| t.review.starts_with("approved")) {
+            conn.prepare_cached("INSERT INTO sentence_meanings(headword, meaning, ko) VALUES(?,?,?)")?.execute(params![t.headword, t.meaning, t.ko])?;
+            n += 1;
+        }
+        log::info!("sentence meanings (AI-tagged, reviewed): {n}");
+    }
     conn.execute_batch("INSERT INTO sentences_fts(sentences_fts) VALUES('rebuild')")?;
 
     // grammar patterns krdict lacks (reviewed overlay, source 'hanppuri'); retired once krdict has the row

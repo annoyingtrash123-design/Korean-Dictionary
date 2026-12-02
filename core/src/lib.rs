@@ -248,6 +248,12 @@ mod wasm_api {
             self.with_store(|s| to_js(&search::sentences(&s.all(), &text, limit as usize).map_err(js_err)?))
         }
 
+        /// Reviewed meaning tags of a headword's sentences (Sents tab, homographs): [{ko, meaning}].
+        #[wasm_bindgen(js_name = sentenceMeanings)]
+        pub async fn sentence_meanings(&self, headword: String) -> Result<JsValue, JsError> {
+            self.with_store(|s| to_js(&search::sentence_meanings(&s.all(), &headword).map_err(js_err)?))
+        }
+
         #[wasm_bindgen(js_name = grammarList)]
         pub async fn grammar_list(&self) -> Result<JsValue, JsError> {
             self.with_store(|s| to_js(&search::grammar_list(&s.all()).map_err(js_err)?))

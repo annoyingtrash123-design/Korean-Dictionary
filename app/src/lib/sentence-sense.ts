@@ -45,7 +45,9 @@ export function meaningKey(e: Entry): string {
  *  fit another meaning instead. */
 export interface SenseSentences { shown: Sentence[]; unsure: Sentence[]; hidden: number; filtered: boolean }
 
-export function sentencesForMeaning(sents: Sentence[], me: Entry, homographs: Entry[]): SenseSentences {
+/** `tags`: reviewed meaning tags of this spelling's sentences (sentence → hanja of the meaning, "native", or "other" =
+ *  the spelling is only part of another word there). A tag decides; English matching places the untagged rest. */
+export function sentencesForMeaning(sents: Sentence[], me: Entry, homographs: Entry[], tags: Map<string, string> = new Map()): SenseSentences {
   const groups = new Map<string, { stems: Set<string>; rank: number }>();
   for (const e of [me, ...homographs]) {
     if (e.headword !== me.headword) continue;
@@ -56,6 +58,9 @@ export function sentencesForMeaning(sents: Sentence[], me: Entry, homographs: En
     groups.set(k, g);
   }
   const mine = meaningKey(me);
+  const mineTag = meaningKey(me) || 'native';
+  // "other": the spelling is only part of another word in that sentence; it belongs to no meaning of this headword
+  sents = sents.filter((s) => tags.get(s.ko) !== 'other');
   if (groups.size < 2) return { shown: sents, unsure: [], hidden: 0, filtered: false };
   // a sentence belongs to every meaning whose English it uses (a stem two meanings share, e.g. a hanja-less Wiktionary
   // 선물 that also lists "futures", counts for both: dropping shared stems hid 先物's own futures sentence)
@@ -64,6 +69,8 @@ export function sentencesForMeaning(sents: Sentence[], me: Entry, homographs: En
   const shown: Sentence[] = [], unsure: Sentence[] = [];
   let hidden = 0;
   for (const s of sents) {
+    const tag = tags.get(s.ko);
+    if (tag) { if (tag === mineTag) shown.push(s); else hidden++; continue; }
     const ws = new Set(words(s.en ?? '').map(stem));
     const hits = [...owned.entries()].filter(([, st]) => [...st].some((x) => ws.has(x))).map(([k]) => k);
     if (hits.includes(mine)) shown.push(s);

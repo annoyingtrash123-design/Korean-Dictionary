@@ -52,7 +52,7 @@ test('English search finds 선물 先物 "futures" with an AI-labelled gloss (ph
  *  (the owner's report: 선물 先物 "futures" listed the 선물 膳物 "present" sentences; the matching by English is unit-
  *  tested in lib/sentence-sense.test.ts). 사과: 沙果 apple is the common meaning and shows the sentences; 謝過 apology
  *  shows only those whose English fits, and folds the ones it cannot place under "could be another meaning". */
-test('Sents keeps homographs apart: 사과 沙果 apple vs 謝過 apology (phone + iPad)', async ({ page }) => {
+test('Sents keeps homographs apart by reviewed meaning tags: 사과 沙果 apple vs 謝過 apology, 수도 (phone + iPad)', async ({ page }) => {
   test.setTimeout(300_000);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
@@ -64,13 +64,15 @@ test('Sents keeps homographs apart: 사과 沙果 apple vs 謝過 apology (phone
     await page.getByRole('tab', { name: 'Sents', exact: true }).click();
   };
   await open('謝過');
-  const fold = page.locator('.sents-unsure > summary');
-  await expect(fold).toContainText('could be another meaning', { timeout: 20_000 });
-  for (const t of await page.locator('.sents > .ex-list .ex-en, .sents > ol .ex-en').allTextContents()) expect(t).not.toMatch(/apple/i);
+  // reviewed meaning tags (sentence_meanings.tsv) place the untranslated krdict sentences: apologies, never apples
+  const main = page.locator('.sents > ol .ex-ko');
+  await expect(main.first()).toBeVisible({ timeout: 20_000 });
+  const ko = await main.allTextContents();
+  expect(ko.length).toBeGreaterThanOrEqual(5);
+  expect(ko.some((t) => /사과(를|하|드)/.test(t))).toBe(true);
+  for (const t of ko) expect(t).not.toMatch(/사과(를 깎|나무|즙|밭|잼)/);
   await page.waitForTimeout(300);
   await page.screenshot({ path: '../docs/screenshots/sents-homograph-phone.png' });
-  await fold.click();
-  await expect(page.locator('.sents-unsure .ex').first()).toBeVisible();
   await page.setViewportSize({ width: 1180, height: 820 });
   await page.waitForTimeout(400);
   await page.screenshot({ path: '../docs/screenshots/sents-homograph-ipad.png' });
@@ -78,6 +80,12 @@ test('Sents keeps homographs apart: 사과 沙果 apple vs 謝過 apology (phone
   await open('沙果');   // the common meaning: its sentences straight away, nothing folded
   await expect(page.locator('.sents .ex').first()).toBeVisible({ timeout: 20_000 });
   await expect(page.locator('.sents-unsure')).toHaveCount(0);
+  // 수도 首都 (capital): "할 수도 있다" is not the word (tagged other) and never shows
+  await page.goto('/#/search?q=수도');
+  await page.locator('.row', { has: page.locator('.hanja', { hasText: '首都' }) }).first().click();
+  await page.getByRole('tab', { name: 'Sents', exact: true }).click();
+  await expect(page.locator('.sents .ex').first()).toBeVisible({ timeout: 20_000 });
+  for (const t of await page.locator('.sents .ex-ko').allTextContents()) expect(t).not.toMatch(/[을를ㄹ] 수도/);
 });
 
 /** The owner's report: 선물 先物 "futures" listed the 선물 膳物 "present" sentences. With krdict's example sentences
