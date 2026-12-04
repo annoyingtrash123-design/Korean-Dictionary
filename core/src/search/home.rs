@@ -341,12 +341,19 @@ fn has_placeholder(hw: &str) -> bool {
     hw.contains(['∼', '~', '…', '～'])
 }
 
-/// The entry has a full example sentence (not only phrases or dialogues).
+/// The entry has an example fit for a card: a full sentence (an example without a type is one), or a dialogue that
+/// has English (krdict gives most 속담 only dialogues: 호랑이도 제 말 하면 온다, 등잔 밑이 어둡다…). Phrases do not count.
 fn has_sentence(data: &str) -> bool {
     let v: serde_json::Value = serde_json::from_str(data).unwrap_or_default();
     v.get("senses").and_then(|s| s.as_array()).into_iter().flatten().any(|s| {
         s.get("examples").and_then(|e| e.as_array()).into_iter().flatten().any(|ex| {
-            ex.get("type").and_then(|t| t.as_str()) == Some("sentence") && ex.get("ko").and_then(|k| k.as_str()).is_some_and(|k| !k.trim().is_empty())
+            let ko = ex.get("ko").and_then(|k| k.as_str()).is_some_and(|k| !k.trim().is_empty());
+            let en = ex.get("en").and_then(|k| k.as_str()).is_some_and(|k| !k.trim().is_empty());
+            ko && match ex.get("type").and_then(|t| t.as_str()) {
+                None | Some("sentence") => true,
+                Some("dialogue") => en,
+                _ => false,
+            }
         })
     })
 }
@@ -358,8 +365,7 @@ pub fn idiom_home_ok(headword: &str, data: &str) -> bool {
     !has_placeholder(headword) && has_sentence(data)
 }
 
-/// Entries fit for an idiom card: an English gloss, a full example sentence (a dialogue does not
-/// count) and a fixed expression (no ∼ slot). Rows are (id, headword, data, kind); ids stay in row order.
+/// Entries fit for an idiom card: an English gloss, a full example sentence or a translated dialogue and a fixed expression (no ∼ slot). Rows are (id, headword, data, kind); ids stay in row order.
 fn eligible(rows: &[crate::sql::Row]) -> Vec<(i64, String)> {
     let mut out: Vec<(i64, String)> = Vec::new();
     for r in rows {
@@ -620,6 +626,15 @@ mod tests {
         assert_eq!(r, vec![("synonym".into(), "가".into()), ("antonym".into(), "나".into()), ("derived".into(), "다".into())]);
         assert!(related_of("{}").is_empty());
         assert_eq!(ko_def_of(r#"{"senses":[{},{"ko_def":"뜻."}]}"#).as_deref(), Some("뜻."));
+    }
+
+    #[test]
+    fn a_translated_dialogue_makes_a_proverb_card_eligible() {
+        let d = |ex: &str| format!(r#"{{"senses":[{{"examples":[{ex}]}}]}}"#);
+        assert!(idiom_home_ok("등잔 밑이 어둡다", &d(r#"{"ko":"가: 어디 있지?\n나: 네 옆에.","en":"A: Where is it?\nB: Right by you.","type":"dialogue"}"#)));
+        assert!(!idiom_home_ok("등잔 밑이 어둡다", &d(r#"{"ko":"가: 어디 있지?\n나: 네 옆에.","type":"dialogue"}"#)), "untranslated dialogue");
+        assert!(idiom_home_ok("호랑이도 제 말 하면 온다", &d(r#"{"ko":"때마침 지수가 찾아왔다."}"#)), "an example without a type is a sentence");
+        assert!(!idiom_home_ok("등잔 밑이 어둡다", &d(r#"{"ko":"등잔 밑","type":"phrase"}"#)));
     }
 
     #[test]
