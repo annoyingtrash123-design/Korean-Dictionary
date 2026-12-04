@@ -174,5 +174,24 @@ pub fn add_items_with(core: &Path, stdict: Option<&Path>, opendict: Option<&Path
     }
     conn.execute_batch("COMMIT")?;
     crate::home_ok::mark_study(&conn)?;
+    home_card_gate(&conn)?;
     Ok(stats)
+}
+
+/// The Home proverb and 성어 cards draw from `sokdam_all` and `seongeo_learner`: on a full build (hundreds of rows)
+/// nearly every core item must be fit for a card (an example sentence or a translated dialogue). In 2026-12, 417 of
+/// 655 proverbs silently missed the card for want of translated examples; this keeps that from coming back.
+fn home_card_gate(conn: &Connection) -> Result<()> {
+    for list in ["sokdam_all", "seongeo_learner"] {
+        let (n, ok): (i64, i64) = conn.query_row(
+            "SELECT COUNT(*), COALESCE(SUM(home_ok), 0) FROM study_item WHERE list = ?1 AND pack = 'core' AND entry_id IS NOT NULL",
+            [list],
+            |r| Ok((r.get(0)?, r.get(1)?)),
+        )?;
+        log::info!("home cards: {list}: {ok} of {n} core items eligible");
+        if n >= 200 && ok * 100 < n * 98 {
+            anyhow::bail!("home cards: only {ok} of {n} {list} items can be a Home card: translate their examples (data/example_en_idioms.tsv) or check the eligibility rule");
+        }
+    }
+    Ok(())
 }

@@ -92,7 +92,9 @@ fn rows_are_well_formed_and_unique() {
     let mut seen = std::collections::HashSet::new();
     let mut bad = Vec::new();
     for r in &rs {
-        if !seen.insert(r.key) {
+        // krdict gives a family of expressions one id (한 귀로 흘리다, 한 입 건너 두 입… are all 73278): the example's
+        // Korean is part of the key
+        if !seen.insert((r.key, r.ko)) {
             bad.push(format!("line {}: duplicate key {:?}", r.line, r.key));
         }
         if r.en.trim().is_empty() || r.ko.trim().is_empty() {
@@ -131,7 +133,9 @@ fn he_and_she_pronouns_are_kept() {
     for r in rows() {
         let ws = words(r.en);
         let any = |set: &[&str]| ws.iter().any(|w| set.contains(&w.as_str()));
-        if ["그는", "그가", "그의", "그를", "그에게", "그와", "그도", "그한테"].iter().any(|p| ko_word(r.ko, &p[..3]) && r.ko.contains(p)) && !any(HE) {
+        // the pronoun form itself must start a word: "개그를" (gag) after a demonstrative "그 개그맨" is not 그를
+        let starts_word = |p: &str| r.ko.match_indices(p).any(|(i, _)| i == 0 || r.ko[..i].ends_with([' ', '\n', '‘', '“', '"', '(']));
+        if ["그는", "그가", "그의", "그를", "그에게", "그와", "그도", "그한테"].iter().any(|p| starts_word(p)) && !any(HE) {
             bad.push(format!("line {}: 그 (he) without he/him/his: {} | {}", r.line, r.ko, r.en));
         }
         if r.ko.contains("그녀") && !any(SHE) {
@@ -212,20 +216,23 @@ fn the_checks_catch_known_mistakes() {
     assert!(!ws.iter().any(|w| HE.contains(&w.as_str())));
     assert!(ko_word("그는 지갑 속에 있는 돈을 헤아려 보았다.", "그"));
     assert!(!ko_word("그때 비가 왔다.", "그"));
+    // a demonstrative 그 does not make 그를 out of 개그를
+    let r = "그 개그맨은 개그를 많이 한다.";
+    assert!(!["그는", "그를"].iter().any(|p| r.match_indices(p).any(|(i, _)| i == 0 || r[..i].ends_with(' '))));
 }
 
 /// The staging file: a review column that is `draft` or `approved...`, keys that do not collide with the reviewed
 /// file, and a dialogue whose English has the same turns (the same number of `\n`) as the Korean.
 #[test]
 fn staging_rows_are_drafts_or_approved_and_keep_dialogue_turns() {
-    let main: std::collections::HashSet<_> = rows_of(TSV, 5).iter().map(|r| r.key).collect();
+    let main: std::collections::HashSet<_> = rows_of(TSV, 5).iter().map(|r| (r.key, r.ko)).collect();
     let mut bad = Vec::new();
     for (n, l) in STAGING.lines().enumerate().filter(|(_, l)| !l.is_empty() && !l.starts_with('#')) {
         let f: Vec<&str> = l.split('\t').collect();
         if !(f[5] == "draft" || f[5].starts_with("approved")) {
             bad.push(format!("line {}: review {:?} (draft | approved...)", n + 1, f[5]));
         }
-        if main.contains(&(f[0], f[1], f[2])) {
+        if main.contains(&((f[0], f[1], f[2]), f[3])) {
             bad.push(format!("line {}: key {:?} is in example_en.tsv already", n + 1, (f[0], f[1], f[2])));
         }
         if f[3].matches("\\n").count() != f[4].matches("\\n").count() {
