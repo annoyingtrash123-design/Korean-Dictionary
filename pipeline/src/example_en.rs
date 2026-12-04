@@ -17,7 +17,9 @@ pub fn unescape(s: &str) -> String {
     s.replace("\\n", "\n")
 }
 
-pub struct ExampleEn(HashMap<(String, usize, usize), (String, String)>);
+/// Rows by (krdict entry id, sense, example). krdict gives a whole family of expressions one id (한 귀로 흘리다, 한 입
+/// 건너 두 입… are all 73278), so a key can hold several rows; the one whose Korean matches the example applies.
+pub struct ExampleEn(HashMap<(String, usize, usize), Vec<(String, String)>>);
 
 impl ExampleEn {
     /// Rows of five columns (reviewed), or six with a review column that must start with `approved`.
@@ -31,7 +33,7 @@ impl ExampleEn {
                 _ => continue,
             };
             if let (Ok(s), Ok(x)) = (sense.parse(), ex.parse()) {
-                m.insert((id.to_string(), s, x), (unescape(ko), unescape(en)));
+                m.entry((id.to_string(), s, x)).or_insert_with(Vec::new).push((unescape(ko), unescape(en)));
             }
         }
         ExampleEn(m)
@@ -40,12 +42,14 @@ impl ExampleEn {
     /// The reviewed overlay plus the approved rows of the idiom staging file.
     pub fn builtin() -> ExampleEn {
         let mut t = Self::parse(include_str!("../data/example_en.tsv"));
-        t.0.extend(Self::parse(include_str!("../data/example_en_idioms.tsv")).0);
+        for (k, v) in Self::parse(include_str!("../data/example_en_idioms.tsv")).0 {
+            t.0.entry(k).or_default().extend(v);
+        }
         t
     }
 
     pub fn len(&self) -> usize {
-        self.0.len()
+        self.0.values().map(Vec::len).sum()
     }
 
     pub fn is_empty(&self) -> bool {
@@ -62,8 +66,10 @@ impl ExampleEn {
         for (si, s) in senses.iter_mut().enumerate() {
             let Some(exs) = s.get_mut("examples").and_then(Value::as_array_mut) else { continue };
             for (xi, x) in exs.iter_mut().enumerate() {
-                let Some((ko, en)) = self.0.get(&(e.ext_id.clone(), si, xi)) else { continue };
-                if x.get("ko").and_then(Value::as_str) == Some(ko.as_str()) && x.get("en").is_none() {
+                let Some(rows) = self.0.get(&(e.ext_id.clone(), si, xi)) else { continue };
+                let here = x.get("ko").and_then(Value::as_str).unwrap_or_default().to_string();
+                let Some((_, en)) = rows.iter().find(|(ko, _)| *ko == here) else { continue };
+                if x.get("en").is_none() {
                     x["en"] = Value::String(en.clone());
                     x["en_ai"] = Value::Bool(true);
                     n += 1;
@@ -78,6 +84,19 @@ impl ExampleEn {
 mod tests {
     use super::*;
     use serde_json::json;
+
+    #[test]
+    fn expressions_sharing_a_krdict_id_each_get_their_english() {
+        // 한 귀로 듣고 한 귀로 흘린다 and 한 입 건너 두 입 are both krdict 73278: the same (id, sense, example) key
+        let t = ExampleEn::parse("73278\t0\t0\t귀 문장.\tEar sentence.\n73278\t0\t0\t입 문장.\tMouth sentence.\n");
+        assert_eq!(t.len(), 2);
+        let mk = |ko: &str| Entry { source: "krdict", ext_id: "73278".into(), data: json!({"senses": [{"examples": [{"ko": ko}]}]}), ..Default::default() };
+        for (ko, en) in [("귀 문장.", "Ear sentence."), ("입 문장.", "Mouth sentence.")] {
+            let mut e = mk(ko);
+            assert_eq!(t.apply(&mut e), 1, "{ko}");
+            assert_eq!(e.data["senses"][0]["examples"][0]["en"], en);
+        }
+    }
 
     #[test]
     fn staging_rows_ship_only_when_approved_and_dialogues_keep_their_turns() {
