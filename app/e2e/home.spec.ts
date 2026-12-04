@@ -104,6 +104,8 @@ test('home: one framed card per page, six tabs, search bar only on the Search ta
     const sg = page.locator('.today-card[data-kind=seongeo]');
     await expect(sg).toBeInViewport({ ratio: 0.9 });
     expect([...(await sg.locator('.card-hw .hangul').innerText()).trim()]).toHaveLength(4);
+    // and its four hanja under the headword (like a word card)
+    expect([...(await sg.locator('.card-sub .hanja').first().innerText()).trim()]).toHaveLength(4);
     await expect(sg.locator('.entry-inline .sense').first()).toBeVisible();
     await page.waitForTimeout(400);
     await shot(page, 'home-phone-seongeo');

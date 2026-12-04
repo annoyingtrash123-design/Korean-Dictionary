@@ -94,6 +94,7 @@ for (const vp of [{ n: 'phone', w: 390, h: 844 }, { n: 'ipad', w: 1180, h: 820 }
     const row = rows(page).filter({ has: page.locator('.hw', { hasText: /^설상가상$/ }) });
     await expect(row).toBeVisible();
     await expect(row.locator('.row-gloss')).toContainText('misfortune on top of misfortunes');
+    await expect(row.locator('.hanja')).toHaveText('雪上加霜');   // 성어 rows show their hanja, like word rows
     await row.locator('a.row').click();
     await expect(page).toHaveURL(/#\/entry\/krdict\/\d+/);
     await expect(page.locator('h1').filter({ hasText: '설상가상' }).first()).toBeVisible();

@@ -32,6 +32,8 @@ pub struct StudyIdiom {
     pub pack: String,
     /// The entry, when its pack is installed.
     pub entry: Option<HomeEntryRef>,
+    /// Hanja of a 성어 as its entry has them (none for a 속담, or when the entry's pack is not installed).
+    pub hanja: Option<String>,
 }
 
 fn study_pack<'a>(packs: &[&'a PackDb]) -> Option<&'a PackDb> {
@@ -50,7 +52,7 @@ pub fn idiom_lists(packs: &[&PackDb]) -> Result<Vec<StudyIdiomList>> {
 pub fn study_idioms(packs: &[&PackDb], list: &str, limit: usize, offset: usize) -> Result<Vec<StudyIdiom>> {
     let Some(p) = study_pack(packs) else { return Ok(vec![]) };
     let rows = p.conn.query(
-        "SELECT s.rank, s.kind, s.title, s.gloss, s.pack, s.ext_id, s.hw_norm, e.source, e.id, e.homonym, e.pos, s.headword \
+        "SELECT s.rank, s.kind, s.title, s.gloss, s.pack, s.ext_id, s.hw_norm, e.source, e.id, e.homonym, e.pos, s.headword, e.hanja \
          FROM study_item s LEFT JOIN entries e ON e.id = s.entry_id AND s.pack = 'core' \
          WHERE s.list = ?1 ORDER BY s.rank LIMIT ?2 OFFSET ?3",
         &[list.into(), limit.into(), offset.into()],
@@ -59,20 +61,22 @@ pub fn study_idioms(packs: &[&PackDb], list: &str, limit: usize, offset: usize) 
     for r in &rows {
         let pack = r.string(4);
         let mut entry = r.int(8).map(|id| HomeEntryRef { source: r.string(7), id, homonym: r.int(9), pos: r.text(10) });
+        let mut hanja = r.text(12);
         if entry.is_none() && pack != "core" {
             // the entry is in an optional pack: found by headword key + the dictionary's own id (None when not installed)
             if let Some(other) = packs.iter().copied().find(|q| q.id == pack && !q.caps.texts) {
                 let found = other
                     .conn
                     .query(
-                        "SELECT id, homonym, pos FROM entries WHERE hw_norm = ?1 AND ext_id = ?2 AND source = ?3 ORDER BY rank LIMIT 1",
+                        "SELECT id, homonym, pos, hanja FROM entries WHERE hw_norm = ?1 AND ext_id = ?2 AND source = ?3 ORDER BY rank LIMIT 1",
                         &[r.string(6).as_str().into(), r.string(5).as_str().into(), Val::from(pack.as_str())],
                     )
                     .unwrap_or_default();
                 entry = found.first().and_then(|f| f.int(0).map(|id| HomeEntryRef { source: pack.clone(), id, homonym: f.int(1), pos: f.text(2) }));
+                hanja = found.first().and_then(|f| f.text(3));
             }
         }
-        out.push(StudyIdiom { rank: r.int(0).unwrap_or(0), kind: r.string(1), title: r.string(2), headword: r.string(11), gloss: r.string(3), pack, entry });
+        out.push(StudyIdiom { rank: r.int(0).unwrap_or(0), kind: r.string(1), title: r.string(2), headword: r.string(11), gloss: r.string(3), pack, entry, hanja: hanja.filter(|h| !h.trim().is_empty()) });
     }
     Ok(out)
 }

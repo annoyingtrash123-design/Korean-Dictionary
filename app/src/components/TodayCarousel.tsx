@@ -37,8 +37,8 @@ function pageSpecs(h: HomeData): PageSpec[] {
     out.push({
       key: `i${i.id}`, kind: i.kind,
       label: <><span class="card-kind-en">{en}</span> <span class="card-kind-ko" lang="ko">{ko}</span></>,
-      save: { kind: 'entry', source: i.source, headword: i.headword, homonym: i.homonym, pos: i.pos ?? i.kind, gloss: i.gloss },
-      title: i.headword, gloss: i.gloss, entry: { source: i.source, id: i.id, hw: i.headword }, path: entryPath(i.source, i.id, i.headword),
+      save: { kind: 'entry', source: i.source, headword: i.headword, homonym: i.homonym, pos: i.pos ?? i.kind, hanja: i.hanja ?? null, gloss: i.gloss },
+      title: i.headword, hanja: i.hanja, gloss: i.gloss, entry: { source: i.source, id: i.id, hw: i.headword }, path: entryPath(i.source, i.id, i.headword),
     });
   }
   for (const w of h.words) {

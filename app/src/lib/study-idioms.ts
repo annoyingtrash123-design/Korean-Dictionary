@@ -37,8 +37,8 @@ export function idiomSummaries(lists: StudyIdiomList[] | undefined): ListSummary
 export function idiomRow(x: StudyIdiom): ListRow {
   const e = x.entry;
   return {
-    key: `${x.kind}:${x.pack}:${x.headword}`, title: x.title, hanja: null, pos: null, level: null, gloss: x.gloss, tag: KIND_LABEL[x.kind],
+    key: `${x.kind}:${x.pack}:${x.headword}`, title: x.title, hanja: x.hanja ?? null, pos: null, level: null, gloss: x.gloss, tag: KIND_LABEL[x.kind],
     path: e ? entryPath(e.source, e.id, x.headword) : wordPath(x.title),
-    item: { kind: 'entry', source: e?.source ?? (x.pack === 'core' ? 'krdict' : x.pack), headword: x.headword, homonym: e?.homonym ?? null, pos: e?.pos ?? null, hanja: null, gloss: x.gloss },
+    item: { kind: 'entry', source: e?.source ?? (x.pack === 'core' ? 'krdict' : x.pack), headword: x.headword, homonym: e?.homonym ?? null, pos: e?.pos ?? null, hanja: x.hanja ?? null, gloss: x.gloss },
   };
 }

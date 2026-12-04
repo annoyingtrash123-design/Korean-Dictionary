@@ -86,6 +86,8 @@ pub struct HomeIdiom {
     pub id: i64,
     pub headword: String,
     pub homonym: Option<i64>,
+    /// Hanja of a 성어 (雲雨之情), as its entry has them; none for a 속담.
+    pub hanja: Option<String>,
     /// The entry's part of speech as the dictionary has it (what a saved item is keyed on).
     pub pos: Option<String>,
     /// "proverb" (속담) | "seongeo" (성어, four-character idiom) | "idiom" (관용구, old packs only)
@@ -416,7 +418,7 @@ fn study_pool_runtime(p: &PackDb, list: &str, kind: &str) -> Result<Vec<(i64, St
 fn idiom_at(p: &PackDb, pool: &[(i64, String)], i: Option<usize>) -> Result<Option<HomeIdiom>> {
     if let Some(i) = i {
         let (id, kind) = &pool[i];
-        let r = p.conn.query("SELECT e.source, e.id, e.headword, e.pos, e.gloss, e.data, e.homonym FROM entries e WHERE e.id = ?1", &[(*id).into()])?;
+        let r = p.conn.query("SELECT e.source, e.id, e.headword, e.pos, e.gloss, e.data, e.homonym, e.hanja FROM entries e WHERE e.id = ?1", &[(*id).into()])?;
         let Some(r) = r.first() else { return Ok(None) };
         let data = r.string(5);
         return Ok(Some(HomeIdiom {
@@ -424,6 +426,7 @@ fn idiom_at(p: &PackDb, pool: &[(i64, String)], i: Option<usize>) -> Result<Opti
             id: r.int(1).unwrap_or(0),
             headword: r.string(2),
             homonym: r.int(6),
+            hanja: r.text(7).filter(|h| !h.trim().is_empty()),
             pos: r.text(3),
             kind: kind.clone(),
             gloss: first_items(&r.string(4)),
@@ -754,8 +757,17 @@ mod tests {
         let (a, b) = (&h.idioms[0], &h.idioms[1]);
         assert_eq!((a.headword.as_str(), a.pos.as_deref(), a.gloss.as_str()), ("누워서 떡 먹기", Some("proverb"), "a piece of cake"));
         assert_eq!((b.headword.as_str(), b.pos.as_deref(), b.ko_def.as_deref()), ("설상가상", Some("noun"), Some("뜻.")));
+        assert_eq!(a.hanja, None, "a 속담 has no hanja");
         assert_eq!(a.examples.len(), 1);
         assert_eq!(h, home(&[&pk], 0).unwrap(), "the same picks for the same day");
+    }
+
+    #[test]
+    fn a_seongeo_card_carries_its_hanja() {
+        let pk = study_pack();
+        pk.conn.query("UPDATE entries SET hanja = '雪上加霜' WHERE id = 31", &[]).unwrap();
+        let h = home(&[&pk], 0).unwrap();
+        assert_eq!(h.idioms[1].hanja.as_deref(), Some("雪上加霜"));
     }
 
     #[test]
