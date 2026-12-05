@@ -298,12 +298,13 @@ test('home: iPad two-pane and dark mode screenshots', async ({ page }) => {
   await page.getByRole('link', { name: 'Settings' }).click();
   await page.getByRole('radio', { name: 'Light' }).click();
   await page.getByRole('link', { name: 'Home' }).click();
-  // Home fills the screen beside the tab rail (no side pane, no empty "Pick a card" panel): one card per screen, full width
+  // Home fills the screen beside the tab rail (no side pane, no empty "Pick a card" panel): one card per screen, centred
   await expect(page.locator('.pane-left')).toHaveCount(0);
   await expect(page.locator('.pane-right.home-full').getByRole('heading', { level: 1 })).toHaveText(dateRe);
   await expect(page.locator('.today-card[data-kind=proverb]')).toBeVisible();
   const [c1, c2] = await page.locator('.today-card').evaluateAll((els) => els.slice(0, 2).map((e) => e.getBoundingClientRect().toJSON()));
-  expect(c1.width).toBeGreaterThan(900);
+  expect(c1.width).toBe(760);                                 // centred at a readable width, not stretched
+  expect(Math.abs(c1.left + c1.width / 2 - (await page.locator('.pane-right').evaluate((e) => { const r = e.getBoundingClientRect(); return r.left + r.width / 2; })))).toBeLessThan(2);
   if (HAS_CURRICULUM) {
     expect(c2.left).toBeGreaterThanOrEqual(1180);             // the next card is off screen
     await expect(page.locator('.today-card .card-n').first()).toHaveText('1 / 7');

@@ -859,12 +859,12 @@ main:has(> .page.home) { display: flex; flex-direction: column; overflow: hidden
 .home-title { display: flex; align-items: baseline; gap: 8px; height: 48px; margin: 0; padding-top: 8px; box-sizing: border-box; font-size: 24px; font-weight: 650; letter-spacing: -.01em; color: var(--on-bar); }
 .home-date { font-size: 17px; font-weight: 500; opacity: .8; }
 .pane-left .home-head { padding-top: calc(var(--sat) + 14px); }
-/* iPad / wide: Home fills the screen beside the tab rail, one card per screen at the full width */
+/* iPad / wide: Home fills the screen beside the tab rail, one card per screen, centred at a readable width (owner's pick: 760px) */
 .pane-right.home-full { padding-bottom: 0; }
 .pane-right.home-full > * { margin-inline: 0; }   /* stretch, not centred: the pager spans the pane */
 .pane-right.home-full .home-head { padding: calc(var(--sat) + 14px) 28px 10px; }
 .pane-right.home-full .car-slide { padding: 16px 24px 14px; }
-.pane-right.home-full .today-card { max-width: none; }
+.pane-right.home-full .today-card { max-width: 760px; }
 
 /* ---- Phone, Search tab only: the search bar floats a little above the tab bar (right above the keyboard while typing) ---- */
 .status-pad { flex: none; height: var(--sat); background: var(--bg); }
